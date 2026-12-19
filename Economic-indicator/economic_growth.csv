@@ -1,0 +1,244 @@
+country,iso3,economic_score,economic_potential
+Afghanistan,AFG,10,Low
+Aland Islands,ALA,13,Moderate
+Albania,ALB,17,High
+Algeria,DZA,10,Low
+American Samoa,ASM,13,Moderate
+Andorra,AND,12,Moderate
+Angola,AGO,12,Moderate
+Anguilla,AIA,13,Moderate
+Antigua and Barbuda,ATG,13,Moderate
+Argentina,ARG,15,High
+Armenia,ARM,9,Low
+Aruba,ABW,11,Moderate
+Australia,AUS,10,Low
+Austria,AUT,14,High
+Azerbaijan,AZE,13,Moderate
+Bahamas,BHS,13,Moderate
+Bahrain,BHR,4,Very Low
+Bangladesh,BGD,8,Low
+Barbados,BRB,13,Moderate
+Belarus,BLR,12,Moderate
+Belgium,BEL,15,High
+Belize,BLZ,14,High
+Benin,BEN,9,Low
+Bermuda,BMU,15,High
+Bhutan,BTN,9,Low
+Bolivia,BOL,11,Moderate
+Bonaire Sint Eustatius and Saba,BES,11,Moderate
+Bosnia and Herzegovina,BIH,14,High
+Botswana,BWA,10,Low
+Brazil,BRA,14,High
+British Indian Ocean Territory,IOT,15,High
+British Virgin Islands,VGB,13,Moderate
+Brunei,BRN,12,Moderate
+Bulgaria,BGR,15,High
+Burkina Faso,BFA,9,Low
+Burundi,BDI,11,Moderate
+Cambodia,KHM,14,High
+Cameroon,CMR,8,Low
+Canada,CAN,12,Moderate
+Cape Verde,CPV,11,Moderate
+Cayman Islands,CYM,13,Moderate
+Central African Republic,CAF,9,Low
+Chad,TCD,4,Very Low
+Chile,CHL,14,High
+China,CHN,6,Very Low
+Christmas Island,CXR,15,High
+Cocos Islands,CCK,15,High
+Colombia,COL,12,Moderate
+Comoros,COM,14,High
+Congo,COG,11,Moderate
+Cook Islands,COK,15,High
+Costa Rica,CRI,12,Moderate
+Cote d'Ivoire,CIV,14,High
+Croatia,HRV,15,High
+Cuba,CUB,12,Moderate
+Curacao,CUW,11,Moderate
+Cyprus,CYP,10,Low
+Czechia,CZE,12,Moderate
+Democratic Republic of Congo,COD,11,Moderate
+Denmark,DNK,13,Moderate
+Djibouti,DJI,8,Low
+Dominica,DMA,15,High
+Dominican Republic,DOM,12,Moderate
+East Timor,TLS,14,High
+Ecuador,ECU,12,Moderate
+Egypt,EGY,4,Very Low
+El Salvador,SLV,11,Moderate
+Equatorial Guinea,GNQ,9,Low
+Eritrea,ERI,7,Very Low
+Estonia,EST,12,Moderate
+Eswatini,SWZ,12,Moderate
+Ethiopia,ETH,12,Moderate
+Falkland Islands,FLK,13,Moderate
+Faroe Islands,FRO,13,Moderate
+Fiji,FJI,13,Moderate
+Finland,FIN,12,Moderate
+France,FRA,15,High
+French Guiana,GUF,12,Moderate
+French Polynesia,PYF,15,High
+Gabon,GAB,11,Moderate
+Gambia,GMB,9,Low
+Georgia,GEO,14,High
+Germany,DEU,12,Moderate
+Ghana,GHA,9,Low
+Gibraltar,GIB,12,Moderate
+Greece,GRC,15,High
+Greenland,GRL,11,Moderate
+Grenada,GRD,15,High
+Guadeloupe,GLP,13,Moderate
+Guam,GUM,15,High
+Guatemala,GTM,14,High
+Guernsey,GGY,16,High
+Guinea,GIN,11,Moderate
+Guinea-Bissau,GNB,11,Moderate
+Guyana,GUY,14,High
+Haiti,HTI,12,Moderate
+Honduras,HND,11,Moderate
+Hong Kong,HKG,14,High
+Hungary,HUN,15,High
+Iceland,ISL,15,High
+India,IND,8,Low
+Indonesia,IDN,12,Moderate
+Iran,IRN,7,Very Low
+Iraq,IRQ,4,Very Low
+Ireland,IRL,16,High
+Isle of Man,IMN,16,High
+Israel,ISR,10,Low
+Italy,ITA,15,High
+Jamaica,JAM,13,Moderate
+Japan,JPN,17,High
+Jersey,JEY,16,High
+Jordan,JOR,7,Very Low
+Kazakhstan,KAZ,10,Low
+Kenya,KEN,12,Moderate
+Kiribati,KIR,13,Moderate
+Kosovo,KOS,15,High
+Kuwait,KWT,4,Very Low
+Kyrgyzstan,KGZ,12,Moderate
+Laos,LAO,11,Moderate
+Latvia,LVA,12,Moderate
+Lebanon,LBN,10,Low
+Lesotho,LSO,15,High
+Liberia,LBR,14,High
+Libya,LBY,10,Low
+Liechtenstein,LIE,14,High
+Lithuania,LTU,12,Moderate
+Luxembourg,LUX,12,Moderate
+Macao,MAC,12,Moderate
+Madagascar,MDG,14,High
+Malawi,MWI,14,High
+Malaysia,MYS,12,Moderate
+Maldives,MDV,14,High
+Mali,MLI,7,Very Low
+Malta,MLT,11,Moderate
+Marshall Islands,MHL,13,Moderate
+Martinique,MTQ,15,High
+Mauritania,MRT,7,Very Low
+Mauritius,MUS,13,Moderate
+Mayotte,MYT,12,Moderate
+Mexico,MEX,12,Moderate
+Micronesia (country),FSM,13,Moderate
+Moldova,MDA,13,Moderate
+Monaco,MCO,15,High
+Mongolia,MNG,7,Very Low
+Montenegro,MNE,17,High
+Montserrat,MSR,13,Moderate
+Morocco,MAR,10,Low
+Mozambique,MOZ,12,Moderate
+Myanmar,MMR,11,Moderate
+Namibia,NAM,10,Low
+Nauru,NRU,14,High
+Nepal,NPL,11,Moderate
+Netherlands,NLD,15,High
+New Caledonia,NCL,15,High
+New Zealand,NZL,17,High
+Nicaragua,NIC,14,High
+Niger,NER,4,Very Low
+Nigeria,NGA,6,Very Low
+Niue,NIU,15,High
+Norfolk Island,NFK,13,Moderate
+North Korea,PRK,12,Moderate
+North Macedonia,MKD,12,Moderate
+Northern Mariana Islands,MNP,15,High
+Norway,NOR,14,High
+Oman,OMN,7,Very Low
+Pakistan,PAK,4,Very Low
+Palau,PLW,13,Moderate
+Palestine,PSE,10,Low
+Panama,PAN,12,Moderate
+Papua New Guinea,PNG,10,Low
+Paraguay,PRY,14,High
+Peru,PER,14,High
+Philippines,PHL,12,Moderate
+Pitcairn,PCN,13,Moderate
+Poland,POL,12,Moderate
+Portugal,PRT,15,High
+Puerto Rico,PRI,12,Moderate
+Qatar,QAT,4,Very Low
+Reunion,REU,13,Moderate
+Romania,ROU,15,High
+Russia,RUS,10,Low
+Rwanda,RWA,11,Moderate
+Saint Barthelemy,BLM,13,Moderate
+Saint Helena,SHN,11,Moderate
+Saint Kitts and Nevis,KNA,13,Moderate
+Saint Lucia,LCA,13,Moderate
+Saint Martin (French part),MAF,13,Moderate
+Saint Pierre and Miquelon,SPM,13,Moderate
+Saint Vincent and the Grenadines,VCT,13,Moderate
+Samoa,WSM,13,Moderate
+San Marino,SMR,15,High
+Sao Tome and Principe,STP,14,High
+Saudi Arabia,SAU,4,Very Low
+Senegal,SEN,7,Very Low
+Serbia,SRB,15,High
+Seychelles,SYC,15,High
+Sierra Leone,SLE,12,Moderate
+Singapore,SGP,14,High
+Sint Maarten (Dutch part),SXM,13,Moderate
+Slovakia,SVK,12,Moderate
+Slovenia,SVN,17,High
+Solomon Islands,SLB,10,Low
+Somalia,SOM,11,Moderate
+South Africa,ZAF,10,Low
+South Korea,KOR,17,High
+South Sudan,SSD,9,Low
+Spain,ESP,15,High
+Sri Lanka,LKA,14,High
+Sudan,SDN,7,Very Low
+Suriname,SUR,14,High
+Sweden,SWE,12,Moderate
+Switzerland,CHE,14,High
+Syria,SYR,7,Very Low
+Taiwan,TWN,14,High
+Tajikistan,TJK,9,Low
+Tanzania,TZA,12,Moderate
+Thailand,THA,14,High
+Togo,TGO,11,Moderate
+Tokelau,TKL,15,High
+Tonga,TON,15,High
+Trinidad and Tobago,TTO,15,High
+Tunisia,TUN,10,Low
+Turkey,TUR,15,High
+Turkmenistan,TKM,10,Low
+Turks and Caicos Islands,TCA,11,Moderate
+Tuvalu,TUV,15,High
+Uganda,UGA,11,Moderate
+Ukraine,UKR,12,Moderate
+United Arab Emirates,ARE,4,Very Low
+United Kingdom,GBR,13,Moderate
+United States,USA,12,Moderate
+United States Virgin Islands,VIR,13,Moderate
+Uruguay,URY,17,High
+Uzbekistan,UZB,10,Low
+Vanuatu,VUT,13,Moderate
+Vatican,VAT,15,High
+Venezuela,VEN,14,High
+Vietnam,VNM,11,Moderate
+Wallis and Futuna,WLF,15,High
+Western Sahara,ESH,10,Low
+Yemen,YEM,7,Very Low
+Zambia,ZMB,12,Moderate
+Zimbabwe,ZWE,12,Moderate
