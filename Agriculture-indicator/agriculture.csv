@@ -1,0 +1,244 @@
+country,iso3,agriculture
+Afghanistan,AFG,S3 - Marginally suitable
+Aland Islands,ALA,S3 - Marginally suitable
+Albania,ALB,S2 - Moderately suitable
+Algeria,DZA,S3 - Marginally suitable
+American Samoa,ASM,S2 - Moderately suitable
+Andorra,AND,S3 - Marginally suitable
+Angola,AGO,S1 - Highly suitable
+Anguilla,AIA,S2 - Moderately suitable
+Antigua and Barbuda,ATG,S2 - Moderately suitable
+Argentina,ARG,S2 - Moderately suitable
+Armenia,ARM,S3 - Marginally suitable
+Aruba,ABW,S3 - Marginally suitable
+Australia,AUS,S3 - Marginally suitable
+Austria,AUT,S3 - Marginally suitable
+Azerbaijan,AZE,S3 - Marginally suitable
+Bahamas,BHS,S2 - Moderately suitable
+Bahrain,BHR,S3 - Marginally suitable
+Bangladesh,BGD,S1 - Highly suitable
+Barbados,BRB,S2 - Moderately suitable
+Belarus,BLR,S3 - Marginally suitable
+Belgium,BEL,S2 - Moderately suitable
+Belize,BLZ,S1 - Highly suitable
+Benin,BEN,S1 - Highly suitable
+Bermuda,BMU,S2 - Moderately suitable
+Bhutan,BTN,S3 - Marginally suitable
+Bolivia,BOL,S1 - Highly suitable
+Bonaire Sint Eustatius and Saba,BES,S3 - Marginally suitable
+Bosnia and Herzegovina,BIH,S2 - Moderately suitable
+Botswana,BWA,S3 - Marginally suitable
+Brazil,BRA,S1 - Highly suitable
+British Indian Ocean Territory,IOT,S2 - Moderately suitable
+British Virgin Islands,VGB,S2 - Moderately suitable
+Brunei,BRN,S1 - Highly suitable
+Bulgaria,BGR,S2 - Moderately suitable
+Burkina Faso,BFA,S1 - Highly suitable
+Burundi,BDI,S1 - Highly suitable
+Cambodia,KHM,S1 - Highly suitable
+Cameroon,CMR,S1 - Highly suitable
+Canada,CAN,S3 - Marginally suitable
+Cape Verde,CPV,S3 - Marginally suitable
+Cayman Islands,CYM,S2 - Moderately suitable
+Central African Republic,CAF,S1 - Highly suitable
+Chad,TCD,S3 - Marginally suitable
+Chile,CHL,S3 - Marginally suitable
+China,CHN,S3 - Marginally suitable
+Christmas Island,CXR,S2 - Moderately suitable
+Cocos Islands,CCK,S2 - Moderately suitable
+Colombia,COL,S1 - Highly suitable
+Comoros,COM,S1 - Highly suitable
+Congo,COG,S1 - Highly suitable
+Cook Islands,COK,S2 - Moderately suitable
+Costa Rica,CRI,S1 - Highly suitable
+Cote d'Ivoire,CIV,S1 - Highly suitable
+Croatia,HRV,S2 - Moderately suitable
+Cuba,CUB,S1 - Highly suitable
+Curacao,CUW,S3 - Marginally suitable
+Cyprus,CYP,S3 - Marginally suitable
+Czechia,CZE,S3 - Marginally suitable
+Democratic Republic of Congo,COD,S1 - Highly suitable
+Denmark,DNK,S3 - Marginally suitable
+Djibouti,DJI,S3 - Marginally suitable
+Dominica,DMA,S2 - Moderately suitable
+Dominican Republic,DOM,S1 - Highly suitable
+East Timor,TLS,S1 - Highly suitable
+Ecuador,ECU,S1 - Highly suitable
+Egypt,EGY,S3 - Marginally suitable
+El Salvador,SLV,S1 - Highly suitable
+Equatorial Guinea,GNQ,S1 - Highly suitable
+Eritrea,ERI,S3 - Marginally suitable
+Estonia,EST,S3 - Marginally suitable
+Eswatini,SWZ,S1 - Highly suitable
+Ethiopia,ETH,S1 - Highly suitable
+Falkland Islands,FLK,S3 - Marginally suitable
+Faroe Islands,FRO,S3 - Marginally suitable
+Fiji,FJI,S2 - Moderately suitable
+Finland,FIN,S3 - Marginally suitable
+France,FRA,S2 - Moderately suitable
+French Guiana,GUF,S1 - Highly suitable
+French Polynesia,PYF,S2 - Moderately suitable
+Gabon,GAB,S1 - Highly suitable
+Gambia,GMB,S1 - Highly suitable
+Georgia,GEO,S3 - Marginally suitable
+Germany,DEU,S3 - Marginally suitable
+Ghana,GHA,S1 - Highly suitable
+Gibraltar,GIB,S1 - Highly suitable
+Greece,GRC,S2 - Moderately suitable
+Greenland,GRL,N - Not suitable
+Grenada,GRD,S2 - Moderately suitable
+Guadeloupe,GLP,S2 - Moderately suitable
+Guam,GUM,S2 - Moderately suitable
+Guatemala,GTM,S1 - Highly suitable
+Guernsey,GGY,S2 - Moderately suitable
+Guinea,GIN,S1 - Highly suitable
+Guinea-Bissau,GNB,S1 - Highly suitable
+Guyana,GUY,S1 - Highly suitable
+Haiti,HTI,S1 - Highly suitable
+Honduras,HND,S1 - Highly suitable
+Hong Kong,HKG,S1 - Highly suitable
+Hungary,HUN,S2 - Moderately suitable
+Iceland,ISL,S3 - Marginally suitable
+India,IND,S1 - Highly suitable
+Indonesia,IDN,S1 - Highly suitable
+Iran,IRN,S3 - Marginally suitable
+Iraq,IRQ,S3 - Marginally suitable
+Ireland,IRL,S2 - Moderately suitable
+Isle of Man,IMN,S2 - Moderately suitable
+Israel,ISR,S3 - Marginally suitable
+Italy,ITA,S2 - Moderately suitable
+Jamaica,JAM,S2 - Moderately suitable
+Japan,JPN,S2 - Moderately suitable
+Jersey,JEY,S2 - Moderately suitable
+Jordan,JOR,S3 - Marginally suitable
+Kazakhstan,KAZ,N - Not suitable
+Kenya,KEN,S1 - Highly suitable
+Kiribati,KIR,S2 - Moderately suitable
+Kosovo,KOS,S2 - Moderately suitable
+Kuwait,KWT,S3 - Marginally suitable
+Kyrgyzstan,KGZ,S3 - Marginally suitable
+Laos,LAO,S1 - Highly suitable
+Latvia,LVA,S3 - Marginally suitable
+Lebanon,LBN,S3 - Marginally suitable
+Lesotho,LSO,S2 - Moderately suitable
+Liberia,LBR,S1 - Highly suitable
+Libya,LBY,S3 - Marginally suitable
+Liechtenstein,LIE,S3 - Marginally suitable
+Lithuania,LTU,S3 - Marginally suitable
+Luxembourg,LUX,S3 - Marginally suitable
+Macao,MAC,S2 - Moderately suitable
+Madagascar,MDG,S1 - Highly suitable
+Malawi,MWI,S1 - Highly suitable
+Malaysia,MYS,S1 - Highly suitable
+Maldives,MDV,S1 - Highly suitable
+Mali,MLI,S3 - Marginally suitable
+Malta,MLT,S3 - Marginally suitable
+Marshall Islands,MHL,S2 - Moderately suitable
+Martinique,MTQ,S2 - Moderately suitable
+Mauritania,MRT,S3 - Marginally suitable
+Mauritius,MUS,S2 - Moderately suitable
+Mayotte,MYT,S1 - Highly suitable
+Mexico,MEX,S1 - Highly suitable
+Micronesia (country),FSM,S2 - Moderately suitable
+Moldova,MDA,S3 - Marginally suitable
+Monaco,MCO,S2 - Moderately suitable
+Mongolia,MNG,N - Not suitable
+Montenegro,MNE,S2 - Moderately suitable
+Montserrat,MSR,S2 - Moderately suitable
+Morocco,MAR,S3 - Marginally suitable
+Mozambique,MOZ,S1 - Highly suitable
+Myanmar,MMR,S1 - Highly suitable
+Namibia,NAM,S3 - Marginally suitable
+Nauru,NRU,S1 - Highly suitable
+Nepal,NPL,S2 - Moderately suitable
+Netherlands,NLD,S2 - Moderately suitable
+New Caledonia,NCL,S2 - Moderately suitable
+New Zealand,NZL,S2 - Moderately suitable
+Nicaragua,NIC,S1 - Highly suitable
+Niger,NER,S3 - Marginally suitable
+Nigeria,NGA,S1 - Highly suitable
+Niue,NIU,S2 - Moderately suitable
+Norfolk Island,NFK,S2 - Moderately suitable
+North Korea,PRK,S3 - Marginally suitable
+North Macedonia,MKD,S2 - Moderately suitable
+Northern Mariana Islands,MNP,S2 - Moderately suitable
+Norway,NOR,S3 - Marginally suitable
+Oman,OMN,S3 - Marginally suitable
+Pakistan,PAK,S3 - Marginally suitable
+Palau,PLW,S2 - Moderately suitable
+Palestine,PSE,S3 - Marginally suitable
+Panama,PAN,S1 - Highly suitable
+Papua New Guinea,PNG,S3 - Marginally suitable
+Paraguay,PRY,S1 - Highly suitable
+Peru,PER,S1 - Highly suitable
+Philippines,PHL,S1 - Highly suitable
+Pitcairn,PCN,S2 - Moderately suitable
+Poland,POL,S3 - Marginally suitable
+Portugal,PRT,S2 - Moderately suitable
+Puerto Rico,PRI,S1 - Highly suitable
+Qatar,QAT,S3 - Marginally suitable
+Reunion,REU,S2 - Moderately suitable
+Romania,ROU,S2 - Moderately suitable
+Russia,RUS,N - Not suitable
+Rwanda,RWA,S1 - Highly suitable
+Saint Barthelemy,BLM,S2 - Moderately suitable
+Saint Helena,SHN,S3 - Marginally suitable
+Saint Kitts and Nevis,KNA,S2 - Moderately suitable
+Saint Lucia,LCA,S2 - Moderately suitable
+Saint Martin (French part),MAF,S2 - Moderately suitable
+Saint Pierre and Miquelon,SPM,S3 - Marginally suitable
+Saint Vincent and the Grenadines,VCT,S2 - Moderately suitable
+Samoa,WSM,S2 - Moderately suitable
+San Marino,SMR,S2 - Moderately suitable
+Sao Tome and Principe,STP,S1 - Highly suitable
+Saudi Arabia,SAU,S3 - Marginally suitable
+Senegal,SEN,S3 - Marginally suitable
+Serbia,SRB,S2 - Moderately suitable
+Seychelles,SYC,S2 - Moderately suitable
+Sierra Leone,SLE,S1 - Highly suitable
+Singapore,SGP,S1 - Highly suitable
+Sint Maarten (Dutch part),SXM,S2 - Moderately suitable
+Slovakia,SVK,S3 - Marginally suitable
+Slovenia,SVN,S2 - Moderately suitable
+Solomon Islands,SLB,S3 - Marginally suitable
+Somalia,SOM,S3 - Marginally suitable
+South Africa,ZAF,S3 - Marginally suitable
+South Korea,KOR,S2 - Moderately suitable
+South Sudan,SSD,S1 - Highly suitable
+Spain,ESP,S2 - Moderately suitable
+Sri Lanka,LKA,S1 - Highly suitable
+Sudan,SDN,S3 - Marginally suitable
+Suriname,SUR,S1 - Highly suitable
+Sweden,SWE,S3 - Marginally suitable
+Switzerland,CHE,S3 - Marginally suitable
+Syria,SYR,S3 - Marginally suitable
+Taiwan,TWN,S1 - Highly suitable
+Tajikistan,TJK,S3 - Marginally suitable
+Tanzania,TZA,S1 - Highly suitable
+Thailand,THA,S1 - Highly suitable
+Togo,TGO,S1 - Highly suitable
+Tokelau,TKL,S2 - Moderately suitable
+Tonga,TON,S2 - Moderately suitable
+Trinidad and Tobago,TTO,S2 - Moderately suitable
+Tunisia,TUN,S3 - Marginally suitable
+Turkey,TUR,S2 - Moderately suitable
+Turkmenistan,TKM,S3 - Marginally suitable
+Turks and Caicos Islands,TCA,S3 - Marginally suitable
+Tuvalu,TUV,S2 - Moderately suitable
+Uganda,UGA,S1 - Highly suitable
+Ukraine,UKR,S3 - Marginally suitable
+United Arab Emirates,ARE,S3 - Marginally suitable
+United Kingdom,GBR,S3 - Marginally suitable
+United States,USA,S3 - Marginally suitable
+United States Virgin Islands,VIR,S2 - Moderately suitable
+Uruguay,URY,S2 - Moderately suitable
+Uzbekistan,UZB,S3 - Marginally suitable
+Vanuatu,VUT,S2 - Moderately suitable
+Vatican,VAT,S2 - Moderately suitable
+Venezuela,VEN,S1 - Highly suitable
+Vietnam,VNM,S1 - Highly suitable
+Wallis and Futuna,WLF,S2 - Moderately suitable
+Western Sahara,ESH,S3 - Marginally suitable
+Yemen,YEM,S3 - Marginally suitable
+Zambia,ZMB,S1 - Highly suitable
+Zimbabwe,ZWE,S1 - Highly suitable
