@@ -1,0 +1,244 @@
+country,iso3,ranking
+Afghanistan,AFG,B
+Aland Islands,ALA,B
+Albania,ALB,A
+Algeria,DZA,A
+American Samoa,ASM,A
+Andorra,AND,B
+Angola,AGO,A
+Anguilla,AIA,A
+Antigua and Barbuda,ATG,A
+Argentina,ARG,A
+Armenia,ARM,B
+Aruba,ABW,B
+Australia,AUS,A
+Austria,AUT,A
+Azerbaijan,AZE,B
+Bahamas,BHS,A
+Bahrain,BHR,B
+Bangladesh,BGD,A
+Barbados,BRB,A
+Belarus,BLR,B
+Belgium,BEL,A
+Belize,BLZ,S
+Benin,BEN,A
+Bermuda,BMU,A
+Bhutan,BTN,B
+Bolivia,BOL,A
+Bonaire Sint Eustatius and Saba,BES,B
+Bosnia and Herzegovina,BIH,A
+Botswana,BWA,A
+Brazil,BRA,S
+British Indian Ocean Territory,IOT,A
+British Virgin Islands,VGB,A
+Brunei,BRN,A
+Bulgaria,BGR,A
+Burkina Faso,BFA,A
+Burundi,BDI,A
+Cambodia,KHM,S
+Cameroon,CMR,A
+Canada,CAN,B
+Cape Verde,CPV,B
+Cayman Islands,CYM,A
+Central African Republic,CAF,A
+Chad,TCD,B
+Chile,CHL,A
+China,CHN,C
+Christmas Island,CXR,A
+Cocos Islands,CCK,A
+Colombia,COL,A
+Comoros,COM,S
+Congo,COG,A
+Cook Islands,COK,A
+Costa Rica,CRI,A
+Cote d'Ivoire,CIV,S
+Croatia,HRV,A
+Cuba,CUB,A
+Curacao,CUW,B
+Cyprus,CYP,A
+Czechia,CZE,B
+Democratic Republic of Congo,COD,A
+Denmark,DNK,B
+Djibouti,DJI,B
+Dominica,DMA,A
+Dominican Republic,DOM,A
+East Timor,TLS,S
+Ecuador,ECU,A
+Egypt,EGY,B
+El Salvador,SLV,A
+Equatorial Guinea,GNQ,A
+Eritrea,ERI,B
+Estonia,EST,B
+Eswatini,SWZ,A
+Ethiopia,ETH,A
+Falkland Islands,FLK,B
+Faroe Islands,FRO,B
+Fiji,FJI,A
+Finland,FIN,B
+France,FRA,A
+French Guiana,GUF,A
+French Polynesia,PYF,A
+Gabon,GAB,A
+Gambia,GMB,A
+Georgia,GEO,A
+Germany,DEU,B
+Ghana,GHA,A
+Gibraltar,GIB,A
+Greece,GRC,A
+Greenland,GRL,C
+Grenada,GRD,A
+Guadeloupe,GLP,A
+Guam,GUM,A
+Guatemala,GTM,S
+Guernsey,GGY,B
+Guinea,GIN,A
+Guinea-Bissau,GNB,A
+Guyana,GUY,S
+Haiti,HTI,A
+Honduras,HND,A
+Hong Kong,HKG,S
+Hungary,HUN,A
+Iceland,ISL,B
+India,IND,A
+Indonesia,IDN,A
+Iran,IRN,B
+Iraq,IRQ,B
+Ireland,IRL,B
+Isle of Man,IMN,B
+Israel,ISR,A
+Italy,ITA,A
+Jamaica,JAM,A
+Japan,JPN,A
+Jersey,JEY,B
+Jordan,JOR,B
+Kazakhstan,KAZ,B
+Kenya,KEN,A
+Kiribati,KIR,A
+Kosovo,KOS,A
+Kuwait,KWT,B
+Kyrgyzstan,KGZ,B
+Laos,LAO,A
+Latvia,LVA,B
+Lebanon,LBN,B
+Lesotho,LSO,A
+Liberia,LBR,S
+Libya,LBY,A
+Liechtenstein,LIE,A
+Lithuania,LTU,B
+Luxembourg,LUX,B
+Macao,MAC,A
+Madagascar,MDG,S
+Malawi,MWI,S
+Malaysia,MYS,A
+Maldives,MDV,S
+Mali,MLI,B
+Malta,MLT,B
+Marshall Islands,MHL,A
+Martinique,MTQ,A
+Mauritania,MRT,B
+Mauritius,MUS,A
+Mayotte,MYT,A
+Mexico,MEX,A
+Micronesia (country),FSM,A
+Moldova,MDA,B
+Monaco,MCO,A
+Mongolia,MNG,C
+Montenegro,MNE,A
+Montserrat,MSR,A
+Morocco,MAR,A
+Mozambique,MOZ,A
+Myanmar,MMR,A
+Namibia,NAM,A
+Nauru,NRU,S
+Nepal,NPL,B
+Netherlands,NLD,A
+New Caledonia,NCL,A
+New Zealand,NZL,A
+Nicaragua,NIC,S
+Niger,NER,B
+Nigeria,NGA,B
+Niue,NIU,A
+Norfolk Island,NFK,A
+North Korea,PRK,B
+North Macedonia,MKD,B
+Northern Mariana Islands,MNP,A
+Norway,NOR,A
+Oman,OMN,B
+Pakistan,PAK,B
+Palau,PLW,A
+Palestine,PSE,A
+Panama,PAN,A
+Papua New Guinea,PNG,A
+Paraguay,PRY,S
+Peru,PER,S
+Philippines,PHL,A
+Pitcairn,PCN,A
+Poland,POL,B
+Portugal,PRT,A
+Puerto Rico,PRI,A
+Qatar,QAT,B
+Reunion,REU,A
+Romania,ROU,A
+Russia,RUS,B
+Rwanda,RWA,A
+Saint Barthelemy,BLM,A
+Saint Helena,SHN,B
+Saint Kitts and Nevis,KNA,A
+Saint Lucia,LCA,A
+Saint Martin (French part),MAF,A
+Saint Pierre and Miquelon,SPM,B
+Saint Vincent and the Grenadines,VCT,A
+Samoa,WSM,A
+San Marino,SMR,A
+Sao Tome and Principe,STP,S
+Saudi Arabia,SAU,B
+Senegal,SEN,B
+Serbia,SRB,A
+Seychelles,SYC,A
+Sierra Leone,SLE,A
+Singapore,SGP,S
+Sint Maarten (Dutch part),SXM,A
+Slovakia,SVK,B
+Slovenia,SVN,A
+Solomon Islands,SLB,A
+Somalia,SOM,B
+South Africa,ZAF,A
+South Korea,KOR,A
+South Sudan,SSD,A
+Spain,ESP,A
+Sri Lanka,LKA,S
+Sudan,SDN,B
+Suriname,SUR,S
+Sweden,SWE,B
+Switzerland,CHE,A
+Syria,SYR,B
+Taiwan,TWN,S
+Tajikistan,TJK,B
+Tanzania,TZA,A
+Thailand,THA,S
+Togo,TGO,A
+Tokelau,TKL,A
+Tonga,TON,A
+Trinidad and Tobago,TTO,A
+Tunisia,TUN,A
+Turkey,TUR,A
+Turkmenistan,TKM,B
+Turks and Caicos Islands,TCA,B
+Tuvalu,TUV,A
+Uganda,UGA,A
+Ukraine,UKR,B
+United Arab Emirates,ARE,B
+United Kingdom,GBR,B
+United States,USA,B
+United States Virgin Islands,VIR,A
+Uruguay,URY,A
+Uzbekistan,UZB,B
+Vanuatu,VUT,A
+Vatican,VAT,A
+Venezuela,VEN,S
+Vietnam,VNM,A
+Wallis and Futuna,WLF,A
+Western Sahara,ESH,A
+Yemen,YEM,B
+Zambia,ZMB,A
+Zimbabwe,ZWE,A
