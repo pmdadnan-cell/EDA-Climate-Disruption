@@ -1,0 +1,4618 @@
+,country,iso3,year,ws10m_ms
+0,Afghanistan,AFG,2006,3.536
+1,Afghanistan,AFG,2007,3.392
+2,Afghanistan,AFG,2008,3.565
+3,Afghanistan,AFG,2009,3.593
+4,Afghanistan,AFG,2010,3.38
+5,Afghanistan,AFG,2011,3.502
+6,Afghanistan,AFG,2012,3.487
+7,Afghanistan,AFG,2013,3.327
+8,Afghanistan,AFG,2014,3.428
+9,Afghanistan,AFG,2015,3.565
+10,Afghanistan,AFG,2016,3.432
+11,Afghanistan,AFG,2017,3.568
+12,Afghanistan,AFG,2018,3.596
+13,Afghanistan,AFG,2019,3.467
+14,Afghanistan,AFG,2020,3.474
+15,Afghanistan,AFG,2021,3.388
+16,Afghanistan,AFG,2022,3.425
+17,Afghanistan,AFG,2023,3.412
+18,Afghanistan,AFG,2024,3.461
+19,Aland Islands,ALA,2006,6.373
+20,Aland Islands,ALA,2007,6.614
+21,Aland Islands,ALA,2008,6.652
+22,Aland Islands,ALA,2009,6.179
+23,Aland Islands,ALA,2010,6.231
+24,Aland Islands,ALA,2011,6.711
+25,Aland Islands,ALA,2012,6.714
+26,Aland Islands,ALA,2013,6.391
+27,Aland Islands,ALA,2014,6.419
+28,Aland Islands,ALA,2015,6.746
+29,Aland Islands,ALA,2016,6.493
+30,Aland Islands,ALA,2017,6.567
+31,Aland Islands,ALA,2018,6.248
+32,Aland Islands,ALA,2019,6.618
+33,Aland Islands,ALA,2020,7.084
+34,Aland Islands,ALA,2021,6.644
+35,Aland Islands,ALA,2022,6.507
+36,Aland Islands,ALA,2023,6.418
+37,Aland Islands,ALA,2024,6.538
+38,Albania,ALB,2006,2.731
+39,Albania,ALB,2007,2.74
+40,Albania,ALB,2008,2.847
+41,Albania,ALB,2009,2.691
+42,Albania,ALB,2010,2.832
+43,Albania,ALB,2011,2.837
+44,Albania,ALB,2012,2.932
+45,Albania,ALB,2013,2.774
+46,Albania,ALB,2014,2.69
+47,Albania,ALB,2015,2.676
+48,Albania,ALB,2016,2.694
+49,Albania,ALB,2017,2.798
+50,Albania,ALB,2018,2.729
+51,Albania,ALB,2019,2.8
+52,Albania,ALB,2020,2.822
+53,Albania,ALB,2021,2.835
+54,Albania,ALB,2022,2.822
+55,Albania,ALB,2023,2.714
+56,Albania,ALB,2024,2.676
+57,Algeria,DZA,2006,4.211
+58,Algeria,DZA,2007,4.338
+59,Algeria,DZA,2008,4.431
+60,Algeria,DZA,2009,4.435
+61,Algeria,DZA,2010,4.428
+62,Algeria,DZA,2011,4.399
+63,Algeria,DZA,2012,4.41
+64,Algeria,DZA,2013,4.405
+65,Algeria,DZA,2014,4.355
+66,Algeria,DZA,2015,4.361
+67,Algeria,DZA,2016,4.394
+68,Algeria,DZA,2017,4.329
+69,Algeria,DZA,2018,4.376
+70,Algeria,DZA,2019,4.307
+71,Algeria,DZA,2020,4.339
+72,Algeria,DZA,2021,4.308
+73,Algeria,DZA,2022,4.383
+74,Algeria,DZA,2023,4.355
+75,Algeria,DZA,2024,4.33
+76,American Samoa,ASM,2006,5.927
+77,American Samoa,ASM,2007,5.739
+78,American Samoa,ASM,2008,5.878
+79,American Samoa,ASM,2009,5.832
+80,American Samoa,ASM,2010,5.885
+81,American Samoa,ASM,2011,5.609
+82,American Samoa,ASM,2012,5.506
+83,American Samoa,ASM,2013,5.708
+84,American Samoa,ASM,2014,5.451
+85,American Samoa,ASM,2015,5.508
+86,American Samoa,ASM,2016,5.192
+87,American Samoa,ASM,2017,5.206
+88,American Samoa,ASM,2018,5.03
+89,American Samoa,ASM,2019,5.146
+90,American Samoa,ASM,2020,5.762
+91,American Samoa,ASM,2021,5.612
+92,American Samoa,ASM,2022,5.842
+93,American Samoa,ASM,2023,5.814
+94,American Samoa,ASM,2024,6.127
+95,Andorra,AND,2006,2.965
+96,Andorra,AND,2007,3.086
+97,Andorra,AND,2008,3.04
+98,Andorra,AND,2009,3.148
+99,Andorra,AND,2010,3.157
+100,Andorra,AND,2011,2.868
+101,Andorra,AND,2012,3.313
+102,Andorra,AND,2013,3.285
+103,Andorra,AND,2014,3.163
+104,Andorra,AND,2015,3.025
+105,Andorra,AND,2016,2.922
+106,Andorra,AND,2017,3.12
+107,Andorra,AND,2018,2.864
+108,Andorra,AND,2019,3.162
+109,Andorra,AND,2020,2.818
+110,Andorra,AND,2021,2.942
+111,Andorra,AND,2022,2.899
+112,Andorra,AND,2023,3.069
+113,Andorra,AND,2024,3.085
+114,Angola,AGO,2006,3.082
+115,Angola,AGO,2007,3.0
+116,Angola,AGO,2008,3.129
+117,Angola,AGO,2009,2.936
+118,Angola,AGO,2010,2.998
+119,Angola,AGO,2011,2.863
+120,Angola,AGO,2012,2.909
+121,Angola,AGO,2013,3.027
+122,Angola,AGO,2014,2.979
+123,Angola,AGO,2015,2.97
+124,Angola,AGO,2016,3.046
+125,Angola,AGO,2017,3.235
+126,Angola,AGO,2018,3.007
+127,Angola,AGO,2019,3.128
+128,Angola,AGO,2020,3.067
+129,Angola,AGO,2021,3.112
+130,Angola,AGO,2022,2.942
+131,Angola,AGO,2023,2.809
+132,Angola,AGO,2024,3.056
+133,Anguilla,AIA,2006,6.426
+134,Anguilla,AIA,2007,6.286
+135,Anguilla,AIA,2008,6.665
+136,Anguilla,AIA,2009,6.695
+137,Anguilla,AIA,2010,6.138
+138,Anguilla,AIA,2011,6.458
+139,Anguilla,AIA,2012,6.465
+140,Anguilla,AIA,2013,6.79
+141,Anguilla,AIA,2014,6.304
+142,Anguilla,AIA,2015,6.411
+143,Anguilla,AIA,2016,6.086
+144,Anguilla,AIA,2017,6.448
+145,Anguilla,AIA,2018,6.999
+146,Anguilla,AIA,2019,6.383
+147,Anguilla,AIA,2020,6.382
+148,Anguilla,AIA,2021,6.829
+149,Anguilla,AIA,2022,6.844
+150,Anguilla,AIA,2023,6.388
+151,Anguilla,AIA,2024,6.031
+152,Antigua and Barbuda,ATG,2006,6.562
+153,Antigua and Barbuda,ATG,2007,6.518
+154,Antigua and Barbuda,ATG,2008,6.77
+155,Antigua and Barbuda,ATG,2009,6.949
+156,Antigua and Barbuda,ATG,2010,6.227
+157,Antigua and Barbuda,ATG,2011,6.552
+158,Antigua and Barbuda,ATG,2012,6.693
+159,Antigua and Barbuda,ATG,2013,6.962
+160,Antigua and Barbuda,ATG,2014,6.543
+161,Antigua and Barbuda,ATG,2015,6.737
+162,Antigua and Barbuda,ATG,2016,6.335
+163,Antigua and Barbuda,ATG,2017,6.65
+164,Antigua and Barbuda,ATG,2018,7.158
+165,Antigua and Barbuda,ATG,2019,6.501
+166,Antigua and Barbuda,ATG,2020,6.579
+167,Antigua and Barbuda,ATG,2021,6.959
+168,Antigua and Barbuda,ATG,2022,6.948
+169,Antigua and Barbuda,ATG,2023,6.53
+170,Antigua and Barbuda,ATG,2024,6.172
+171,Argentina,ARG,2006,4.355
+172,Argentina,ARG,2007,4.365
+173,Argentina,ARG,2008,4.195
+174,Argentina,ARG,2009,4.55
+175,Argentina,ARG,2010,4.415
+176,Argentina,ARG,2011,4.266
+177,Argentina,ARG,2012,4.398
+178,Argentina,ARG,2013,4.357
+179,Argentina,ARG,2014,4.404
+180,Argentina,ARG,2015,4.239
+181,Argentina,ARG,2016,4.013
+182,Argentina,ARG,2017,4.42
+183,Argentina,ARG,2018,4.318
+184,Argentina,ARG,2019,4.36
+185,Argentina,ARG,2020,4.353
+186,Argentina,ARG,2021,4.195
+187,Argentina,ARG,2022,4.305
+188,Argentina,ARG,2023,4.317
+189,Argentina,ARG,2024,4.241
+190,Armenia,ARM,2006,2.517
+191,Armenia,ARM,2007,2.346
+192,Armenia,ARM,2008,2.48
+193,Armenia,ARM,2009,2.43
+194,Armenia,ARM,2010,2.362
+195,Armenia,ARM,2011,2.332
+196,Armenia,ARM,2012,2.339
+197,Armenia,ARM,2013,2.343
+198,Armenia,ARM,2014,2.312
+199,Armenia,ARM,2015,2.458
+200,Armenia,ARM,2016,2.445
+201,Armenia,ARM,2017,2.358
+202,Armenia,ARM,2018,2.309
+203,Armenia,ARM,2019,2.256
+204,Armenia,ARM,2020,2.243
+205,Armenia,ARM,2021,2.534
+206,Armenia,ARM,2022,2.473
+207,Armenia,ARM,2023,2.386
+208,Armenia,ARM,2024,2.244
+209,Aruba,ABW,2006,8.38
+210,Aruba,ABW,2007,8.334
+211,Aruba,ABW,2008,8.094
+212,Aruba,ABW,2009,8.65
+213,Aruba,ABW,2010,7.434
+214,Aruba,ABW,2011,7.52
+215,Aruba,ABW,2012,8.12
+216,Aruba,ABW,2013,8.518
+217,Aruba,ABW,2014,8.944
+218,Aruba,ABW,2015,9.303
+219,Aruba,ABW,2016,8.472
+220,Aruba,ABW,2017,8.202
+221,Aruba,ABW,2018,8.909
+222,Aruba,ABW,2019,8.517
+223,Aruba,ABW,2020,8.457
+224,Aruba,ABW,2021,8.741
+225,Aruba,ABW,2022,8.205
+226,Aruba,ABW,2023,8.264
+227,Aruba,ABW,2024,7.898
+228,Australia,AUS,2006,4.541
+229,Australia,AUS,2007,4.545
+230,Australia,AUS,2008,4.581
+231,Australia,AUS,2009,4.514
+232,Australia,AUS,2010,4.512
+233,Australia,AUS,2011,4.429
+234,Australia,AUS,2012,4.439
+235,Australia,AUS,2013,4.491
+236,Australia,AUS,2014,4.447
+237,Australia,AUS,2015,4.538
+238,Australia,AUS,2016,4.448
+239,Australia,AUS,2017,4.441
+240,Australia,AUS,2018,4.575
+241,Australia,AUS,2019,4.664
+242,Australia,AUS,2020,4.6
+243,Australia,AUS,2021,4.561
+244,Australia,AUS,2022,4.545
+245,Australia,AUS,2023,4.496
+246,Australia,AUS,2024,4.554
+247,Austria,AUT,2006,1.908
+248,Austria,AUT,2007,2.05
+249,Austria,AUT,2008,1.981
+250,Austria,AUT,2009,2.02
+251,Austria,AUT,2010,2.004
+252,Austria,AUT,2011,1.945
+253,Austria,AUT,2012,2.06
+254,Austria,AUT,2013,1.96
+255,Austria,AUT,2014,1.92
+256,Austria,AUT,2015,2.018
+257,Austria,AUT,2016,1.925
+258,Austria,AUT,2017,2.061
+259,Austria,AUT,2018,1.916
+260,Austria,AUT,2019,2.104
+261,Austria,AUT,2020,1.981
+262,Austria,AUT,2021,1.918
+263,Austria,AUT,2022,1.967
+264,Austria,AUT,2023,1.974
+265,Austria,AUT,2024,1.983
+266,Azerbaijan,AZE,2006,3.113
+267,Azerbaijan,AZE,2007,2.996
+268,Azerbaijan,AZE,2008,3.01
+269,Azerbaijan,AZE,2009,2.816
+270,Azerbaijan,AZE,2010,2.747
+271,Azerbaijan,AZE,2011,2.811
+272,Azerbaijan,AZE,2012,2.812
+273,Azerbaijan,AZE,2013,2.832
+274,Azerbaijan,AZE,2014,3.0
+275,Azerbaijan,AZE,2015,2.972
+276,Azerbaijan,AZE,2016,2.923
+277,Azerbaijan,AZE,2017,2.816
+278,Azerbaijan,AZE,2018,2.786
+279,Azerbaijan,AZE,2019,2.726
+280,Azerbaijan,AZE,2020,2.752
+281,Azerbaijan,AZE,2021,2.902
+282,Azerbaijan,AZE,2022,2.969
+283,Azerbaijan,AZE,2023,2.81
+284,Azerbaijan,AZE,2024,2.808
+285,Bahamas,BHS,2006,5.125
+286,Bahamas,BHS,2007,5.493
+287,Bahamas,BHS,2008,5.639
+288,Bahamas,BHS,2009,5.27
+289,Bahamas,BHS,2010,5.666
+290,Bahamas,BHS,2011,5.387
+291,Bahamas,BHS,2012,5.638
+292,Bahamas,BHS,2013,5.501
+293,Bahamas,BHS,2014,5.015
+294,Bahamas,BHS,2015,5.108
+295,Bahamas,BHS,2016,5.526
+296,Bahamas,BHS,2017,5.578
+297,Bahamas,BHS,2018,5.508
+298,Bahamas,BHS,2019,5.548
+299,Bahamas,BHS,2020,5.79
+300,Bahamas,BHS,2021,5.171
+301,Bahamas,BHS,2022,5.238
+302,Bahamas,BHS,2023,5.047
+303,Bahamas,BHS,2024,5.425
+304,Bahrain,BHR,2006,4.502
+305,Bahrain,BHR,2007,4.503
+306,Bahrain,BHR,2008,4.672
+307,Bahrain,BHR,2009,4.742
+308,Bahrain,BHR,2010,4.279
+309,Bahrain,BHR,2011,4.891
+310,Bahrain,BHR,2012,4.638
+311,Bahrain,BHR,2013,4.793
+312,Bahrain,BHR,2014,4.74
+313,Bahrain,BHR,2015,4.838
+314,Bahrain,BHR,2016,4.812
+315,Bahrain,BHR,2017,4.527
+316,Bahrain,BHR,2018,4.422
+317,Bahrain,BHR,2019,4.532
+318,Bahrain,BHR,2020,4.657
+319,Bahrain,BHR,2021,4.724
+320,Bahrain,BHR,2022,4.526
+321,Bahrain,BHR,2023,4.579
+322,Bahrain,BHR,2024,4.737
+323,Bangladesh,BGD,2006,2.885
+324,Bangladesh,BGD,2007,2.967
+325,Bangladesh,BGD,2008,2.861
+326,Bangladesh,BGD,2009,2.908
+327,Bangladesh,BGD,2010,3.202
+328,Bangladesh,BGD,2011,2.976
+329,Bangladesh,BGD,2012,3.292
+330,Bangladesh,BGD,2013,3.318
+331,Bangladesh,BGD,2014,3.043
+332,Bangladesh,BGD,2015,2.769
+333,Bangladesh,BGD,2016,2.838
+334,Bangladesh,BGD,2017,2.852
+335,Bangladesh,BGD,2018,2.662
+336,Bangladesh,BGD,2019,2.964
+337,Bangladesh,BGD,2020,2.697
+338,Bangladesh,BGD,2021,2.768
+339,Bangladesh,BGD,2022,2.992
+340,Bangladesh,BGD,2023,2.688
+341,Bangladesh,BGD,2024,2.878
+342,Barbados,BRB,2006,6.877
+343,Barbados,BRB,2007,6.97
+344,Barbados,BRB,2008,6.845
+345,Barbados,BRB,2009,7.208
+346,Barbados,BRB,2010,6.264
+347,Barbados,BRB,2011,6.651
+348,Barbados,BRB,2012,6.967
+349,Barbados,BRB,2013,7.08
+350,Barbados,BRB,2014,7.203
+351,Barbados,BRB,2015,7.366
+352,Barbados,BRB,2016,6.729
+353,Barbados,BRB,2017,6.953
+354,Barbados,BRB,2018,7.574
+355,Barbados,BRB,2019,6.842
+356,Barbados,BRB,2020,6.811
+357,Barbados,BRB,2021,7.306
+358,Barbados,BRB,2022,7.021
+359,Barbados,BRB,2023,6.538
+360,Barbados,BRB,2024,6.352
+361,Belarus,BLR,2006,4.1
+362,Belarus,BLR,2007,4.439
+363,Belarus,BLR,2008,4.653
+364,Belarus,BLR,2009,4.112
+365,Belarus,BLR,2010,4.099
+366,Belarus,BLR,2011,4.281
+367,Belarus,BLR,2012,4.317
+368,Belarus,BLR,2013,4.062
+369,Belarus,BLR,2014,4.141
+370,Belarus,BLR,2015,4.357
+371,Belarus,BLR,2016,4.345
+372,Belarus,BLR,2017,4.385
+373,Belarus,BLR,2018,4.144
+374,Belarus,BLR,2019,4.462
+375,Belarus,BLR,2020,4.6
+376,Belarus,BLR,2021,4.347
+377,Belarus,BLR,2022,4.373
+378,Belarus,BLR,2023,4.442
+379,Belarus,BLR,2024,4.277
+380,Belgium,BEL,2006,4.674
+381,Belgium,BEL,2007,4.741
+382,Belgium,BEL,2008,4.688
+383,Belgium,BEL,2009,4.522
+384,Belgium,BEL,2010,4.283
+385,Belgium,BEL,2011,4.546
+386,Belgium,BEL,2012,4.56
+387,Belgium,BEL,2013,4.484
+388,Belgium,BEL,2014,4.545
+389,Belgium,BEL,2015,4.784
+390,Belgium,BEL,2016,4.434
+391,Belgium,BEL,2017,4.465
+392,Belgium,BEL,2018,4.451
+393,Belgium,BEL,2019,4.726
+394,Belgium,BEL,2020,4.978
+395,Belgium,BEL,2021,4.458
+396,Belgium,BEL,2022,4.5
+397,Belgium,BEL,2023,5.036
+398,Belgium,BEL,2024,4.669
+399,Belize,BLZ,2006,1.668
+400,Belize,BLZ,2007,1.681
+401,Belize,BLZ,2008,1.705
+402,Belize,BLZ,2009,1.757
+403,Belize,BLZ,2010,1.639
+404,Belize,BLZ,2011,1.682
+405,Belize,BLZ,2012,1.645
+406,Belize,BLZ,2013,1.666
+407,Belize,BLZ,2014,1.726
+408,Belize,BLZ,2015,1.793
+409,Belize,BLZ,2016,1.67
+410,Belize,BLZ,2017,1.653
+411,Belize,BLZ,2018,1.767
+412,Belize,BLZ,2019,1.793
+413,Belize,BLZ,2020,1.708
+414,Belize,BLZ,2021,1.695
+415,Belize,BLZ,2022,1.626
+416,Belize,BLZ,2023,1.652
+417,Belize,BLZ,2024,1.604
+418,Benin,BEN,2006,2.743
+419,Benin,BEN,2007,2.765
+420,Benin,BEN,2008,2.91
+421,Benin,BEN,2009,2.631
+422,Benin,BEN,2010,2.693
+423,Benin,BEN,2011,2.672
+424,Benin,BEN,2012,2.699
+425,Benin,BEN,2013,2.757
+426,Benin,BEN,2014,2.717
+427,Benin,BEN,2015,3.048
+428,Benin,BEN,2016,2.918
+429,Benin,BEN,2017,2.762
+430,Benin,BEN,2018,2.879
+431,Benin,BEN,2019,2.78
+432,Benin,BEN,2020,3.12
+433,Benin,BEN,2021,2.911
+434,Benin,BEN,2022,2.991
+435,Benin,BEN,2023,2.798
+436,Benin,BEN,2024,3.192
+437,Bermuda,BMU,2006,6.746
+438,Bermuda,BMU,2007,6.542
+439,Bermuda,BMU,2008,6.637
+440,Bermuda,BMU,2009,6.818
+441,Bermuda,BMU,2010,7.468
+442,Bermuda,BMU,2011,6.728
+443,Bermuda,BMU,2012,6.467
+444,Bermuda,BMU,2013,6.248
+445,Bermuda,BMU,2014,6.22
+446,Bermuda,BMU,2015,6.468
+447,Bermuda,BMU,2016,6.517
+448,Bermuda,BMU,2017,6.498
+449,Bermuda,BMU,2018,6.524
+450,Bermuda,BMU,2019,6.135
+451,Bermuda,BMU,2020,6.706
+452,Bermuda,BMU,2021,6.692
+453,Bermuda,BMU,2022,6.193
+454,Bermuda,BMU,2023,6.937
+455,Bermuda,BMU,2024,6.641
+456,Bhutan,BTN,2006,1.781
+457,Bhutan,BTN,2007,1.753
+458,Bhutan,BTN,2008,1.834
+459,Bhutan,BTN,2009,1.802
+460,Bhutan,BTN,2010,1.834
+461,Bhutan,BTN,2011,1.787
+462,Bhutan,BTN,2012,1.884
+463,Bhutan,BTN,2013,1.818
+464,Bhutan,BTN,2014,1.833
+465,Bhutan,BTN,2015,1.909
+466,Bhutan,BTN,2016,1.843
+467,Bhutan,BTN,2017,1.815
+468,Bhutan,BTN,2018,1.79
+469,Bhutan,BTN,2019,1.773
+470,Bhutan,BTN,2020,1.791
+471,Bhutan,BTN,2021,1.766
+472,Bhutan,BTN,2022,1.796
+473,Bhutan,BTN,2023,1.812
+474,Bhutan,BTN,2024,1.748
+475,Bolivia,BOL,2006,3.486
+476,Bolivia,BOL,2007,3.546
+477,Bolivia,BOL,2008,3.198
+478,Bolivia,BOL,2009,3.487
+479,Bolivia,BOL,2010,3.678
+480,Bolivia,BOL,2011,3.376
+481,Bolivia,BOL,2012,3.634
+482,Bolivia,BOL,2013,3.407
+483,Bolivia,BOL,2014,3.657
+484,Bolivia,BOL,2015,3.656
+485,Bolivia,BOL,2016,3.521
+486,Bolivia,BOL,2017,3.564
+487,Bolivia,BOL,2018,3.511
+488,Bolivia,BOL,2019,3.669
+489,Bolivia,BOL,2020,3.517
+490,Bolivia,BOL,2021,3.307
+491,Bolivia,BOL,2022,3.668
+492,Bolivia,BOL,2023,3.761
+493,Bolivia,BOL,2024,3.704
+494,Bonaire Sint Eustatius and Saba,BES,2006,7.71
+495,Bonaire Sint Eustatius and Saba,BES,2007,7.713
+496,Bonaire Sint Eustatius and Saba,BES,2008,7.408
+497,Bonaire Sint Eustatius and Saba,BES,2009,7.978
+498,Bonaire Sint Eustatius and Saba,BES,2010,6.728
+499,Bonaire Sint Eustatius and Saba,BES,2011,6.939
+500,Bonaire Sint Eustatius and Saba,BES,2012,7.334
+501,Bonaire Sint Eustatius and Saba,BES,2013,7.677
+502,Bonaire Sint Eustatius and Saba,BES,2014,8.051
+503,Bonaire Sint Eustatius and Saba,BES,2015,8.532
+504,Bonaire Sint Eustatius and Saba,BES,2016,7.764
+505,Bonaire Sint Eustatius and Saba,BES,2017,7.65
+506,Bonaire Sint Eustatius and Saba,BES,2018,8.143
+507,Bonaire Sint Eustatius and Saba,BES,2019,7.897
+508,Bonaire Sint Eustatius and Saba,BES,2020,7.835
+509,Bonaire Sint Eustatius and Saba,BES,2021,8.021
+510,Bonaire Sint Eustatius and Saba,BES,2022,7.597
+511,Bonaire Sint Eustatius and Saba,BES,2023,7.648
+512,Bonaire Sint Eustatius and Saba,BES,2024,7.391
+513,Bosnia and Herzegovina,BIH,2006,2.122
+514,Bosnia and Herzegovina,BIH,2007,2.146
+515,Bosnia and Herzegovina,BIH,2008,2.217
+516,Bosnia and Herzegovina,BIH,2009,2.18
+517,Bosnia and Herzegovina,BIH,2010,2.206
+518,Bosnia and Herzegovina,BIH,2011,2.08
+519,Bosnia and Herzegovina,BIH,2012,2.218
+520,Bosnia and Herzegovina,BIH,2013,2.158
+521,Bosnia and Herzegovina,BIH,2014,2.035
+522,Bosnia and Herzegovina,BIH,2015,2.066
+523,Bosnia and Herzegovina,BIH,2016,2.16
+524,Bosnia and Herzegovina,BIH,2017,2.264
+525,Bosnia and Herzegovina,BIH,2018,2.066
+526,Bosnia and Herzegovina,BIH,2019,2.25
+527,Bosnia and Herzegovina,BIH,2020,2.193
+528,Bosnia and Herzegovina,BIH,2021,2.186
+529,Bosnia and Herzegovina,BIH,2022,2.083
+530,Bosnia and Herzegovina,BIH,2023,2.185
+531,Bosnia and Herzegovina,BIH,2024,2.071
+532,Botswana,BWA,2006,3.9
+533,Botswana,BWA,2007,4.104
+534,Botswana,BWA,2008,4.029
+535,Botswana,BWA,2009,3.945
+536,Botswana,BWA,2010,3.942
+537,Botswana,BWA,2011,3.891
+538,Botswana,BWA,2012,4.028
+539,Botswana,BWA,2013,4.059
+540,Botswana,BWA,2014,3.957
+541,Botswana,BWA,2015,4.045
+542,Botswana,BWA,2016,4.02
+543,Botswana,BWA,2017,4.077
+544,Botswana,BWA,2018,4.18
+545,Botswana,BWA,2019,4.083
+546,Botswana,BWA,2020,4.189
+547,Botswana,BWA,2021,4.006
+548,Botswana,BWA,2022,4.231
+549,Botswana,BWA,2023,4.179
+550,Botswana,BWA,2024,4.188
+551,Brazil,BRA,2006,1.353
+552,Brazil,BRA,2007,1.427
+553,Brazil,BRA,2008,1.315
+554,Brazil,BRA,2009,1.271
+555,Brazil,BRA,2010,1.4
+556,Brazil,BRA,2011,1.341
+557,Brazil,BRA,2012,1.347
+558,Brazil,BRA,2013,1.351
+559,Brazil,BRA,2014,1.37
+560,Brazil,BRA,2015,1.417
+561,Brazil,BRA,2016,1.438
+562,Brazil,BRA,2017,1.437
+563,Brazil,BRA,2018,1.353
+564,Brazil,BRA,2019,1.366
+565,Brazil,BRA,2020,1.41
+566,Brazil,BRA,2021,1.336
+567,Brazil,BRA,2022,1.383
+568,Brazil,BRA,2023,1.389
+569,Brazil,BRA,2024,1.451
+570,British Indian Ocean Territory,IOT,2006,5.817
+571,British Indian Ocean Territory,IOT,2007,6.226
+572,British Indian Ocean Territory,IOT,2008,5.888
+573,British Indian Ocean Territory,IOT,2009,5.996
+574,British Indian Ocean Territory,IOT,2010,5.575
+575,British Indian Ocean Territory,IOT,2011,6.328
+576,British Indian Ocean Territory,IOT,2012,5.998
+577,British Indian Ocean Territory,IOT,2013,5.485
+578,British Indian Ocean Territory,IOT,2014,5.414
+579,British Indian Ocean Territory,IOT,2015,5.518
+580,British Indian Ocean Territory,IOT,2016,5.295
+581,British Indian Ocean Territory,IOT,2017,5.61
+582,British Indian Ocean Territory,IOT,2018,6.012
+583,British Indian Ocean Territory,IOT,2019,5.537
+584,British Indian Ocean Territory,IOT,2020,5.397
+585,British Indian Ocean Territory,IOT,2021,5.922
+586,British Indian Ocean Territory,IOT,2022,5.777
+587,British Indian Ocean Territory,IOT,2023,6.404
+588,British Indian Ocean Territory,IOT,2024,5.736
+589,British Virgin Islands,VGB,2006,6.261
+590,British Virgin Islands,VGB,2007,6.12
+591,British Virgin Islands,VGB,2008,6.488
+592,British Virgin Islands,VGB,2009,6.438
+593,British Virgin Islands,VGB,2010,5.97
+594,British Virgin Islands,VGB,2011,6.303
+595,British Virgin Islands,VGB,2012,6.228
+596,British Virgin Islands,VGB,2013,6.596
+597,British Virgin Islands,VGB,2014,6.197
+598,British Virgin Islands,VGB,2015,6.269
+599,British Virgin Islands,VGB,2016,5.946
+600,British Virgin Islands,VGB,2017,6.325
+601,British Virgin Islands,VGB,2018,6.861
+602,British Virgin Islands,VGB,2019,6.264
+603,British Virgin Islands,VGB,2020,6.219
+604,British Virgin Islands,VGB,2021,6.685
+605,British Virgin Islands,VGB,2022,6.69
+606,British Virgin Islands,VGB,2023,6.181
+607,British Virgin Islands,VGB,2024,5.798
+608,Brunei,BRN,2006,1.202
+609,Brunei,BRN,2007,1.358
+610,Brunei,BRN,2008,1.244
+611,Brunei,BRN,2009,1.282
+612,Brunei,BRN,2010,1.279
+613,Brunei,BRN,2011,1.255
+614,Brunei,BRN,2012,1.239
+615,Brunei,BRN,2013,1.267
+616,Brunei,BRN,2014,1.22
+617,Brunei,BRN,2015,1.306
+618,Brunei,BRN,2016,1.325
+619,Brunei,BRN,2017,1.22
+620,Brunei,BRN,2018,1.222
+621,Brunei,BRN,2019,1.278
+622,Brunei,BRN,2020,1.282
+623,Brunei,BRN,2021,1.241
+624,Brunei,BRN,2022,1.251
+625,Brunei,BRN,2023,1.208
+626,Brunei,BRN,2024,1.297
+627,Bulgaria,BGR,2006,2.742
+628,Bulgaria,BGR,2007,2.785
+629,Bulgaria,BGR,2008,2.653
+630,Bulgaria,BGR,2009,2.646
+631,Bulgaria,BGR,2010,2.71
+632,Bulgaria,BGR,2011,2.598
+633,Bulgaria,BGR,2012,2.788
+634,Bulgaria,BGR,2013,2.711
+635,Bulgaria,BGR,2014,2.685
+636,Bulgaria,BGR,2015,2.839
+637,Bulgaria,BGR,2016,2.728
+638,Bulgaria,BGR,2017,2.849
+639,Bulgaria,BGR,2018,2.732
+640,Bulgaria,BGR,2019,2.8
+641,Bulgaria,BGR,2020,2.773
+642,Bulgaria,BGR,2021,2.81
+643,Bulgaria,BGR,2022,2.795
+644,Bulgaria,BGR,2023,2.881
+645,Bulgaria,BGR,2024,2.706
+646,Burkina Faso,BFA,2006,3.087
+647,Burkina Faso,BFA,2007,3.237
+648,Burkina Faso,BFA,2008,3.248
+649,Burkina Faso,BFA,2009,2.96
+650,Burkina Faso,BFA,2010,2.934
+651,Burkina Faso,BFA,2011,2.948
+652,Burkina Faso,BFA,2012,3.071
+653,Burkina Faso,BFA,2013,2.997
+654,Burkina Faso,BFA,2014,2.981
+655,Burkina Faso,BFA,2015,3.078
+656,Burkina Faso,BFA,2016,3.057
+657,Burkina Faso,BFA,2017,2.946
+658,Burkina Faso,BFA,2018,3.038
+659,Burkina Faso,BFA,2019,2.908
+660,Burkina Faso,BFA,2020,3.137
+661,Burkina Faso,BFA,2021,3.064
+662,Burkina Faso,BFA,2022,3.115
+663,Burkina Faso,BFA,2023,2.967
+664,Burkina Faso,BFA,2024,3.174
+665,Burundi,BDI,2006,1.918
+666,Burundi,BDI,2007,1.816
+667,Burundi,BDI,2008,1.785
+668,Burundi,BDI,2009,1.865
+669,Burundi,BDI,2010,1.851
+670,Burundi,BDI,2011,1.775
+671,Burundi,BDI,2012,1.733
+672,Burundi,BDI,2013,1.782
+673,Burundi,BDI,2014,1.85
+674,Burundi,BDI,2015,1.827
+675,Burundi,BDI,2016,1.803
+676,Burundi,BDI,2017,1.917
+677,Burundi,BDI,2018,1.857
+678,Burundi,BDI,2019,1.855
+679,Burundi,BDI,2020,1.773
+680,Burundi,BDI,2021,1.835
+681,Burundi,BDI,2022,1.776
+682,Burundi,BDI,2023,1.829
+683,Burundi,BDI,2024,1.767
+684,Cambodia,KHM,2006,2.307
+685,Cambodia,KHM,2007,2.411
+686,Cambodia,KHM,2008,2.409
+687,Cambodia,KHM,2009,2.534
+688,Cambodia,KHM,2010,2.375
+689,Cambodia,KHM,2011,2.486
+690,Cambodia,KHM,2012,2.412
+691,Cambodia,KHM,2013,2.508
+692,Cambodia,KHM,2014,2.37
+693,Cambodia,KHM,2015,2.423
+694,Cambodia,KHM,2016,2.798
+695,Cambodia,KHM,2017,2.599
+696,Cambodia,KHM,2018,2.572
+697,Cambodia,KHM,2019,2.679
+698,Cambodia,KHM,2020,2.431
+699,Cambodia,KHM,2021,2.456
+700,Cambodia,KHM,2022,2.316
+701,Cambodia,KHM,2023,2.63
+702,Cambodia,KHM,2024,2.701
+703,Cameroon,CMR,2006,2.601
+704,Cameroon,CMR,2007,2.693
+705,Cameroon,CMR,2008,2.45
+706,Cameroon,CMR,2009,2.279
+707,Cameroon,CMR,2010,2.387
+708,Cameroon,CMR,2011,2.52
+709,Cameroon,CMR,2012,2.437
+710,Cameroon,CMR,2013,2.333
+711,Cameroon,CMR,2014,2.45
+712,Cameroon,CMR,2015,2.5
+713,Cameroon,CMR,2016,2.421
+714,Cameroon,CMR,2017,2.387
+715,Cameroon,CMR,2018,2.351
+716,Cameroon,CMR,2019,2.39
+717,Cameroon,CMR,2020,2.516
+718,Cameroon,CMR,2021,2.516
+719,Cameroon,CMR,2022,2.6
+720,Cameroon,CMR,2023,2.367
+721,Cameroon,CMR,2024,2.692
+722,Canada,CAN,2006,3.339
+723,Canada,CAN,2007,3.287
+724,Canada,CAN,2008,3.433
+725,Canada,CAN,2009,3.276
+726,Canada,CAN,2010,3.383
+727,Canada,CAN,2011,3.373
+728,Canada,CAN,2012,3.327
+729,Canada,CAN,2013,3.25
+730,Canada,CAN,2014,3.352
+731,Canada,CAN,2015,3.325
+732,Canada,CAN,2016,3.269
+733,Canada,CAN,2017,3.401
+734,Canada,CAN,2018,3.307
+735,Canada,CAN,2019,3.37
+736,Canada,CAN,2020,3.329
+737,Canada,CAN,2021,3.423
+738,Canada,CAN,2022,3.383
+739,Canada,CAN,2023,3.31
+740,Canada,CAN,2024,3.305
+741,Cape Verde,CPV,2006,5.88
+742,Cape Verde,CPV,2007,6.317
+743,Cape Verde,CPV,2008,5.902
+744,Cape Verde,CPV,2009,6.122
+745,Cape Verde,CPV,2010,5.233
+746,Cape Verde,CPV,2011,6.102
+747,Cape Verde,CPV,2012,5.947
+748,Cape Verde,CPV,2013,6.071
+749,Cape Verde,CPV,2014,6.257
+750,Cape Verde,CPV,2015,6.043
+751,Cape Verde,CPV,2016,5.885
+752,Cape Verde,CPV,2017,5.794
+753,Cape Verde,CPV,2018,6.275
+754,Cape Verde,CPV,2019,5.915
+755,Cape Verde,CPV,2020,5.757
+756,Cape Verde,CPV,2021,6.097
+757,Cape Verde,CPV,2022,5.926
+758,Cape Verde,CPV,2023,5.57
+759,Cape Verde,CPV,2024,5.725
+760,Cayman Islands,CYM,2006,5.689
+761,Cayman Islands,CYM,2007,5.781
+762,Cayman Islands,CYM,2008,6.078
+763,Cayman Islands,CYM,2009,5.849
+764,Cayman Islands,CYM,2010,6.141
+765,Cayman Islands,CYM,2011,5.858
+766,Cayman Islands,CYM,2012,5.984
+767,Cayman Islands,CYM,2013,5.878
+768,Cayman Islands,CYM,2014,5.462
+769,Cayman Islands,CYM,2015,5.595
+770,Cayman Islands,CYM,2016,6.189
+771,Cayman Islands,CYM,2017,6.331
+772,Cayman Islands,CYM,2018,6.137
+773,Cayman Islands,CYM,2019,5.45
+774,Cayman Islands,CYM,2020,5.698
+775,Cayman Islands,CYM,2021,5.676
+776,Cayman Islands,CYM,2022,5.643
+777,Cayman Islands,CYM,2023,5.407
+778,Cayman Islands,CYM,2024,5.968
+779,Central African Republic,CAF,2006,2.806
+780,Central African Republic,CAF,2007,2.879
+781,Central African Republic,CAF,2008,2.6
+782,Central African Republic,CAF,2009,2.454
+783,Central African Republic,CAF,2010,2.358
+784,Central African Republic,CAF,2011,2.576
+785,Central African Republic,CAF,2012,2.562
+786,Central African Republic,CAF,2013,2.464
+787,Central African Republic,CAF,2014,2.467
+788,Central African Republic,CAF,2015,2.581
+789,Central African Republic,CAF,2016,2.602
+790,Central African Republic,CAF,2017,2.5
+791,Central African Republic,CAF,2018,2.515
+792,Central African Republic,CAF,2019,2.515
+793,Central African Republic,CAF,2020,2.76
+794,Central African Republic,CAF,2021,2.579
+795,Central African Republic,CAF,2022,2.566
+796,Central African Republic,CAF,2023,2.432
+797,Central African Republic,CAF,2024,2.694
+798,Chad,TCD,2006,4.004
+799,Chad,TCD,2007,4.173
+800,Chad,TCD,2008,4.19
+801,Chad,TCD,2009,3.908
+802,Chad,TCD,2010,3.86
+803,Chad,TCD,2011,4.119
+804,Chad,TCD,2012,3.93
+805,Chad,TCD,2013,3.813
+806,Chad,TCD,2014,3.856
+807,Chad,TCD,2015,4.137
+808,Chad,TCD,2016,4.062
+809,Chad,TCD,2017,4.06
+810,Chad,TCD,2018,3.863
+811,Chad,TCD,2019,3.799
+812,Chad,TCD,2020,3.836
+813,Chad,TCD,2021,4.033
+814,Chad,TCD,2022,3.934
+815,Chad,TCD,2023,3.778
+816,Chad,TCD,2024,3.908
+817,Chile,CHL,2006,3.999
+818,Chile,CHL,2007,4.079
+819,Chile,CHL,2008,3.984
+820,Chile,CHL,2009,4.21
+821,Chile,CHL,2010,4.16
+822,Chile,CHL,2011,3.951
+823,Chile,CHL,2012,4.171
+824,Chile,CHL,2013,4.185
+825,Chile,CHL,2014,4.081
+826,Chile,CHL,2015,4.022
+827,Chile,CHL,2016,3.812
+828,Chile,CHL,2017,4.034
+829,Chile,CHL,2018,3.888
+830,Chile,CHL,2019,4.067
+831,Chile,CHL,2020,3.983
+832,Chile,CHL,2021,3.943
+833,Chile,CHL,2022,4.041
+834,Chile,CHL,2023,4.133
+835,Chile,CHL,2024,4.028
+836,China,CHN,2006,3.93
+837,China,CHN,2007,3.805
+838,China,CHN,2008,3.906
+839,China,CHN,2009,4.037
+840,China,CHN,2010,4.043
+841,China,CHN,2011,3.83
+842,China,CHN,2012,4.086
+843,China,CHN,2013,3.887
+844,China,CHN,2014,3.862
+845,China,CHN,2015,3.886
+846,China,CHN,2016,3.928
+847,China,CHN,2017,3.925
+848,China,CHN,2018,3.878
+849,China,CHN,2019,3.908
+850,China,CHN,2020,3.878
+851,China,CHN,2021,3.893
+852,China,CHN,2022,3.849
+853,China,CHN,2023,3.912
+854,China,CHN,2024,3.818
+855,Christmas Island,CXR,2006,6.557
+856,Christmas Island,CXR,2007,6.148
+857,Christmas Island,CXR,2008,6.683
+858,Christmas Island,CXR,2009,6.111
+859,Christmas Island,CXR,2010,5.912
+860,Christmas Island,CXR,2011,6.378
+861,Christmas Island,CXR,2012,6.53
+862,Christmas Island,CXR,2013,6.218
+863,Christmas Island,CXR,2014,5.999
+864,Christmas Island,CXR,2015,5.907
+865,Christmas Island,CXR,2016,5.434
+866,Christmas Island,CXR,2017,6.258
+867,Christmas Island,CXR,2018,6.362
+868,Christmas Island,CXR,2019,6.417
+869,Christmas Island,CXR,2020,6.103
+870,Christmas Island,CXR,2021,6.084
+871,Christmas Island,CXR,2022,5.755
+872,Christmas Island,CXR,2023,6.288
+873,Christmas Island,CXR,2024,6.225
+874,Cocos Islands,CCK,2006,7.28
+875,Cocos Islands,CCK,2007,7.113
+876,Cocos Islands,CCK,2008,6.937
+877,Cocos Islands,CCK,2009,7.034
+878,Cocos Islands,CCK,2010,6.718
+879,Cocos Islands,CCK,2011,6.395
+880,Cocos Islands,CCK,2012,6.438
+881,Cocos Islands,CCK,2013,7.378
+882,Cocos Islands,CCK,2014,6.869
+883,Cocos Islands,CCK,2015,6.343
+884,Cocos Islands,CCK,2016,6.688
+885,Cocos Islands,CCK,2017,7.205
+886,Cocos Islands,CCK,2018,6.728
+887,Cocos Islands,CCK,2019,6.936
+888,Cocos Islands,CCK,2020,6.728
+889,Cocos Islands,CCK,2021,6.536
+890,Cocos Islands,CCK,2022,6.412
+891,Cocos Islands,CCK,2023,6.982
+892,Cocos Islands,CCK,2024,6.743
+893,Colombia,COL,2006,1.675
+894,Colombia,COL,2007,1.683
+895,Colombia,COL,2008,1.744
+896,Colombia,COL,2009,1.651
+897,Colombia,COL,2010,1.541
+898,Colombia,COL,2011,1.523
+899,Colombia,COL,2012,1.595
+900,Colombia,COL,2013,1.589
+901,Colombia,COL,2014,1.662
+902,Colombia,COL,2015,1.717
+903,Colombia,COL,2016,1.583
+904,Colombia,COL,2017,1.572
+905,Colombia,COL,2018,1.668
+906,Colombia,COL,2019,1.592
+907,Colombia,COL,2020,1.604
+908,Colombia,COL,2021,1.8
+909,Colombia,COL,2022,1.626
+910,Colombia,COL,2023,1.56
+911,Colombia,COL,2024,1.573
+912,Comoros,COM,2006,4.322
+913,Comoros,COM,2007,4.292
+914,Comoros,COM,2008,4.284
+915,Comoros,COM,2009,4.193
+916,Comoros,COM,2010,4.307
+917,Comoros,COM,2011,4.079
+918,Comoros,COM,2012,4.357
+919,Comoros,COM,2013,3.993
+920,Comoros,COM,2014,4.298
+921,Comoros,COM,2015,4.44
+922,Comoros,COM,2016,4.404
+923,Comoros,COM,2017,4.009
+924,Comoros,COM,2018,4.29
+925,Comoros,COM,2019,4.178
+926,Comoros,COM,2020,4.319
+927,Comoros,COM,2021,4.268
+928,Comoros,COM,2022,4.136
+929,Comoros,COM,2023,3.969
+930,Comoros,COM,2024,4.256
+931,Congo,COG,2006,0.825
+932,Congo,COG,2007,0.832
+933,Congo,COG,2008,0.83
+934,Congo,COG,2009,0.795
+935,Congo,COG,2010,0.809
+936,Congo,COG,2011,0.8
+937,Congo,COG,2012,0.814
+938,Congo,COG,2013,0.806
+939,Congo,COG,2014,0.797
+940,Congo,COG,2015,0.821
+941,Congo,COG,2016,0.802
+942,Congo,COG,2017,0.772
+943,Congo,COG,2018,0.801
+944,Congo,COG,2019,0.795
+945,Congo,COG,2020,0.802
+946,Congo,COG,2021,0.813
+947,Congo,COG,2022,0.799
+948,Congo,COG,2023,0.78
+949,Congo,COG,2024,0.818
+950,Cook Islands,COK,2006,6.342
+951,Cook Islands,COK,2007,6.402
+952,Cook Islands,COK,2008,6.171
+953,Cook Islands,COK,2009,5.826
+954,Cook Islands,COK,2010,6.518
+955,Cook Islands,COK,2011,6.105
+956,Cook Islands,COK,2012,6.226
+957,Cook Islands,COK,2013,6.193
+958,Cook Islands,COK,2014,5.999
+959,Cook Islands,COK,2015,5.809
+960,Cook Islands,COK,2016,6.287
+961,Cook Islands,COK,2017,6.07
+962,Cook Islands,COK,2018,5.869
+963,Cook Islands,COK,2019,6.291
+964,Cook Islands,COK,2020,6.032
+965,Cook Islands,COK,2021,5.886
+966,Cook Islands,COK,2022,6.348
+967,Cook Islands,COK,2023,6.257
+968,Cook Islands,COK,2024,6.422
+969,Costa Rica,CRI,2006,1.027
+970,Costa Rica,CRI,2007,1.051
+971,Costa Rica,CRI,2008,1.046
+972,Costa Rica,CRI,2009,1.069
+973,Costa Rica,CRI,2010,1.067
+974,Costa Rica,CRI,2011,0.983
+975,Costa Rica,CRI,2012,1.028
+976,Costa Rica,CRI,2013,1.002
+977,Costa Rica,CRI,2014,0.941
+978,Costa Rica,CRI,2015,1.054
+979,Costa Rica,CRI,2016,1.014
+980,Costa Rica,CRI,2017,1.042
+981,Costa Rica,CRI,2018,0.993
+982,Costa Rica,CRI,2019,0.999
+983,Costa Rica,CRI,2020,1.036
+984,Costa Rica,CRI,2021,0.902
+985,Costa Rica,CRI,2022,0.984
+986,Costa Rica,CRI,2023,1.048
+987,Costa Rica,CRI,2024,1.011
+988,Cote d'Ivoire,CIV,2006,2.932
+989,Cote d'Ivoire,CIV,2007,3.034
+990,Cote d'Ivoire,CIV,2008,2.963
+991,Cote d'Ivoire,CIV,2009,2.68
+992,Cote d'Ivoire,CIV,2010,2.678
+993,Cote d'Ivoire,CIV,2011,2.637
+994,Cote d'Ivoire,CIV,2012,2.753
+995,Cote d'Ivoire,CIV,2013,2.825
+996,Cote d'Ivoire,CIV,2014,2.622
+997,Cote d'Ivoire,CIV,2015,2.808
+998,Cote d'Ivoire,CIV,2016,2.802
+999,Cote d'Ivoire,CIV,2017,2.547
+1000,Cote d'Ivoire,CIV,2018,2.72
+1001,Cote d'Ivoire,CIV,2019,2.624
+1002,Cote d'Ivoire,CIV,2020,2.659
+1003,Cote d'Ivoire,CIV,2021,2.533
+1004,Cote d'Ivoire,CIV,2022,2.68
+1005,Cote d'Ivoire,CIV,2023,2.663
+1006,Cote d'Ivoire,CIV,2024,2.88
+1007,Croatia,HRV,2006,2.899
+1008,Croatia,HRV,2007,2.875
+1009,Croatia,HRV,2008,2.877
+1010,Croatia,HRV,2009,2.937
+1011,Croatia,HRV,2010,2.881
+1012,Croatia,HRV,2011,2.935
+1013,Croatia,HRV,2012,3.081
+1014,Croatia,HRV,2013,2.862
+1015,Croatia,HRV,2014,2.788
+1016,Croatia,HRV,2015,2.898
+1017,Croatia,HRV,2016,2.859
+1018,Croatia,HRV,2017,3.005
+1019,Croatia,HRV,2018,2.826
+1020,Croatia,HRV,2019,2.973
+1021,Croatia,HRV,2020,2.877
+1022,Croatia,HRV,2021,2.948
+1023,Croatia,HRV,2022,2.745
+1024,Croatia,HRV,2023,2.928
+1025,Croatia,HRV,2024,2.741
+1026,Cuba,CUB,2006,4.36
+1027,Cuba,CUB,2007,4.19
+1028,Cuba,CUB,2008,4.187
+1029,Cuba,CUB,2009,3.945
+1030,Cuba,CUB,2010,3.987
+1031,Cuba,CUB,2011,3.901
+1032,Cuba,CUB,2012,3.952
+1033,Cuba,CUB,2013,3.977
+1034,Cuba,CUB,2014,3.818
+1035,Cuba,CUB,2015,4.049
+1036,Cuba,CUB,2016,3.925
+1037,Cuba,CUB,2017,4.086
+1038,Cuba,CUB,2018,3.972
+1039,Cuba,CUB,2019,3.475
+1040,Cuba,CUB,2020,4.378
+1041,Cuba,CUB,2021,3.937
+1042,Cuba,CUB,2022,3.607
+1043,Cuba,CUB,2023,3.482
+1044,Cuba,CUB,2024,3.825
+1045,Curacao,CUW,2006,7.944
+1046,Curacao,CUW,2007,7.93
+1047,Curacao,CUW,2008,7.602
+1048,Curacao,CUW,2009,8.167
+1049,Curacao,CUW,2010,6.933
+1050,Curacao,CUW,2011,7.103
+1051,Curacao,CUW,2012,7.558
+1052,Curacao,CUW,2013,7.955
+1053,Curacao,CUW,2014,8.373
+1054,Curacao,CUW,2015,8.82
+1055,Curacao,CUW,2016,8.007
+1056,Curacao,CUW,2017,7.899
+1057,Curacao,CUW,2018,8.451
+1058,Curacao,CUW,2019,8.162
+1059,Curacao,CUW,2020,8.103
+1060,Curacao,CUW,2021,8.318
+1061,Curacao,CUW,2022,7.845
+1062,Curacao,CUW,2023,7.899
+1063,Curacao,CUW,2024,7.628
+1064,Cyprus,CYP,2006,4.142
+1065,Cyprus,CYP,2007,3.867
+1066,Cyprus,CYP,2008,4.087
+1067,Cyprus,CYP,2009,4.202
+1068,Cyprus,CYP,2010,3.982
+1069,Cyprus,CYP,2011,3.932
+1070,Cyprus,CYP,2012,4.066
+1071,Cyprus,CYP,2013,4.292
+1072,Cyprus,CYP,2014,3.941
+1073,Cyprus,CYP,2015,4.109
+1074,Cyprus,CYP,2016,4.177
+1075,Cyprus,CYP,2017,3.738
+1076,Cyprus,CYP,2018,3.778
+1077,Cyprus,CYP,2019,3.898
+1078,Cyprus,CYP,2020,4.043
+1079,Cyprus,CYP,2021,4.024
+1080,Cyprus,CYP,2022,3.793
+1081,Cyprus,CYP,2023,3.75
+1082,Cyprus,CYP,2024,3.92
+1083,Czechia,CZE,2006,3.962
+1084,Czechia,CZE,2007,4.447
+1085,Czechia,CZE,2008,4.29
+1086,Czechia,CZE,2009,4.131
+1087,Czechia,CZE,2010,4.049
+1088,Czechia,CZE,2011,4.062
+1089,Czechia,CZE,2012,4.095
+1090,Czechia,CZE,2013,4.032
+1091,Czechia,CZE,2014,4.113
+1092,Czechia,CZE,2015,4.169
+1093,Czechia,CZE,2016,3.847
+1094,Czechia,CZE,2017,4.22
+1095,Czechia,CZE,2018,4.185
+1096,Czechia,CZE,2019,4.268
+1097,Czechia,CZE,2020,4.159
+1098,Czechia,CZE,2021,3.843
+1099,Czechia,CZE,2022,4.106
+1100,Czechia,CZE,2023,4.288
+1101,Czechia,CZE,2024,4.222
+1102,Democratic Republic of Congo,COD,2006,0.799
+1103,Democratic Republic of Congo,COD,2007,0.798
+1104,Democratic Republic of Congo,COD,2008,0.772
+1105,Democratic Republic of Congo,COD,2009,0.756
+1106,Democratic Republic of Congo,COD,2010,0.756
+1107,Democratic Republic of Congo,COD,2011,0.76
+1108,Democratic Republic of Congo,COD,2012,0.768
+1109,Democratic Republic of Congo,COD,2013,0.758
+1110,Democratic Republic of Congo,COD,2014,0.751
+1111,Democratic Republic of Congo,COD,2015,0.763
+1112,Democratic Republic of Congo,COD,2016,0.771
+1113,Democratic Republic of Congo,COD,2017,0.749
+1114,Democratic Republic of Congo,COD,2018,0.769
+1115,Democratic Republic of Congo,COD,2019,0.752
+1116,Democratic Republic of Congo,COD,2020,0.771
+1117,Democratic Republic of Congo,COD,2021,0.768
+1118,Democratic Republic of Congo,COD,2022,0.764
+1119,Democratic Republic of Congo,COD,2023,0.754
+1120,Democratic Republic of Congo,COD,2024,0.783
+1121,Denmark,DNK,2006,5.066
+1122,Denmark,DNK,2007,5.595
+1123,Denmark,DNK,2008,5.388
+1124,Denmark,DNK,2009,5.163
+1125,Denmark,DNK,2010,4.911
+1126,Denmark,DNK,2011,5.561
+1127,Denmark,DNK,2012,5.427
+1128,Denmark,DNK,2013,5.243
+1129,Denmark,DNK,2014,5.363
+1130,Denmark,DNK,2015,5.794
+1131,Denmark,DNK,2016,5.161
+1132,Denmark,DNK,2017,5.499
+1133,Denmark,DNK,2018,5.13
+1134,Denmark,DNK,2019,5.363
+1135,Denmark,DNK,2020,5.527
+1136,Denmark,DNK,2021,5.018
+1137,Denmark,DNK,2022,5.369
+1138,Denmark,DNK,2023,5.402
+1139,Denmark,DNK,2024,5.417
+1140,Djibouti,DJI,2006,5.041
+1141,Djibouti,DJI,2007,4.958
+1142,Djibouti,DJI,2008,4.94
+1143,Djibouti,DJI,2009,5.158
+1144,Djibouti,DJI,2010,4.998
+1145,Djibouti,DJI,2011,5.097
+1146,Djibouti,DJI,2012,5.353
+1147,Djibouti,DJI,2013,4.992
+1148,Djibouti,DJI,2014,5.243
+1149,Djibouti,DJI,2015,5.128
+1150,Djibouti,DJI,2016,5.051
+1151,Djibouti,DJI,2017,4.948
+1152,Djibouti,DJI,2018,5.188
+1153,Djibouti,DJI,2019,5.092
+1154,Djibouti,DJI,2020,4.767
+1155,Djibouti,DJI,2021,4.867
+1156,Djibouti,DJI,2022,4.816
+1157,Djibouti,DJI,2023,4.981
+1158,Djibouti,DJI,2024,4.686
+1159,Dominica,DMA,2006,6.755
+1160,Dominica,DMA,2007,6.765
+1161,Dominica,DMA,2008,6.965
+1162,Dominica,DMA,2009,7.118
+1163,Dominica,DMA,2010,6.414
+1164,Dominica,DMA,2011,6.642
+1165,Dominica,DMA,2012,6.971
+1166,Dominica,DMA,2013,7.182
+1167,Dominica,DMA,2014,6.99
+1168,Dominica,DMA,2015,7.24
+1169,Dominica,DMA,2016,6.779
+1170,Dominica,DMA,2017,7.047
+1171,Dominica,DMA,2018,7.515
+1172,Dominica,DMA,2019,6.77
+1173,Dominica,DMA,2020,6.868
+1174,Dominica,DMA,2021,7.214
+1175,Dominica,DMA,2022,7.127
+1176,Dominica,DMA,2023,6.671
+1177,Dominica,DMA,2024,6.387
+1178,Dominican Republic,DOM,2006,2.233
+1179,Dominican Republic,DOM,2007,2.261
+1180,Dominican Republic,DOM,2008,2.306
+1181,Dominican Republic,DOM,2009,2.266
+1182,Dominican Republic,DOM,2010,2.175
+1183,Dominican Republic,DOM,2011,2.194
+1184,Dominican Republic,DOM,2012,2.273
+1185,Dominican Republic,DOM,2013,2.279
+1186,Dominican Republic,DOM,2014,2.205
+1187,Dominican Republic,DOM,2015,2.245
+1188,Dominican Republic,DOM,2016,2.122
+1189,Dominican Republic,DOM,2017,2.15
+1190,Dominican Republic,DOM,2018,2.214
+1191,Dominican Republic,DOM,2019,2.123
+1192,Dominican Republic,DOM,2020,2.191
+1193,Dominican Republic,DOM,2021,2.086
+1194,Dominican Republic,DOM,2022,2.177
+1195,Dominican Republic,DOM,2023,2.158
+1196,Dominican Republic,DOM,2024,1.963
+1197,East Timor,TLS,2006,1.985
+1198,East Timor,TLS,2007,1.838
+1199,East Timor,TLS,2008,1.993
+1200,East Timor,TLS,2009,1.762
+1201,East Timor,TLS,2010,1.871
+1202,East Timor,TLS,2011,1.869
+1203,East Timor,TLS,2012,1.771
+1204,East Timor,TLS,2013,1.821
+1205,East Timor,TLS,2014,1.862
+1206,East Timor,TLS,2015,1.94
+1207,East Timor,TLS,2016,1.691
+1208,East Timor,TLS,2017,1.843
+1209,East Timor,TLS,2018,1.934
+1210,East Timor,TLS,2019,1.892
+1211,East Timor,TLS,2020,1.886
+1212,East Timor,TLS,2021,1.812
+1213,East Timor,TLS,2022,1.802
+1214,East Timor,TLS,2023,1.963
+1215,East Timor,TLS,2024,2.012
+1216,Ecuador,ECU,2006,1.013
+1217,Ecuador,ECU,2007,1.044
+1218,Ecuador,ECU,2008,0.95
+1219,Ecuador,ECU,2009,0.958
+1220,Ecuador,ECU,2010,0.946
+1221,Ecuador,ECU,2011,0.951
+1222,Ecuador,ECU,2012,0.951
+1223,Ecuador,ECU,2013,0.96
+1224,Ecuador,ECU,2014,0.949
+1225,Ecuador,ECU,2015,0.973
+1226,Ecuador,ECU,2016,0.947
+1227,Ecuador,ECU,2017,0.947
+1228,Ecuador,ECU,2018,0.959
+1229,Ecuador,ECU,2019,0.949
+1230,Ecuador,ECU,2020,0.949
+1231,Ecuador,ECU,2021,0.951
+1232,Ecuador,ECU,2022,0.966
+1233,Ecuador,ECU,2023,0.946
+1234,Ecuador,ECU,2024,0.943
+1235,Egypt,EGY,2006,4.046
+1236,Egypt,EGY,2007,4.141
+1237,Egypt,EGY,2008,4.198
+1238,Egypt,EGY,2009,4.04
+1239,Egypt,EGY,2010,4.186
+1240,Egypt,EGY,2011,4.168
+1241,Egypt,EGY,2012,4.132
+1242,Egypt,EGY,2013,4.275
+1243,Egypt,EGY,2014,4.222
+1244,Egypt,EGY,2015,4.339
+1245,Egypt,EGY,2016,4.28
+1246,Egypt,EGY,2017,4.266
+1247,Egypt,EGY,2018,4.116
+1248,Egypt,EGY,2019,4.135
+1249,Egypt,EGY,2020,4.198
+1250,Egypt,EGY,2021,4.403
+1251,Egypt,EGY,2022,4.381
+1252,Egypt,EGY,2023,4.279
+1253,Egypt,EGY,2024,4.242
+1254,El Salvador,SLV,2006,2.446
+1255,El Salvador,SLV,2007,2.406
+1256,El Salvador,SLV,2008,2.498
+1257,El Salvador,SLV,2009,2.394
+1258,El Salvador,SLV,2010,2.558
+1259,El Salvador,SLV,2011,2.328
+1260,El Salvador,SLV,2012,2.324
+1261,El Salvador,SLV,2013,2.343
+1262,El Salvador,SLV,2014,2.318
+1263,El Salvador,SLV,2015,2.324
+1264,El Salvador,SLV,2016,2.54
+1265,El Salvador,SLV,2017,2.49
+1266,El Salvador,SLV,2018,2.504
+1267,El Salvador,SLV,2019,2.249
+1268,El Salvador,SLV,2020,2.444
+1269,El Salvador,SLV,2021,2.242
+1270,El Salvador,SLV,2022,2.262
+1271,El Salvador,SLV,2023,2.2
+1272,El Salvador,SLV,2024,2.412
+1273,Equatorial Guinea,GNQ,2006,0.727
+1274,Equatorial Guinea,GNQ,2007,0.7
+1275,Equatorial Guinea,GNQ,2008,0.663
+1276,Equatorial Guinea,GNQ,2009,0.668
+1277,Equatorial Guinea,GNQ,2010,0.658
+1278,Equatorial Guinea,GNQ,2011,0.679
+1279,Equatorial Guinea,GNQ,2012,0.683
+1280,Equatorial Guinea,GNQ,2013,0.68
+1281,Equatorial Guinea,GNQ,2014,0.683
+1282,Equatorial Guinea,GNQ,2015,0.686
+1283,Equatorial Guinea,GNQ,2016,0.679
+1284,Equatorial Guinea,GNQ,2017,0.662
+1285,Equatorial Guinea,GNQ,2018,0.677
+1286,Equatorial Guinea,GNQ,2019,0.702
+1287,Equatorial Guinea,GNQ,2020,0.698
+1288,Equatorial Guinea,GNQ,2021,0.672
+1289,Equatorial Guinea,GNQ,2022,0.688
+1290,Equatorial Guinea,GNQ,2023,0.673
+1291,Equatorial Guinea,GNQ,2024,0.717
+1292,Eritrea,ERI,2006,3.658
+1293,Eritrea,ERI,2007,3.88
+1294,Eritrea,ERI,2008,4.055
+1295,Eritrea,ERI,2009,3.861
+1296,Eritrea,ERI,2010,3.752
+1297,Eritrea,ERI,2011,3.965
+1298,Eritrea,ERI,2012,3.927
+1299,Eritrea,ERI,2013,3.779
+1300,Eritrea,ERI,2014,3.567
+1301,Eritrea,ERI,2015,3.737
+1302,Eritrea,ERI,2016,3.622
+1303,Eritrea,ERI,2017,3.752
+1304,Eritrea,ERI,2018,3.853
+1305,Eritrea,ERI,2019,3.66
+1306,Eritrea,ERI,2020,3.495
+1307,Eritrea,ERI,2021,3.712
+1308,Eritrea,ERI,2022,3.552
+1309,Eritrea,ERI,2023,3.352
+1310,Eritrea,ERI,2024,3.44
+1311,Estonia,EST,2006,4.7
+1312,Estonia,EST,2007,4.873
+1313,Estonia,EST,2008,5.115
+1314,Estonia,EST,2009,4.492
+1315,Estonia,EST,2010,4.431
+1316,Estonia,EST,2011,5.005
+1317,Estonia,EST,2012,4.879
+1318,Estonia,EST,2013,4.588
+1319,Estonia,EST,2014,4.607
+1320,Estonia,EST,2015,5.044
+1321,Estonia,EST,2016,4.739
+1322,Estonia,EST,2017,4.915
+1323,Estonia,EST,2018,4.61
+1324,Estonia,EST,2019,4.932
+1325,Estonia,EST,2020,5.393
+1326,Estonia,EST,2021,5.023
+1327,Estonia,EST,2022,4.868
+1328,Estonia,EST,2023,4.78
+1329,Estonia,EST,2024,4.773
+1330,Eswatini,SWZ,2006,2.961
+1331,Eswatini,SWZ,2007,3.159
+1332,Eswatini,SWZ,2008,3.065
+1333,Eswatini,SWZ,2009,3.003
+1334,Eswatini,SWZ,2010,3.037
+1335,Eswatini,SWZ,2011,2.954
+1336,Eswatini,SWZ,2012,2.951
+1337,Eswatini,SWZ,2013,2.989
+1338,Eswatini,SWZ,2014,2.96
+1339,Eswatini,SWZ,2015,2.918
+1340,Eswatini,SWZ,2016,2.999
+1341,Eswatini,SWZ,2017,2.996
+1342,Eswatini,SWZ,2018,2.987
+1343,Eswatini,SWZ,2019,3.022
+1344,Eswatini,SWZ,2020,3.001
+1345,Eswatini,SWZ,2021,3.076
+1346,Eswatini,SWZ,2022,2.839
+1347,Eswatini,SWZ,2023,2.963
+1348,Eswatini,SWZ,2024,2.992
+1349,Ethiopia,ETH,2006,2.751
+1350,Ethiopia,ETH,2007,2.789
+1351,Ethiopia,ETH,2008,2.911
+1352,Ethiopia,ETH,2009,2.834
+1353,Ethiopia,ETH,2010,2.689
+1354,Ethiopia,ETH,2011,2.862
+1355,Ethiopia,ETH,2012,2.913
+1356,Ethiopia,ETH,2013,2.765
+1357,Ethiopia,ETH,2014,2.69
+1358,Ethiopia,ETH,2015,2.892
+1359,Ethiopia,ETH,2016,2.773
+1360,Ethiopia,ETH,2017,2.816
+1361,Ethiopia,ETH,2018,2.77
+1362,Ethiopia,ETH,2019,2.751
+1363,Ethiopia,ETH,2020,2.712
+1364,Ethiopia,ETH,2021,2.856
+1365,Ethiopia,ETH,2022,2.92
+1366,Ethiopia,ETH,2023,2.719
+1367,Ethiopia,ETH,2024,2.662
+1368,Falkland Islands,FLK,2006,7.555
+1369,Falkland Islands,FLK,2007,7.765
+1370,Falkland Islands,FLK,2008,7.479
+1371,Falkland Islands,FLK,2009,7.76
+1372,Falkland Islands,FLK,2010,7.942
+1373,Falkland Islands,FLK,2011,7.41
+1374,Falkland Islands,FLK,2012,7.712
+1375,Falkland Islands,FLK,2013,7.993
+1376,Falkland Islands,FLK,2014,7.695
+1377,Falkland Islands,FLK,2015,7.787
+1378,Falkland Islands,FLK,2016,7.488
+1379,Falkland Islands,FLK,2017,7.613
+1380,Falkland Islands,FLK,2018,7.432
+1381,Falkland Islands,FLK,2019,7.578
+1382,Falkland Islands,FLK,2020,7.399
+1383,Falkland Islands,FLK,2021,7.516
+1384,Falkland Islands,FLK,2022,7.328
+1385,Falkland Islands,FLK,2023,7.777
+1386,Falkland Islands,FLK,2024,7.591
+1387,Faroe Islands,FRO,2006,8.44
+1388,Faroe Islands,FRO,2007,8.545
+1389,Faroe Islands,FRO,2008,8.435
+1390,Faroe Islands,FRO,2009,8.186
+1391,Faroe Islands,FRO,2010,7.783
+1392,Faroe Islands,FRO,2011,8.835
+1393,Faroe Islands,FRO,2012,8.576
+1394,Faroe Islands,FRO,2013,8.135
+1395,Faroe Islands,FRO,2014,8.242
+1396,Faroe Islands,FRO,2015,8.824
+1397,Faroe Islands,FRO,2016,7.966
+1398,Faroe Islands,FRO,2017,8.579
+1399,Faroe Islands,FRO,2018,8.233
+1400,Faroe Islands,FRO,2019,7.986
+1401,Faroe Islands,FRO,2020,8.393
+1402,Faroe Islands,FRO,2021,7.78
+1403,Faroe Islands,FRO,2022,8.714
+1404,Faroe Islands,FRO,2023,8.251
+1405,Faroe Islands,FRO,2024,8.744
+1406,Fiji,FJI,2006,5.22
+1407,Fiji,FJI,2007,5.053
+1408,Fiji,FJI,2008,4.806
+1409,Fiji,FJI,2009,5.318
+1410,Fiji,FJI,2010,5.137
+1411,Fiji,FJI,2011,4.625
+1412,Fiji,FJI,2012,5.243
+1413,Fiji,FJI,2013,5.075
+1414,Fiji,FJI,2014,4.998
+1415,Fiji,FJI,2015,5.596
+1416,Fiji,FJI,2016,5.11
+1417,Fiji,FJI,2017,5.026
+1418,Fiji,FJI,2018,5.006
+1419,Fiji,FJI,2019,5.168
+1420,Fiji,FJI,2020,5.154
+1421,Fiji,FJI,2021,4.937
+1422,Fiji,FJI,2022,4.639
+1423,Fiji,FJI,2023,5.062
+1424,Fiji,FJI,2024,4.978
+1425,Finland,FIN,2006,2.418
+1426,Finland,FIN,2007,2.541
+1427,Finland,FIN,2008,2.502
+1428,Finland,FIN,2009,2.393
+1429,Finland,FIN,2010,2.332
+1430,Finland,FIN,2011,2.525
+1431,Finland,FIN,2012,2.48
+1432,Finland,FIN,2013,2.474
+1433,Finland,FIN,2014,2.438
+1434,Finland,FIN,2015,2.657
+1435,Finland,FIN,2016,2.367
+1436,Finland,FIN,2017,2.461
+1437,Finland,FIN,2018,2.42
+1438,Finland,FIN,2019,2.488
+1439,Finland,FIN,2020,2.7
+1440,Finland,FIN,2021,2.448
+1441,Finland,FIN,2022,2.464
+1442,Finland,FIN,2023,2.418
+1443,Finland,FIN,2024,2.517
+1444,France,FRA,2006,3.999
+1445,France,FRA,2007,4.192
+1446,France,FRA,2008,4.017
+1447,France,FRA,2009,4.004
+1448,France,FRA,2010,4.013
+1449,France,FRA,2011,3.852
+1450,France,FRA,2012,4.171
+1451,France,FRA,2013,4.059
+1452,France,FRA,2014,4.046
+1453,France,FRA,2015,4.054
+1454,France,FRA,2016,4.027
+1455,France,FRA,2017,4.062
+1456,France,FRA,2018,4.004
+1457,France,FRA,2019,4.25
+1458,France,FRA,2020,4.212
+1459,France,FRA,2021,4.064
+1460,France,FRA,2022,3.954
+1461,France,FRA,2023,4.224
+1462,France,FRA,2024,4.017
+1463,French Guiana,GUF,2006,0.865
+1464,French Guiana,GUF,2007,0.888
+1465,French Guiana,GUF,2008,0.852
+1466,French Guiana,GUF,2009,0.913
+1467,French Guiana,GUF,2010,0.828
+1468,French Guiana,GUF,2011,0.823
+1469,French Guiana,GUF,2012,0.882
+1470,French Guiana,GUF,2013,0.866
+1471,French Guiana,GUF,2014,0.908
+1472,French Guiana,GUF,2015,0.941
+1473,French Guiana,GUF,2016,0.912
+1474,French Guiana,GUF,2017,0.897
+1475,French Guiana,GUF,2018,0.894
+1476,French Guiana,GUF,2019,0.947
+1477,French Guiana,GUF,2020,0.935
+1478,French Guiana,GUF,2021,0.82
+1479,French Guiana,GUF,2022,0.82
+1480,French Guiana,GUF,2023,0.886
+1481,French Guiana,GUF,2024,0.878
+1482,French Polynesia,PYF,2006,6.653
+1483,French Polynesia,PYF,2007,6.542
+1484,French Polynesia,PYF,2008,6.867
+1485,French Polynesia,PYF,2009,6.368
+1486,French Polynesia,PYF,2010,6.866
+1487,French Polynesia,PYF,2011,7.314
+1488,French Polynesia,PYF,2012,6.018
+1489,French Polynesia,PYF,2013,6.257
+1490,French Polynesia,PYF,2014,6.631
+1491,French Polynesia,PYF,2015,6.432
+1492,French Polynesia,PYF,2016,5.965
+1493,French Polynesia,PYF,2017,6.15
+1494,French Polynesia,PYF,2018,6.399
+1495,French Polynesia,PYF,2019,6.159
+1496,French Polynesia,PYF,2020,6.625
+1497,French Polynesia,PYF,2021,6.643
+1498,French Polynesia,PYF,2022,6.852
+1499,French Polynesia,PYF,2023,6.518
+1500,French Polynesia,PYF,2024,6.523
+1501,Gabon,GAB,2006,1.48
+1502,Gabon,GAB,2007,1.456
+1503,Gabon,GAB,2008,1.39
+1504,Gabon,GAB,2009,1.412
+1505,Gabon,GAB,2010,1.393
+1506,Gabon,GAB,2011,1.413
+1507,Gabon,GAB,2012,1.433
+1508,Gabon,GAB,2013,1.385
+1509,Gabon,GAB,2014,1.385
+1510,Gabon,GAB,2015,1.388
+1511,Gabon,GAB,2016,1.374
+1512,Gabon,GAB,2017,1.377
+1513,Gabon,GAB,2018,1.39
+1514,Gabon,GAB,2019,1.386
+1515,Gabon,GAB,2020,1.389
+1516,Gabon,GAB,2021,1.353
+1517,Gabon,GAB,2022,1.383
+1518,Gabon,GAB,2023,1.383
+1519,Gabon,GAB,2024,1.364
+1520,Gambia,GMB,2006,3.6
+1521,Gambia,GMB,2007,3.635
+1522,Gambia,GMB,2008,3.293
+1523,Gambia,GMB,2009,3.372
+1524,Gambia,GMB,2010,3.231
+1525,Gambia,GMB,2011,3.582
+1526,Gambia,GMB,2012,3.582
+1527,Gambia,GMB,2013,3.385
+1528,Gambia,GMB,2014,3.457
+1529,Gambia,GMB,2015,3.468
+1530,Gambia,GMB,2016,3.578
+1531,Gambia,GMB,2017,3.409
+1532,Gambia,GMB,2018,3.487
+1533,Gambia,GMB,2019,3.572
+1534,Gambia,GMB,2020,3.562
+1535,Gambia,GMB,2021,3.299
+1536,Gambia,GMB,2022,3.375
+1537,Gambia,GMB,2023,3.253
+1538,Gambia,GMB,2024,3.528
+1539,Georgia,GEO,2006,2.186
+1540,Georgia,GEO,2007,2.139
+1541,Georgia,GEO,2008,2.198
+1542,Georgia,GEO,2009,2.11
+1543,Georgia,GEO,2010,2.158
+1544,Georgia,GEO,2011,2.16
+1545,Georgia,GEO,2012,2.131
+1546,Georgia,GEO,2013,2.162
+1547,Georgia,GEO,2014,2.276
+1548,Georgia,GEO,2015,2.199
+1549,Georgia,GEO,2016,2.228
+1550,Georgia,GEO,2017,2.217
+1551,Georgia,GEO,2018,2.186
+1552,Georgia,GEO,2019,2.154
+1553,Georgia,GEO,2020,2.212
+1554,Georgia,GEO,2021,2.253
+1555,Georgia,GEO,2022,2.258
+1556,Georgia,GEO,2023,2.27
+1557,Georgia,GEO,2024,2.158
+1558,Germany,DEU,2006,4.081
+1559,Germany,DEU,2007,4.575
+1560,Germany,DEU,2008,4.293
+1561,Germany,DEU,2009,4.08
+1562,Germany,DEU,2010,4.001
+1563,Germany,DEU,2011,4.232
+1564,Germany,DEU,2012,4.19
+1565,Germany,DEU,2013,4.074
+1566,Germany,DEU,2014,3.924
+1567,Germany,DEU,2015,4.323
+1568,Germany,DEU,2016,3.98
+1569,Germany,DEU,2017,4.295
+1570,Germany,DEU,2018,4.095
+1571,Germany,DEU,2019,4.298
+1572,Germany,DEU,2020,4.283
+1573,Germany,DEU,2021,3.962
+1574,Germany,DEU,2022,4.175
+1575,Germany,DEU,2023,4.445
+1576,Germany,DEU,2024,4.228
+1577,Ghana,GHA,2006,2.869
+1578,Ghana,GHA,2007,2.809
+1579,Ghana,GHA,2008,2.775
+1580,Ghana,GHA,2009,2.619
+1581,Ghana,GHA,2010,2.686
+1582,Ghana,GHA,2011,2.744
+1583,Ghana,GHA,2012,2.719
+1584,Ghana,GHA,2013,2.871
+1585,Ghana,GHA,2014,2.778
+1586,Ghana,GHA,2015,2.825
+1587,Ghana,GHA,2016,2.712
+1588,Ghana,GHA,2017,2.622
+1589,Ghana,GHA,2018,2.768
+1590,Ghana,GHA,2019,2.632
+1591,Ghana,GHA,2020,2.754
+1592,Ghana,GHA,2021,2.728
+1593,Ghana,GHA,2022,2.655
+1594,Ghana,GHA,2023,2.619
+1595,Ghana,GHA,2024,2.952
+1596,Gibraltar,GIB,2006,4.919
+1597,Gibraltar,GIB,2007,4.738
+1598,Gibraltar,GIB,2008,5.073
+1599,Gibraltar,GIB,2009,5.17
+1600,Gibraltar,GIB,2010,5.212
+1601,Gibraltar,GIB,2011,5.099
+1602,Gibraltar,GIB,2012,4.567
+1603,Gibraltar,GIB,2013,5.068
+1604,Gibraltar,GIB,2014,4.703
+1605,Gibraltar,GIB,2015,4.655
+1606,Gibraltar,GIB,2016,4.998
+1607,Gibraltar,GIB,2017,5.055
+1608,Gibraltar,GIB,2018,4.677
+1609,Gibraltar,GIB,2019,4.794
+1610,Gibraltar,GIB,2020,4.571
+1611,Gibraltar,GIB,2021,4.707
+1612,Gibraltar,GIB,2022,4.712
+1613,Gibraltar,GIB,2023,4.526
+1614,Gibraltar,GIB,2024,4.784
+1615,Greece,GRC,2006,3.202
+1616,Greece,GRC,2007,3.105
+1617,Greece,GRC,2008,3.228
+1618,Greece,GRC,2009,3.071
+1619,Greece,GRC,2010,3.233
+1620,Greece,GRC,2011,3.12
+1621,Greece,GRC,2012,3.205
+1622,Greece,GRC,2013,3.187
+1623,Greece,GRC,2014,3.042
+1624,Greece,GRC,2015,3.061
+1625,Greece,GRC,2016,3.228
+1626,Greece,GRC,2017,3.17
+1627,Greece,GRC,2018,3.097
+1628,Greece,GRC,2019,3.251
+1629,Greece,GRC,2020,3.152
+1630,Greece,GRC,2021,3.279
+1631,Greece,GRC,2022,3.117
+1632,Greece,GRC,2023,3.198
+1633,Greece,GRC,2024,3.114
+1634,Greenland,GRL,2006,6.33
+1635,Greenland,GRL,2007,6.45
+1636,Greenland,GRL,2008,6.768
+1637,Greenland,GRL,2009,6.145
+1638,Greenland,GRL,2010,6.192
+1639,Greenland,GRL,2011,6.444
+1640,Greenland,GRL,2012,6.309
+1641,Greenland,GRL,2013,6.381
+1642,Greenland,GRL,2014,6.358
+1643,Greenland,GRL,2015,6.414
+1644,Greenland,GRL,2016,6.401
+1645,Greenland,GRL,2017,6.284
+1646,Greenland,GRL,2018,6.361
+1647,Greenland,GRL,2019,6.134
+1648,Greenland,GRL,2020,6.635
+1649,Greenland,GRL,2021,6.534
+1650,Greenland,GRL,2022,6.378
+1651,Greenland,GRL,2023,6.266
+1652,Greenland,GRL,2024,6.575
+1653,Grenada,GRD,2006,6.907
+1654,Grenada,GRD,2007,6.985
+1655,Grenada,GRD,2008,6.771
+1656,Grenada,GRD,2009,7.223
+1657,Grenada,GRD,2010,6.232
+1658,Grenada,GRD,2011,6.571
+1659,Grenada,GRD,2012,6.948
+1660,Grenada,GRD,2013,7.058
+1661,Grenada,GRD,2014,7.242
+1662,Grenada,GRD,2015,7.475
+1663,Grenada,GRD,2016,6.608
+1664,Grenada,GRD,2017,6.812
+1665,Grenada,GRD,2018,7.399
+1666,Grenada,GRD,2019,6.833
+1667,Grenada,GRD,2020,6.764
+1668,Grenada,GRD,2021,7.138
+1669,Grenada,GRD,2022,6.82
+1670,Grenada,GRD,2023,6.618
+1671,Grenada,GRD,2024,6.392
+1672,Guadeloupe,GLP,2006,6.362
+1673,Guadeloupe,GLP,2007,6.352
+1674,Guadeloupe,GLP,2008,6.594
+1675,Guadeloupe,GLP,2009,6.757
+1676,Guadeloupe,GLP,2010,6.035
+1677,Guadeloupe,GLP,2011,6.324
+1678,Guadeloupe,GLP,2012,6.547
+1679,Guadeloupe,GLP,2013,6.79
+1680,Guadeloupe,GLP,2014,6.424
+1681,Guadeloupe,GLP,2015,6.643
+1682,Guadeloupe,GLP,2016,6.178
+1683,Guadeloupe,GLP,2017,6.503
+1684,Guadeloupe,GLP,2018,7.012
+1685,Guadeloupe,GLP,2019,6.317
+1686,Guadeloupe,GLP,2020,6.436
+1687,Guadeloupe,GLP,2021,6.781
+1688,Guadeloupe,GLP,2022,6.738
+1689,Guadeloupe,GLP,2023,6.333
+1690,Guadeloupe,GLP,2024,6.0
+1691,Guam,GUM,2006,6.499
+1692,Guam,GUM,2007,6.262
+1693,Guam,GUM,2008,5.99
+1694,Guam,GUM,2009,6.267
+1695,Guam,GUM,2010,6.329
+1696,Guam,GUM,2011,6.408
+1697,Guam,GUM,2012,5.993
+1698,Guam,GUM,2013,6.119
+1699,Guam,GUM,2014,5.411
+1700,Guam,GUM,2015,6.283
+1701,Guam,GUM,2016,6.038
+1702,Guam,GUM,2017,5.605
+1703,Guam,GUM,2018,6.129
+1704,Guam,GUM,2019,6.032
+1705,Guam,GUM,2020,6.08
+1706,Guam,GUM,2021,5.351
+1707,Guam,GUM,2022,5.608
+1708,Guam,GUM,2023,6.122
+1709,Guam,GUM,2024,6.095
+1710,Guatemala,GTM,2006,1.294
+1711,Guatemala,GTM,2007,1.342
+1712,Guatemala,GTM,2008,1.345
+1713,Guatemala,GTM,2009,1.361
+1714,Guatemala,GTM,2010,1.361
+1715,Guatemala,GTM,2011,1.312
+1716,Guatemala,GTM,2012,1.259
+1717,Guatemala,GTM,2013,1.291
+1718,Guatemala,GTM,2014,1.311
+1719,Guatemala,GTM,2015,1.313
+1720,Guatemala,GTM,2016,1.359
+1721,Guatemala,GTM,2017,1.336
+1722,Guatemala,GTM,2018,1.38
+1723,Guatemala,GTM,2019,1.36
+1724,Guatemala,GTM,2020,1.348
+1725,Guatemala,GTM,2021,1.288
+1726,Guatemala,GTM,2022,1.295
+1727,Guatemala,GTM,2023,1.379
+1728,Guatemala,GTM,2024,1.41
+1729,Guernsey,GGY,2006,7.258
+1730,Guernsey,GGY,2007,7.453
+1731,Guernsey,GGY,2008,7.623
+1732,Guernsey,GGY,2009,7.102
+1733,Guernsey,GGY,2010,6.898
+1734,Guernsey,GGY,2011,7.161
+1735,Guernsey,GGY,2012,7.242
+1736,Guernsey,GGY,2013,7.417
+1737,Guernsey,GGY,2014,7.159
+1738,Guernsey,GGY,2015,7.682
+1739,Guernsey,GGY,2016,7.102
+1740,Guernsey,GGY,2017,7.12
+1741,Guernsey,GGY,2018,7.085
+1742,Guernsey,GGY,2019,7.33
+1743,Guernsey,GGY,2020,7.738
+1744,Guernsey,GGY,2021,7.024
+1745,Guernsey,GGY,2022,7.02
+1746,Guernsey,GGY,2023,7.47
+1747,Guernsey,GGY,2024,7.081
+1748,Guinea,GIN,2006,2.918
+1749,Guinea,GIN,2007,3.124
+1750,Guinea,GIN,2008,2.803
+1751,Guinea,GIN,2009,2.663
+1752,Guinea,GIN,2010,2.634
+1753,Guinea,GIN,2011,2.623
+1754,Guinea,GIN,2012,2.819
+1755,Guinea,GIN,2013,2.709
+1756,Guinea,GIN,2014,2.574
+1757,Guinea,GIN,2015,2.634
+1758,Guinea,GIN,2016,2.648
+1759,Guinea,GIN,2017,2.548
+1760,Guinea,GIN,2018,2.818
+1761,Guinea,GIN,2019,2.716
+1762,Guinea,GIN,2020,2.717
+1763,Guinea,GIN,2021,2.645
+1764,Guinea,GIN,2022,2.705
+1765,Guinea,GIN,2023,2.563
+1766,Guinea,GIN,2024,2.792
+1767,Guinea-Bissau,GNB,2006,3.09
+1768,Guinea-Bissau,GNB,2007,3.153
+1769,Guinea-Bissau,GNB,2008,2.979
+1770,Guinea-Bissau,GNB,2009,3.061
+1771,Guinea-Bissau,GNB,2010,2.875
+1772,Guinea-Bissau,GNB,2011,2.985
+1773,Guinea-Bissau,GNB,2012,3.129
+1774,Guinea-Bissau,GNB,2013,2.935
+1775,Guinea-Bissau,GNB,2014,2.956
+1776,Guinea-Bissau,GNB,2015,3.087
+1777,Guinea-Bissau,GNB,2016,3.024
+1778,Guinea-Bissau,GNB,2017,2.959
+1779,Guinea-Bissau,GNB,2018,3.034
+1780,Guinea-Bissau,GNB,2019,3.092
+1781,Guinea-Bissau,GNB,2020,3.078
+1782,Guinea-Bissau,GNB,2021,2.895
+1783,Guinea-Bissau,GNB,2022,2.967
+1784,Guinea-Bissau,GNB,2023,2.811
+1785,Guinea-Bissau,GNB,2024,3.038
+1786,Guyana,GUY,2006,0.892
+1787,Guyana,GUY,2007,0.952
+1788,Guyana,GUY,2008,0.851
+1789,Guyana,GUY,2009,0.976
+1790,Guyana,GUY,2010,0.914
+1791,Guyana,GUY,2011,0.846
+1792,Guyana,GUY,2012,0.951
+1793,Guyana,GUY,2013,0.978
+1794,Guyana,GUY,2014,1.022
+1795,Guyana,GUY,2015,0.979
+1796,Guyana,GUY,2016,0.93
+1797,Guyana,GUY,2017,0.913
+1798,Guyana,GUY,2018,1.027
+1799,Guyana,GUY,2019,1.046
+1800,Guyana,GUY,2020,0.993
+1801,Guyana,GUY,2021,0.908
+1802,Guyana,GUY,2022,0.866
+1803,Guyana,GUY,2023,0.986
+1804,Guyana,GUY,2024,1.012
+1805,Haiti,HTI,2006,2.853
+1806,Haiti,HTI,2007,2.844
+1807,Haiti,HTI,2008,2.97
+1808,Haiti,HTI,2009,2.795
+1809,Haiti,HTI,2010,3.021
+1810,Haiti,HTI,2011,2.848
+1811,Haiti,HTI,2012,2.943
+1812,Haiti,HTI,2013,2.725
+1813,Haiti,HTI,2014,2.627
+1814,Haiti,HTI,2015,2.719
+1815,Haiti,HTI,2016,2.86
+1816,Haiti,HTI,2017,2.762
+1817,Haiti,HTI,2018,2.609
+1818,Haiti,HTI,2019,2.357
+1819,Haiti,HTI,2020,2.615
+1820,Haiti,HTI,2021,2.492
+1821,Haiti,HTI,2022,2.568
+1822,Haiti,HTI,2023,2.632
+1823,Haiti,HTI,2024,2.599
+1824,Honduras,HND,2006,2.767
+1825,Honduras,HND,2007,2.698
+1826,Honduras,HND,2008,2.704
+1827,Honduras,HND,2009,2.612
+1828,Honduras,HND,2010,2.727
+1829,Honduras,HND,2011,2.532
+1830,Honduras,HND,2012,2.544
+1831,Honduras,HND,2013,2.529
+1832,Honduras,HND,2014,2.718
+1833,Honduras,HND,2015,2.748
+1834,Honduras,HND,2016,2.802
+1835,Honduras,HND,2017,2.686
+1836,Honduras,HND,2018,2.847
+1837,Honduras,HND,2019,2.63
+1838,Honduras,HND,2020,2.682
+1839,Honduras,HND,2021,2.482
+1840,Honduras,HND,2022,2.44
+1841,Honduras,HND,2023,2.417
+1842,Honduras,HND,2024,2.575
+1843,Hong Kong,HKG,2006,4.544
+1844,Hong Kong,HKG,2007,4.402
+1845,Hong Kong,HKG,2008,4.544
+1846,Hong Kong,HKG,2009,4.538
+1847,Hong Kong,HKG,2010,4.598
+1848,Hong Kong,HKG,2011,4.594
+1849,Hong Kong,HKG,2012,4.637
+1850,Hong Kong,HKG,2013,4.591
+1851,Hong Kong,HKG,2014,4.257
+1852,Hong Kong,HKG,2015,4.249
+1853,Hong Kong,HKG,2016,4.44
+1854,Hong Kong,HKG,2017,4.402
+1855,Hong Kong,HKG,2018,4.219
+1856,Hong Kong,HKG,2019,4.0
+1857,Hong Kong,HKG,2020,4.334
+1858,Hong Kong,HKG,2021,4.209
+1859,Hong Kong,HKG,2022,4.41
+1860,Hong Kong,HKG,2023,4.222
+1861,Hong Kong,HKG,2024,4.388
+1862,Hungary,HUN,2006,3.384
+1863,Hungary,HUN,2007,3.695
+1864,Hungary,HUN,2008,3.706
+1865,Hungary,HUN,2009,3.648
+1866,Hungary,HUN,2010,3.648
+1867,Hungary,HUN,2011,3.401
+1868,Hungary,HUN,2012,3.818
+1869,Hungary,HUN,2013,3.654
+1870,Hungary,HUN,2014,3.522
+1871,Hungary,HUN,2015,3.613
+1872,Hungary,HUN,2016,3.589
+1873,Hungary,HUN,2017,3.822
+1874,Hungary,HUN,2018,3.581
+1875,Hungary,HUN,2019,3.815
+1876,Hungary,HUN,2020,3.63
+1877,Hungary,HUN,2021,3.624
+1878,Hungary,HUN,2022,3.619
+1879,Hungary,HUN,2023,3.703
+1880,Hungary,HUN,2024,3.678
+1881,Iceland,ISL,2006,6.407
+1882,Iceland,ISL,2007,6.369
+1883,Iceland,ISL,2008,6.256
+1884,Iceland,ISL,2009,5.913
+1885,Iceland,ISL,2010,5.362
+1886,Iceland,ISL,2011,6.467
+1887,Iceland,ISL,2012,5.921
+1888,Iceland,ISL,2013,5.949
+1889,Iceland,ISL,2014,5.897
+1890,Iceland,ISL,2015,6.544
+1891,Iceland,ISL,2016,5.532
+1892,Iceland,ISL,2017,5.575
+1893,Iceland,ISL,2018,6.082
+1894,Iceland,ISL,2019,5.848
+1895,Iceland,ISL,2020,6.467
+1896,Iceland,ISL,2021,5.738
+1897,Iceland,ISL,2022,5.855
+1898,Iceland,ISL,2023,5.988
+1899,Iceland,ISL,2024,6.066
+1900,India,IND,2006,2.937
+1901,India,IND,2007,2.927
+1902,India,IND,2008,2.92
+1903,India,IND,2009,2.965
+1904,India,IND,2010,2.921
+1905,India,IND,2011,2.92
+1906,India,IND,2012,3.094
+1907,India,IND,2013,3.041
+1908,India,IND,2014,3.009
+1909,India,IND,2015,2.969
+1910,India,IND,2016,2.988
+1911,India,IND,2017,2.952
+1912,India,IND,2018,2.909
+1913,India,IND,2019,2.985
+1914,India,IND,2020,2.768
+1915,India,IND,2021,2.837
+1916,India,IND,2022,2.896
+1917,India,IND,2023,2.909
+1918,India,IND,2024,2.833
+1919,Indonesia,IDN,2006,1.195
+1920,Indonesia,IDN,2007,1.189
+1921,Indonesia,IDN,2008,1.212
+1922,Indonesia,IDN,2009,1.172
+1923,Indonesia,IDN,2010,1.124
+1924,Indonesia,IDN,2011,1.186
+1925,Indonesia,IDN,2012,1.167
+1926,Indonesia,IDN,2013,1.157
+1927,Indonesia,IDN,2014,1.167
+1928,Indonesia,IDN,2015,1.181
+1929,Indonesia,IDN,2016,1.114
+1930,Indonesia,IDN,2017,1.17
+1931,Indonesia,IDN,2018,1.18
+1932,Indonesia,IDN,2019,1.18
+1933,Indonesia,IDN,2020,1.181
+1934,Indonesia,IDN,2021,1.143
+1935,Indonesia,IDN,2022,1.121
+1936,Indonesia,IDN,2023,1.171
+1937,Indonesia,IDN,2024,1.167
+1938,Iran,IRN,2006,3.289
+1939,Iran,IRN,2007,3.323
+1940,Iran,IRN,2008,3.194
+1941,Iran,IRN,2009,3.288
+1942,Iran,IRN,2010,3.213
+1943,Iran,IRN,2011,3.265
+1944,Iran,IRN,2012,3.35
+1945,Iran,IRN,2013,3.348
+1946,Iran,IRN,2014,3.232
+1947,Iran,IRN,2015,3.342
+1948,Iran,IRN,2016,3.398
+1949,Iran,IRN,2017,3.28
+1950,Iran,IRN,2018,3.307
+1951,Iran,IRN,2019,3.323
+1952,Iran,IRN,2020,3.3
+1953,Iran,IRN,2021,3.322
+1954,Iran,IRN,2022,3.321
+1955,Iran,IRN,2023,3.306
+1956,Iran,IRN,2024,3.331
+1957,Iraq,IRQ,2006,4.013
+1958,Iraq,IRQ,2007,3.945
+1959,Iraq,IRQ,2008,3.885
+1960,Iraq,IRQ,2009,3.827
+1961,Iraq,IRQ,2010,3.862
+1962,Iraq,IRQ,2011,3.93
+1963,Iraq,IRQ,2012,3.868
+1964,Iraq,IRQ,2013,3.995
+1965,Iraq,IRQ,2014,3.905
+1966,Iraq,IRQ,2015,3.856
+1967,Iraq,IRQ,2016,3.838
+1968,Iraq,IRQ,2017,3.849
+1969,Iraq,IRQ,2018,3.909
+1970,Iraq,IRQ,2019,3.855
+1971,Iraq,IRQ,2020,3.905
+1972,Iraq,IRQ,2021,3.786
+1973,Iraq,IRQ,2022,3.881
+1974,Iraq,IRQ,2023,3.706
+1975,Iraq,IRQ,2024,3.913
+1976,Ireland,IRL,2006,5.323
+1977,Ireland,IRL,2007,5.219
+1978,Ireland,IRL,2008,5.516
+1979,Ireland,IRL,2009,5.289
+1980,Ireland,IRL,2010,4.61
+1981,Ireland,IRL,2011,5.462
+1982,Ireland,IRL,2012,5.158
+1983,Ireland,IRL,2013,5.287
+1984,Ireland,IRL,2014,5.189
+1985,Ireland,IRL,2015,5.588
+1986,Ireland,IRL,2016,5.075
+1987,Ireland,IRL,2017,5.231
+1988,Ireland,IRL,2018,5.241
+1989,Ireland,IRL,2019,5.266
+1990,Ireland,IRL,2020,5.632
+1991,Ireland,IRL,2021,4.888
+1992,Ireland,IRL,2022,5.258
+1993,Ireland,IRL,2023,5.219
+1994,Ireland,IRL,2024,5.215
+1995,Isle of Man,IMN,2006,7.408
+1996,Isle of Man,IMN,2007,7.477
+1997,Isle of Man,IMN,2008,7.874
+1998,Isle of Man,IMN,2009,7.549
+1999,Isle of Man,IMN,2010,6.567
+2000,Isle of Man,IMN,2011,7.57
+2001,Isle of Man,IMN,2012,7.281
+2002,Isle of Man,IMN,2013,7.666
+2003,Isle of Man,IMN,2014,7.495
+2004,Isle of Man,IMN,2015,7.917
+2005,Isle of Man,IMN,2016,7.199
+2006,Isle of Man,IMN,2017,7.568
+2007,Isle of Man,IMN,2018,7.364
+2008,Isle of Man,IMN,2019,7.445
+2009,Isle of Man,IMN,2020,7.933
+2010,Isle of Man,IMN,2021,6.806
+2011,Isle of Man,IMN,2022,7.385
+2012,Isle of Man,IMN,2023,7.426
+2013,Isle of Man,IMN,2024,7.462
+2014,Israel,ISR,2006,3.488
+2015,Israel,ISR,2007,3.541
+2016,Israel,ISR,2008,3.503
+2017,Israel,ISR,2009,3.606
+2018,Israel,ISR,2010,3.569
+2019,Israel,ISR,2011,3.625
+2020,Israel,ISR,2012,3.593
+2021,Israel,ISR,2013,3.74
+2022,Israel,ISR,2014,3.429
+2023,Israel,ISR,2015,3.713
+2024,Israel,ISR,2016,3.727
+2025,Israel,ISR,2017,3.486
+2026,Israel,ISR,2018,3.595
+2027,Israel,ISR,2019,3.742
+2028,Israel,ISR,2020,3.698
+2029,Israel,ISR,2021,3.665
+2030,Israel,ISR,2022,3.604
+2031,Israel,ISR,2023,3.498
+2032,Israel,ISR,2024,3.502
+2033,Italy,ITA,2006,3.239
+2034,Italy,ITA,2007,3.358
+2035,Italy,ITA,2008,3.243
+2036,Italy,ITA,2009,3.296
+2037,Italy,ITA,2010,3.395
+2038,Italy,ITA,2011,3.167
+2039,Italy,ITA,2012,3.358
+2040,Italy,ITA,2013,3.335
+2041,Italy,ITA,2014,3.257
+2042,Italy,ITA,2015,3.21
+2043,Italy,ITA,2016,3.314
+2044,Italy,ITA,2017,3.408
+2045,Italy,ITA,2018,3.223
+2046,Italy,ITA,2019,3.464
+2047,Italy,ITA,2020,3.218
+2048,Italy,ITA,2021,3.307
+2049,Italy,ITA,2022,3.158
+2050,Italy,ITA,2023,3.282
+2051,Italy,ITA,2024,3.231
+2052,Jamaica,JAM,2006,5.377
+2053,Jamaica,JAM,2007,5.454
+2054,Jamaica,JAM,2008,5.337
+2055,Jamaica,JAM,2009,5.572
+2056,Jamaica,JAM,2010,5.158
+2057,Jamaica,JAM,2011,5.244
+2058,Jamaica,JAM,2012,5.651
+2059,Jamaica,JAM,2013,5.738
+2060,Jamaica,JAM,2014,5.633
+2061,Jamaica,JAM,2015,5.95
+2062,Jamaica,JAM,2016,5.352
+2063,Jamaica,JAM,2017,5.192
+2064,Jamaica,JAM,2018,5.492
+2065,Jamaica,JAM,2019,4.914
+2066,Jamaica,JAM,2020,5.01
+2067,Jamaica,JAM,2021,5.081
+2068,Jamaica,JAM,2022,4.875
+2069,Jamaica,JAM,2023,4.791
+2070,Jamaica,JAM,2024,4.986
+2071,Japan,JPN,2006,3.449
+2072,Japan,JPN,2007,3.334
+2073,Japan,JPN,2008,3.306
+2074,Japan,JPN,2009,3.45
+2075,Japan,JPN,2010,3.362
+2076,Japan,JPN,2011,3.313
+2077,Japan,JPN,2012,3.299
+2078,Japan,JPN,2013,3.501
+2079,Japan,JPN,2014,3.463
+2080,Japan,JPN,2015,3.379
+2081,Japan,JPN,2016,3.413
+2082,Japan,JPN,2017,3.374
+2083,Japan,JPN,2018,3.359
+2084,Japan,JPN,2019,3.398
+2085,Japan,JPN,2020,3.292
+2086,Japan,JPN,2021,3.472
+2087,Japan,JPN,2022,3.327
+2088,Japan,JPN,2023,3.258
+2089,Japan,JPN,2024,3.288
+2090,Jersey,JEY,2006,6.258
+2091,Jersey,JEY,2007,6.483
+2092,Jersey,JEY,2008,6.501
+2093,Jersey,JEY,2009,6.188
+2094,Jersey,JEY,2010,6.079
+2095,Jersey,JEY,2011,6.123
+2096,Jersey,JEY,2012,6.245
+2097,Jersey,JEY,2013,6.437
+2098,Jersey,JEY,2014,6.239
+2099,Jersey,JEY,2015,6.56
+2100,Jersey,JEY,2016,6.114
+2101,Jersey,JEY,2017,6.053
+2102,Jersey,JEY,2018,6.118
+2103,Jersey,JEY,2019,6.37
+2104,Jersey,JEY,2020,6.636
+2105,Jersey,JEY,2021,6.121
+2106,Jersey,JEY,2022,6.092
+2107,Jersey,JEY,2023,6.604
+2108,Jersey,JEY,2024,6.159
+2109,Jordan,JOR,2006,4.311
+2110,Jordan,JOR,2007,4.36
+2111,Jordan,JOR,2008,4.419
+2112,Jordan,JOR,2009,4.392
+2113,Jordan,JOR,2010,4.461
+2114,Jordan,JOR,2011,4.264
+2115,Jordan,JOR,2012,4.327
+2116,Jordan,JOR,2013,4.708
+2117,Jordan,JOR,2014,4.342
+2118,Jordan,JOR,2015,4.514
+2119,Jordan,JOR,2016,4.551
+2120,Jordan,JOR,2017,4.303
+2121,Jordan,JOR,2018,4.398
+2122,Jordan,JOR,2019,4.489
+2123,Jordan,JOR,2020,4.589
+2124,Jordan,JOR,2021,4.522
+2125,Jordan,JOR,2022,4.326
+2126,Jordan,JOR,2023,4.334
+2127,Jordan,JOR,2024,4.235
+2128,Kazakhstan,KAZ,2006,4.868
+2129,Kazakhstan,KAZ,2007,4.838
+2130,Kazakhstan,KAZ,2008,4.808
+2131,Kazakhstan,KAZ,2009,4.913
+2132,Kazakhstan,KAZ,2010,5.072
+2133,Kazakhstan,KAZ,2011,4.966
+2134,Kazakhstan,KAZ,2012,4.999
+2135,Kazakhstan,KAZ,2013,5.07
+2136,Kazakhstan,KAZ,2014,5.077
+2137,Kazakhstan,KAZ,2015,5.031
+2138,Kazakhstan,KAZ,2016,4.94
+2139,Kazakhstan,KAZ,2017,4.947
+2140,Kazakhstan,KAZ,2018,5.011
+2141,Kazakhstan,KAZ,2019,4.813
+2142,Kazakhstan,KAZ,2020,4.998
+2143,Kazakhstan,KAZ,2021,5.142
+2144,Kazakhstan,KAZ,2022,4.947
+2145,Kazakhstan,KAZ,2023,5.112
+2146,Kazakhstan,KAZ,2024,4.903
+2147,Kenya,KEN,2006,3.834
+2148,Kenya,KEN,2007,3.645
+2149,Kenya,KEN,2008,3.885
+2150,Kenya,KEN,2009,4.174
+2151,Kenya,KEN,2010,3.774
+2152,Kenya,KEN,2011,3.678
+2153,Kenya,KEN,2012,3.571
+2154,Kenya,KEN,2013,3.682
+2155,Kenya,KEN,2014,3.898
+2156,Kenya,KEN,2015,3.833
+2157,Kenya,KEN,2016,3.782
+2158,Kenya,KEN,2017,3.892
+2159,Kenya,KEN,2018,3.663
+2160,Kenya,KEN,2019,3.754
+2161,Kenya,KEN,2020,3.306
+2162,Kenya,KEN,2021,3.786
+2163,Kenya,KEN,2022,3.821
+2164,Kenya,KEN,2023,3.84
+2165,Kenya,KEN,2024,3.282
+2166,Kiribati,KIR,2006,4.692
+2167,Kiribati,KIR,2007,5.769
+2168,Kiribati,KIR,2008,5.825
+2169,Kiribati,KIR,2009,4.699
+2170,Kiribati,KIR,2010,5.958
+2171,Kiribati,KIR,2011,6.015
+2172,Kiribati,KIR,2012,5.163
+2173,Kiribati,KIR,2013,5.118
+2174,Kiribati,KIR,2014,4.254
+2175,Kiribati,KIR,2015,3.731
+2176,Kiribati,KIR,2016,5.096
+2177,Kiribati,KIR,2017,5.348
+2178,Kiribati,KIR,2018,4.65
+2179,Kiribati,KIR,2019,4.288
+2180,Kiribati,KIR,2020,5.368
+2181,Kiribati,KIR,2021,5.906
+2182,Kiribati,KIR,2022,6.352
+2183,Kiribati,KIR,2023,4.606
+2184,Kiribati,KIR,2024,5.317
+2185,Kosovo,KOS,2006,2.643
+2186,Kosovo,KOS,2007,2.673
+2187,Kosovo,KOS,2008,2.663
+2188,Kosovo,KOS,2009,2.637
+2189,Kosovo,KOS,2010,2.736
+2190,Kosovo,KOS,2011,2.692
+2191,Kosovo,KOS,2012,2.83
+2192,Kosovo,KOS,2013,2.703
+2193,Kosovo,KOS,2014,2.508
+2194,Kosovo,KOS,2015,2.705
+2195,Kosovo,KOS,2016,2.705
+2196,Kosovo,KOS,2017,2.809
+2197,Kosovo,KOS,2018,2.654
+2198,Kosovo,KOS,2019,2.808
+2199,Kosovo,KOS,2020,2.781
+2200,Kosovo,KOS,2021,2.755
+2201,Kosovo,KOS,2022,2.687
+2202,Kosovo,KOS,2023,2.811
+2203,Kosovo,KOS,2024,2.573
+2204,Kuwait,KWT,2006,4.659
+2205,Kuwait,KWT,2007,4.603
+2206,Kuwait,KWT,2008,4.712
+2207,Kuwait,KWT,2009,4.627
+2208,Kuwait,KWT,2010,4.377
+2209,Kuwait,KWT,2011,4.841
+2210,Kuwait,KWT,2012,4.662
+2211,Kuwait,KWT,2013,4.908
+2212,Kuwait,KWT,2014,4.646
+2213,Kuwait,KWT,2015,4.648
+2214,Kuwait,KWT,2016,4.692
+2215,Kuwait,KWT,2017,4.677
+2216,Kuwait,KWT,2018,4.713
+2217,Kuwait,KWT,2019,4.738
+2218,Kuwait,KWT,2020,4.618
+2219,Kuwait,KWT,2021,5.007
+2220,Kuwait,KWT,2022,4.706
+2221,Kuwait,KWT,2023,4.659
+2222,Kuwait,KWT,2024,5.028
+2223,Kyrgyzstan,KGZ,2006,2.707
+2224,Kyrgyzstan,KGZ,2007,2.656
+2225,Kyrgyzstan,KGZ,2008,2.649
+2226,Kyrgyzstan,KGZ,2009,2.686
+2227,Kyrgyzstan,KGZ,2010,2.67
+2228,Kyrgyzstan,KGZ,2011,2.777
+2229,Kyrgyzstan,KGZ,2012,2.592
+2230,Kyrgyzstan,KGZ,2013,2.648
+2231,Kyrgyzstan,KGZ,2014,2.833
+2232,Kyrgyzstan,KGZ,2015,2.782
+2233,Kyrgyzstan,KGZ,2016,2.724
+2234,Kyrgyzstan,KGZ,2017,2.626
+2235,Kyrgyzstan,KGZ,2018,2.812
+2236,Kyrgyzstan,KGZ,2019,2.56
+2237,Kyrgyzstan,KGZ,2020,2.54
+2238,Kyrgyzstan,KGZ,2021,2.712
+2239,Kyrgyzstan,KGZ,2022,2.582
+2240,Kyrgyzstan,KGZ,2023,2.768
+2241,Kyrgyzstan,KGZ,2024,2.778
+2242,Laos,LAO,2006,1.84
+2243,Laos,LAO,2007,1.914
+2244,Laos,LAO,2008,1.89
+2245,Laos,LAO,2009,1.776
+2246,Laos,LAO,2010,1.837
+2247,Laos,LAO,2011,1.957
+2248,Laos,LAO,2012,1.778
+2249,Laos,LAO,2013,1.856
+2250,Laos,LAO,2014,1.758
+2251,Laos,LAO,2015,1.789
+2252,Laos,LAO,2016,1.898
+2253,Laos,LAO,2017,1.822
+2254,Laos,LAO,2018,1.774
+2255,Laos,LAO,2019,1.744
+2256,Laos,LAO,2020,1.813
+2257,Laos,LAO,2021,1.783
+2258,Laos,LAO,2022,1.774
+2259,Laos,LAO,2023,1.849
+2260,Laos,LAO,2024,1.832
+2261,Latvia,LVA,2006,4.632
+2262,Latvia,LVA,2007,5.162
+2263,Latvia,LVA,2008,5.314
+2264,Latvia,LVA,2009,4.703
+2265,Latvia,LVA,2010,4.575
+2266,Latvia,LVA,2011,5.126
+2267,Latvia,LVA,2012,4.989
+2268,Latvia,LVA,2013,4.601
+2269,Latvia,LVA,2014,4.788
+2270,Latvia,LVA,2015,5.039
+2271,Latvia,LVA,2016,4.856
+2272,Latvia,LVA,2017,5.0
+2273,Latvia,LVA,2018,4.648
+2274,Latvia,LVA,2019,5.094
+2275,Latvia,LVA,2020,5.451
+2276,Latvia,LVA,2021,5.12
+2277,Latvia,LVA,2022,4.842
+2278,Latvia,LVA,2023,4.856
+2279,Latvia,LVA,2024,4.795
+2280,Lebanon,LBN,2006,3.392
+2281,Lebanon,LBN,2007,3.348
+2282,Lebanon,LBN,2008,3.309
+2283,Lebanon,LBN,2009,3.658
+2284,Lebanon,LBN,2010,3.405
+2285,Lebanon,LBN,2011,3.454
+2286,Lebanon,LBN,2012,3.587
+2287,Lebanon,LBN,2013,3.627
+2288,Lebanon,LBN,2014,3.338
+2289,Lebanon,LBN,2015,3.454
+2290,Lebanon,LBN,2016,3.452
+2291,Lebanon,LBN,2017,3.252
+2292,Lebanon,LBN,2018,3.469
+2293,Lebanon,LBN,2019,3.668
+2294,Lebanon,LBN,2020,3.437
+2295,Lebanon,LBN,2021,3.407
+2296,Lebanon,LBN,2022,3.398
+2297,Lebanon,LBN,2023,3.285
+2298,Lebanon,LBN,2024,3.403
+2299,Lesotho,LSO,2006,3.202
+2300,Lesotho,LSO,2007,3.478
+2301,Lesotho,LSO,2008,3.332
+2302,Lesotho,LSO,2009,3.45
+2303,Lesotho,LSO,2010,3.379
+2304,Lesotho,LSO,2011,3.308
+2305,Lesotho,LSO,2012,3.469
+2306,Lesotho,LSO,2013,3.468
+2307,Lesotho,LSO,2014,3.248
+2308,Lesotho,LSO,2015,3.428
+2309,Lesotho,LSO,2016,3.405
+2310,Lesotho,LSO,2017,3.297
+2311,Lesotho,LSO,2018,3.391
+2312,Lesotho,LSO,2019,3.422
+2313,Lesotho,LSO,2020,3.272
+2314,Lesotho,LSO,2021,3.265
+2315,Lesotho,LSO,2022,3.132
+2316,Lesotho,LSO,2023,3.475
+2317,Lesotho,LSO,2024,3.529
+2318,Liberia,LBR,2006,2.661
+2319,Liberia,LBR,2007,2.667
+2320,Liberia,LBR,2008,2.452
+2321,Liberia,LBR,2009,2.401
+2322,Liberia,LBR,2010,2.286
+2323,Liberia,LBR,2011,2.378
+2324,Liberia,LBR,2012,2.52
+2325,Liberia,LBR,2013,2.53
+2326,Liberia,LBR,2014,2.442
+2327,Liberia,LBR,2015,2.508
+2328,Liberia,LBR,2016,2.483
+2329,Liberia,LBR,2017,2.279
+2330,Liberia,LBR,2018,2.372
+2331,Liberia,LBR,2019,2.435
+2332,Liberia,LBR,2020,2.284
+2333,Liberia,LBR,2021,2.248
+2334,Liberia,LBR,2022,2.377
+2335,Liberia,LBR,2023,2.353
+2336,Liberia,LBR,2024,2.503
+2337,Libya,LBY,2006,4.439
+2338,Libya,LBY,2007,4.507
+2339,Libya,LBY,2008,4.53
+2340,Libya,LBY,2009,4.455
+2341,Libya,LBY,2010,4.522
+2342,Libya,LBY,2011,4.43
+2343,Libya,LBY,2012,4.411
+2344,Libya,LBY,2013,4.536
+2345,Libya,LBY,2014,4.378
+2346,Libya,LBY,2015,4.482
+2347,Libya,LBY,2016,4.542
+2348,Libya,LBY,2017,4.403
+2349,Libya,LBY,2018,4.498
+2350,Libya,LBY,2019,4.485
+2351,Libya,LBY,2020,4.403
+2352,Libya,LBY,2021,4.521
+2353,Libya,LBY,2022,4.46
+2354,Libya,LBY,2023,4.356
+2355,Libya,LBY,2024,4.387
+2356,Liechtenstein,LIE,2006,1.675
+2357,Liechtenstein,LIE,2007,1.645
+2358,Liechtenstein,LIE,2008,1.679
+2359,Liechtenstein,LIE,2009,1.645
+2360,Liechtenstein,LIE,2010,1.651
+2361,Liechtenstein,LIE,2011,1.606
+2362,Liechtenstein,LIE,2012,1.661
+2363,Liechtenstein,LIE,2013,1.606
+2364,Liechtenstein,LIE,2014,1.653
+2365,Liechtenstein,LIE,2015,1.639
+2366,Liechtenstein,LIE,2016,1.608
+2367,Liechtenstein,LIE,2017,1.632
+2368,Liechtenstein,LIE,2018,1.648
+2369,Liechtenstein,LIE,2019,1.752
+2370,Liechtenstein,LIE,2020,1.682
+2371,Liechtenstein,LIE,2021,1.623
+2372,Liechtenstein,LIE,2022,1.633
+2373,Liechtenstein,LIE,2023,1.655
+2374,Liechtenstein,LIE,2024,1.668
+2375,Lithuania,LTU,2006,2.346
+2376,Lithuania,LTU,2007,2.593
+2377,Lithuania,LTU,2008,2.624
+2378,Lithuania,LTU,2009,2.335
+2379,Lithuania,LTU,2010,2.352
+2380,Lithuania,LTU,2011,2.531
+2381,Lithuania,LTU,2012,2.496
+2382,Lithuania,LTU,2013,2.324
+2383,Lithuania,LTU,2014,2.409
+2384,Lithuania,LTU,2015,2.537
+2385,Lithuania,LTU,2016,2.45
+2386,Lithuania,LTU,2017,2.475
+2387,Lithuania,LTU,2018,2.292
+2388,Lithuania,LTU,2019,2.564
+2389,Lithuania,LTU,2020,2.642
+2390,Lithuania,LTU,2021,2.476
+2391,Lithuania,LTU,2022,2.452
+2392,Lithuania,LTU,2023,2.498
+2393,Lithuania,LTU,2024,2.442
+2394,Luxembourg,LUX,2006,4.493
+2395,Luxembourg,LUX,2007,4.738
+2396,Luxembourg,LUX,2008,4.472
+2397,Luxembourg,LUX,2009,4.398
+2398,Luxembourg,LUX,2010,4.258
+2399,Luxembourg,LUX,2011,4.302
+2400,Luxembourg,LUX,2012,4.423
+2401,Luxembourg,LUX,2013,4.346
+2402,Luxembourg,LUX,2014,4.237
+2403,Luxembourg,LUX,2015,4.516
+2404,Luxembourg,LUX,2016,4.214
+2405,Luxembourg,LUX,2017,4.302
+2406,Luxembourg,LUX,2018,4.297
+2407,Luxembourg,LUX,2019,4.481
+2408,Luxembourg,LUX,2020,4.655
+2409,Luxembourg,LUX,2021,4.215
+2410,Luxembourg,LUX,2022,4.308
+2411,Luxembourg,LUX,2023,4.9
+2412,Luxembourg,LUX,2024,4.456
+2413,Macao,MAC,2006,5.327
+2414,Macao,MAC,2007,5.238
+2415,Macao,MAC,2008,5.428
+2416,Macao,MAC,2009,5.297
+2417,Macao,MAC,2010,5.359
+2418,Macao,MAC,2011,5.42
+2419,Macao,MAC,2012,5.388
+2420,Macao,MAC,2013,5.401
+2421,Macao,MAC,2014,4.929
+2422,Macao,MAC,2015,5.053
+2423,Macao,MAC,2016,5.226
+2424,Macao,MAC,2017,5.288
+2425,Macao,MAC,2018,5.052
+2426,Macao,MAC,2019,4.779
+2427,Macao,MAC,2020,5.211
+2428,Macao,MAC,2021,5.107
+2429,Macao,MAC,2022,5.228
+2430,Macao,MAC,2023,5.047
+2431,Macao,MAC,2024,5.156
+2432,Madagascar,MDG,2006,2.961
+2433,Madagascar,MDG,2007,3.037
+2434,Madagascar,MDG,2008,2.946
+2435,Madagascar,MDG,2009,2.785
+2436,Madagascar,MDG,2010,2.891
+2437,Madagascar,MDG,2011,2.532
+2438,Madagascar,MDG,2012,2.857
+2439,Madagascar,MDG,2013,2.75
+2440,Madagascar,MDG,2014,2.783
+2441,Madagascar,MDG,2015,2.739
+2442,Madagascar,MDG,2016,2.86
+2443,Madagascar,MDG,2017,2.763
+2444,Madagascar,MDG,2018,2.883
+2445,Madagascar,MDG,2019,2.735
+2446,Madagascar,MDG,2020,2.936
+2447,Madagascar,MDG,2021,2.764
+2448,Madagascar,MDG,2022,3.03
+2449,Madagascar,MDG,2023,2.625
+2450,Madagascar,MDG,2024,2.888
+2451,Malawi,MWI,2006,3.721
+2452,Malawi,MWI,2007,3.791
+2453,Malawi,MWI,2008,3.688
+2454,Malawi,MWI,2009,3.611
+2455,Malawi,MWI,2010,3.866
+2456,Malawi,MWI,2011,3.527
+2457,Malawi,MWI,2012,3.672
+2458,Malawi,MWI,2013,3.774
+2459,Malawi,MWI,2014,3.731
+2460,Malawi,MWI,2015,3.776
+2461,Malawi,MWI,2016,3.824
+2462,Malawi,MWI,2017,3.852
+2463,Malawi,MWI,2018,3.856
+2464,Malawi,MWI,2019,3.787
+2465,Malawi,MWI,2020,3.791
+2466,Malawi,MWI,2021,3.864
+2467,Malawi,MWI,2022,3.646
+2468,Malawi,MWI,2023,3.672
+2469,Malawi,MWI,2024,3.749
+2470,Malaysia,MYS,2006,1.623
+2471,Malaysia,MYS,2007,1.686
+2472,Malaysia,MYS,2008,1.629
+2473,Malaysia,MYS,2009,1.589
+2474,Malaysia,MYS,2010,1.599
+2475,Malaysia,MYS,2011,1.565
+2476,Malaysia,MYS,2012,1.545
+2477,Malaysia,MYS,2013,1.606
+2478,Malaysia,MYS,2014,1.61
+2479,Malaysia,MYS,2015,1.694
+2480,Malaysia,MYS,2016,1.622
+2481,Malaysia,MYS,2017,1.545
+2482,Malaysia,MYS,2018,1.585
+2483,Malaysia,MYS,2019,1.704
+2484,Malaysia,MYS,2020,1.743
+2485,Malaysia,MYS,2021,1.655
+2486,Malaysia,MYS,2022,1.602
+2487,Malaysia,MYS,2023,1.608
+2488,Malaysia,MYS,2024,1.839
+2489,Maldives,MDV,2006,4.55
+2490,Maldives,MDV,2007,4.688
+2491,Maldives,MDV,2008,4.452
+2492,Maldives,MDV,2009,4.563
+2493,Maldives,MDV,2010,4.923
+2494,Maldives,MDV,2011,4.142
+2495,Maldives,MDV,2012,4.205
+2496,Maldives,MDV,2013,4.63
+2497,Maldives,MDV,2014,4.488
+2498,Maldives,MDV,2015,4.336
+2499,Maldives,MDV,2016,4.672
+2500,Maldives,MDV,2017,4.621
+2501,Maldives,MDV,2018,4.336
+2502,Maldives,MDV,2019,4.133
+2503,Maldives,MDV,2020,4.594
+2504,Maldives,MDV,2021,5.005
+2505,Maldives,MDV,2022,4.757
+2506,Maldives,MDV,2023,4.108
+2507,Maldives,MDV,2024,4.694
+2508,Mali,MLI,2006,4.061
+2509,Mali,MLI,2007,4.189
+2510,Mali,MLI,2008,4.123
+2511,Mali,MLI,2009,3.986
+2512,Mali,MLI,2010,3.993
+2513,Mali,MLI,2011,4.077
+2514,Mali,MLI,2012,4.114
+2515,Mali,MLI,2013,3.999
+2516,Mali,MLI,2014,4.037
+2517,Mali,MLI,2015,4.154
+2518,Mali,MLI,2016,4.029
+2519,Mali,MLI,2017,4.069
+2520,Mali,MLI,2018,3.966
+2521,Mali,MLI,2019,3.957
+2522,Mali,MLI,2020,4.043
+2523,Mali,MLI,2021,3.966
+2524,Mali,MLI,2022,4.165
+2525,Mali,MLI,2023,3.957
+2526,Mali,MLI,2024,4.164
+2527,Malta,MLT,2006,5.405
+2528,Malta,MLT,2007,5.727
+2529,Malta,MLT,2008,5.273
+2530,Malta,MLT,2009,5.777
+2531,Malta,MLT,2010,6.001
+2532,Malta,MLT,2011,5.41
+2533,Malta,MLT,2012,5.605
+2534,Malta,MLT,2013,5.838
+2535,Malta,MLT,2014,5.603
+2536,Malta,MLT,2015,5.258
+2537,Malta,MLT,2016,5.626
+2538,Malta,MLT,2017,5.284
+2539,Malta,MLT,2018,5.623
+2540,Malta,MLT,2019,5.677
+2541,Malta,MLT,2020,5.403
+2542,Malta,MLT,2021,5.626
+2543,Malta,MLT,2022,5.273
+2544,Malta,MLT,2023,5.484
+2545,Malta,MLT,2024,5.225
+2546,Marshall Islands,MHL,2006,6.317
+2547,Marshall Islands,MHL,2007,7.093
+2548,Marshall Islands,MHL,2008,7.096
+2549,Marshall Islands,MHL,2009,6.338
+2550,Marshall Islands,MHL,2010,6.942
+2551,Marshall Islands,MHL,2011,6.648
+2552,Marshall Islands,MHL,2012,6.657
+2553,Marshall Islands,MHL,2013,6.826
+2554,Marshall Islands,MHL,2014,5.808
+2555,Marshall Islands,MHL,2015,5.807
+2556,Marshall Islands,MHL,2016,6.3
+2557,Marshall Islands,MHL,2017,6.302
+2558,Marshall Islands,MHL,2018,5.235
+2559,Marshall Islands,MHL,2019,5.946
+2560,Marshall Islands,MHL,2020,6.492
+2561,Marshall Islands,MHL,2021,6.46
+2562,Marshall Islands,MHL,2022,6.495
+2563,Marshall Islands,MHL,2023,6.371
+2564,Marshall Islands,MHL,2024,6.422
+2565,Martinique,MTQ,2006,6.806
+2566,Martinique,MTQ,2007,6.866
+2567,Martinique,MTQ,2008,6.922
+2568,Martinique,MTQ,2009,7.122
+2569,Martinique,MTQ,2010,6.365
+2570,Martinique,MTQ,2011,6.614
+2571,Martinique,MTQ,2012,7.029
+2572,Martinique,MTQ,2013,7.149
+2573,Martinique,MTQ,2014,7.142
+2574,Martinique,MTQ,2015,7.394
+2575,Martinique,MTQ,2016,6.844
+2576,Martinique,MTQ,2017,7.147
+2577,Martinique,MTQ,2018,7.579
+2578,Martinique,MTQ,2019,6.817
+2579,Martinique,MTQ,2020,6.874
+2580,Martinique,MTQ,2021,7.271
+2581,Martinique,MTQ,2022,7.102
+2582,Martinique,MTQ,2023,6.622
+2583,Martinique,MTQ,2024,6.413
+2584,Mauritania,MRT,2006,4.283
+2585,Mauritania,MRT,2007,4.472
+2586,Mauritania,MRT,2008,4.449
+2587,Mauritania,MRT,2009,4.253
+2588,Mauritania,MRT,2010,4.092
+2589,Mauritania,MRT,2011,4.409
+2590,Mauritania,MRT,2012,4.479
+2591,Mauritania,MRT,2013,4.336
+2592,Mauritania,MRT,2014,4.299
+2593,Mauritania,MRT,2015,4.454
+2594,Mauritania,MRT,2016,4.311
+2595,Mauritania,MRT,2017,4.426
+2596,Mauritania,MRT,2018,4.261
+2597,Mauritania,MRT,2019,4.312
+2598,Mauritania,MRT,2020,4.275
+2599,Mauritania,MRT,2021,4.278
+2600,Mauritania,MRT,2022,4.301
+2601,Mauritania,MRT,2023,4.266
+2602,Mauritania,MRT,2024,4.424
+2603,Mauritius,MUS,2006,7.073
+2604,Mauritius,MUS,2007,7.124
+2605,Mauritius,MUS,2008,6.954
+2606,Mauritius,MUS,2009,6.847
+2607,Mauritius,MUS,2010,6.722
+2608,Mauritius,MUS,2011,6.158
+2609,Mauritius,MUS,2012,6.95
+2610,Mauritius,MUS,2013,6.512
+2611,Mauritius,MUS,2014,6.492
+2612,Mauritius,MUS,2015,6.257
+2613,Mauritius,MUS,2016,6.603
+2614,Mauritius,MUS,2017,6.38
+2615,Mauritius,MUS,2018,6.14
+2616,Mauritius,MUS,2019,6.166
+2617,Mauritius,MUS,2020,6.936
+2618,Mauritius,MUS,2021,6.668
+2619,Mauritius,MUS,2022,6.913
+2620,Mauritius,MUS,2023,5.651
+2621,Mauritius,MUS,2024,6.957
+2622,Mayotte,MYT,2006,3.96
+2623,Mayotte,MYT,2007,3.997
+2624,Mayotte,MYT,2008,4.114
+2625,Mayotte,MYT,2009,4.011
+2626,Mayotte,MYT,2010,3.988
+2627,Mayotte,MYT,2011,3.684
+2628,Mayotte,MYT,2012,4.211
+2629,Mayotte,MYT,2013,3.885
+2630,Mayotte,MYT,2014,3.992
+2631,Mayotte,MYT,2015,4.281
+2632,Mayotte,MYT,2016,4.254
+2633,Mayotte,MYT,2017,3.852
+2634,Mayotte,MYT,2018,4.002
+2635,Mayotte,MYT,2019,3.874
+2636,Mayotte,MYT,2020,4.055
+2637,Mayotte,MYT,2021,3.948
+2638,Mayotte,MYT,2022,3.965
+2639,Mayotte,MYT,2023,3.535
+2640,Mayotte,MYT,2024,4.114
+2641,Mexico,MEX,2006,3.206
+2642,Mexico,MEX,2007,3.16
+2643,Mexico,MEX,2008,3.333
+2644,Mexico,MEX,2009,3.158
+2645,Mexico,MEX,2010,3.284
+2646,Mexico,MEX,2011,3.26
+2647,Mexico,MEX,2012,3.106
+2648,Mexico,MEX,2013,3.206
+2649,Mexico,MEX,2014,3.078
+2650,Mexico,MEX,2015,3.043
+2651,Mexico,MEX,2016,3.107
+2652,Mexico,MEX,2017,3.084
+2653,Mexico,MEX,2018,2.982
+2654,Mexico,MEX,2019,3.075
+2655,Mexico,MEX,2020,3.176
+2656,Mexico,MEX,2021,3.089
+2657,Mexico,MEX,2022,3.146
+2658,Mexico,MEX,2023,3.104
+2659,Mexico,MEX,2024,3.185
+2660,Micronesia (country),FSM,2006,5.753
+2661,Micronesia (country),FSM,2007,6.129
+2662,Micronesia (country),FSM,2008,6.348
+2663,Micronesia (country),FSM,2009,5.589
+2664,Micronesia (country),FSM,2010,6.154
+2665,Micronesia (country),FSM,2011,5.429
+2666,Micronesia (country),FSM,2012,5.508
+2667,Micronesia (country),FSM,2013,6.061
+2668,Micronesia (country),FSM,2014,4.797
+2669,Micronesia (country),FSM,2015,5.845
+2670,Micronesia (country),FSM,2016,5.718
+2671,Micronesia (country),FSM,2017,5.52
+2672,Micronesia (country),FSM,2018,4.66
+2673,Micronesia (country),FSM,2019,5.229
+2674,Micronesia (country),FSM,2020,5.859
+2675,Micronesia (country),FSM,2021,5.622
+2676,Micronesia (country),FSM,2022,5.889
+2677,Micronesia (country),FSM,2023,5.278
+2678,Micronesia (country),FSM,2024,5.738
+2679,Moldova,MDA,2006,3.981
+2680,Moldova,MDA,2007,4.187
+2681,Moldova,MDA,2008,4.114
+2682,Moldova,MDA,2009,3.896
+2683,Moldova,MDA,2010,3.937
+2684,Moldova,MDA,2011,3.91
+2685,Moldova,MDA,2012,4.04
+2686,Moldova,MDA,2013,4.132
+2687,Moldova,MDA,2014,3.93
+2688,Moldova,MDA,2015,4.046
+2689,Moldova,MDA,2016,4.096
+2690,Moldova,MDA,2017,4.182
+2691,Moldova,MDA,2018,3.842
+2692,Moldova,MDA,2019,3.958
+2693,Moldova,MDA,2020,3.968
+2694,Moldova,MDA,2021,3.967
+2695,Moldova,MDA,2022,4.148
+2696,Moldova,MDA,2023,4.248
+2697,Moldova,MDA,2024,4.086
+2698,Monaco,MCO,2006,2.617
+2699,Monaco,MCO,2007,2.835
+2700,Monaco,MCO,2008,2.718
+2701,Monaco,MCO,2009,2.624
+2702,Monaco,MCO,2010,2.611
+2703,Monaco,MCO,2011,2.553
+2704,Monaco,MCO,2012,2.821
+2705,Monaco,MCO,2013,2.684
+2706,Monaco,MCO,2014,2.489
+2707,Monaco,MCO,2015,2.662
+2708,Monaco,MCO,2016,2.694
+2709,Monaco,MCO,2017,2.765
+2710,Monaco,MCO,2018,2.642
+2711,Monaco,MCO,2019,2.745
+2712,Monaco,MCO,2020,2.648
+2713,Monaco,MCO,2021,2.721
+2714,Monaco,MCO,2022,2.557
+2715,Monaco,MCO,2023,2.774
+2716,Monaco,MCO,2024,2.718
+2717,Mongolia,MNG,2006,4.457
+2718,Mongolia,MNG,2007,4.331
+2719,Mongolia,MNG,2008,4.445
+2720,Mongolia,MNG,2009,4.511
+2721,Mongolia,MNG,2010,4.576
+2722,Mongolia,MNG,2011,4.235
+2723,Mongolia,MNG,2012,4.411
+2724,Mongolia,MNG,2013,4.442
+2725,Mongolia,MNG,2014,4.25
+2726,Mongolia,MNG,2015,4.382
+2727,Mongolia,MNG,2016,4.39
+2728,Mongolia,MNG,2017,4.366
+2729,Mongolia,MNG,2018,4.562
+2730,Mongolia,MNG,2019,4.369
+2731,Mongolia,MNG,2020,4.365
+2732,Mongolia,MNG,2021,4.596
+2733,Mongolia,MNG,2022,4.342
+2734,Mongolia,MNG,2023,4.444
+2735,Mongolia,MNG,2024,4.304
+2736,Montenegro,MNE,2006,2.825
+2737,Montenegro,MNE,2007,2.751
+2738,Montenegro,MNE,2008,2.83
+2739,Montenegro,MNE,2009,2.784
+2740,Montenegro,MNE,2010,2.868
+2741,Montenegro,MNE,2011,2.914
+2742,Montenegro,MNE,2012,3.063
+2743,Montenegro,MNE,2013,2.842
+2744,Montenegro,MNE,2014,2.543
+2745,Montenegro,MNE,2015,2.842
+2746,Montenegro,MNE,2016,2.781
+2747,Montenegro,MNE,2017,2.951
+2748,Montenegro,MNE,2018,2.79
+2749,Montenegro,MNE,2019,3.0
+2750,Montenegro,MNE,2020,2.925
+2751,Montenegro,MNE,2021,2.898
+2752,Montenegro,MNE,2022,2.897
+2753,Montenegro,MNE,2023,2.877
+2754,Montenegro,MNE,2024,2.728
+2755,Montserrat,MSR,2006,6.362
+2756,Montserrat,MSR,2007,6.352
+2757,Montserrat,MSR,2008,6.594
+2758,Montserrat,MSR,2009,6.757
+2759,Montserrat,MSR,2010,6.035
+2760,Montserrat,MSR,2011,6.324
+2761,Montserrat,MSR,2012,6.547
+2762,Montserrat,MSR,2013,6.79
+2763,Montserrat,MSR,2014,6.424
+2764,Montserrat,MSR,2015,6.643
+2765,Montserrat,MSR,2016,6.178
+2766,Montserrat,MSR,2017,6.503
+2767,Montserrat,MSR,2018,7.012
+2768,Montserrat,MSR,2019,6.317
+2769,Montserrat,MSR,2020,6.436
+2770,Montserrat,MSR,2021,6.781
+2771,Montserrat,MSR,2022,6.738
+2772,Montserrat,MSR,2023,6.333
+2773,Montserrat,MSR,2024,6.0
+2774,Morocco,MAR,2006,4.783
+2775,Morocco,MAR,2007,4.916
+2776,Morocco,MAR,2008,5.121
+2777,Morocco,MAR,2009,4.959
+2778,Morocco,MAR,2010,4.864
+2779,Morocco,MAR,2011,4.747
+2780,Morocco,MAR,2012,4.768
+2781,Morocco,MAR,2013,4.951
+2782,Morocco,MAR,2014,4.961
+2783,Morocco,MAR,2015,4.829
+2784,Morocco,MAR,2016,4.854
+2785,Morocco,MAR,2017,4.659
+2786,Morocco,MAR,2018,4.994
+2787,Morocco,MAR,2019,4.968
+2788,Morocco,MAR,2020,4.795
+2789,Morocco,MAR,2021,4.883
+2790,Morocco,MAR,2022,4.881
+2791,Morocco,MAR,2023,4.621
+2792,Morocco,MAR,2024,4.964
+2793,Mozambique,MOZ,2006,3.561
+2794,Mozambique,MOZ,2007,3.589
+2795,Mozambique,MOZ,2008,3.515
+2796,Mozambique,MOZ,2009,3.467
+2797,Mozambique,MOZ,2010,3.533
+2798,Mozambique,MOZ,2011,3.434
+2799,Mozambique,MOZ,2012,3.544
+2800,Mozambique,MOZ,2013,3.609
+2801,Mozambique,MOZ,2014,3.4
+2802,Mozambique,MOZ,2015,3.437
+2803,Mozambique,MOZ,2016,3.512
+2804,Mozambique,MOZ,2017,3.391
+2805,Mozambique,MOZ,2018,3.572
+2806,Mozambique,MOZ,2019,3.648
+2807,Mozambique,MOZ,2020,3.56
+2808,Mozambique,MOZ,2021,3.526
+2809,Mozambique,MOZ,2022,3.448
+2810,Mozambique,MOZ,2023,3.492
+2811,Mozambique,MOZ,2024,3.6
+2812,Myanmar,MMR,2006,1.911
+2813,Myanmar,MMR,2007,1.947
+2814,Myanmar,MMR,2008,1.81
+2815,Myanmar,MMR,2009,1.78
+2816,Myanmar,MMR,2010,1.743
+2817,Myanmar,MMR,2011,1.717
+2818,Myanmar,MMR,2012,1.792
+2819,Myanmar,MMR,2013,1.826
+2820,Myanmar,MMR,2014,1.819
+2821,Myanmar,MMR,2015,1.839
+2822,Myanmar,MMR,2016,1.761
+2823,Myanmar,MMR,2017,1.768
+2824,Myanmar,MMR,2018,1.798
+2825,Myanmar,MMR,2019,1.788
+2826,Myanmar,MMR,2020,1.768
+2827,Myanmar,MMR,2021,1.721
+2828,Myanmar,MMR,2022,1.65
+2829,Myanmar,MMR,2023,1.733
+2830,Myanmar,MMR,2024,1.767
+2831,Namibia,NAM,2006,3.844
+2832,Namibia,NAM,2007,3.963
+2833,Namibia,NAM,2008,3.877
+2834,Namibia,NAM,2009,3.864
+2835,Namibia,NAM,2010,3.885
+2836,Namibia,NAM,2011,3.78
+2837,Namibia,NAM,2012,3.776
+2838,Namibia,NAM,2013,3.837
+2839,Namibia,NAM,2014,3.875
+2840,Namibia,NAM,2015,3.736
+2841,Namibia,NAM,2016,3.783
+2842,Namibia,NAM,2017,3.874
+2843,Namibia,NAM,2018,3.881
+2844,Namibia,NAM,2019,3.792
+2845,Namibia,NAM,2020,4.032
+2846,Namibia,NAM,2021,4.177
+2847,Namibia,NAM,2022,3.935
+2848,Namibia,NAM,2023,3.91
+2849,Namibia,NAM,2024,3.942
+2850,Nauru,NRU,2006,4.219
+2851,Nauru,NRU,2007,4.871
+2852,Nauru,NRU,2008,5.37
+2853,Nauru,NRU,2009,4.377
+2854,Nauru,NRU,2010,5.223
+2855,Nauru,NRU,2011,5.301
+2856,Nauru,NRU,2012,4.351
+2857,Nauru,NRU,2013,4.312
+2858,Nauru,NRU,2014,3.468
+2859,Nauru,NRU,2015,3.75
+2860,Nauru,NRU,2016,4.126
+2861,Nauru,NRU,2017,4.561
+2862,Nauru,NRU,2018,4.007
+2863,Nauru,NRU,2019,3.662
+2864,Nauru,NRU,2020,4.695
+2865,Nauru,NRU,2021,5.234
+2866,Nauru,NRU,2022,5.769
+2867,Nauru,NRU,2023,4.14
+2868,Nauru,NRU,2024,4.615
+2869,Nepal,NPL,2006,2.471
+2870,Nepal,NPL,2007,2.422
+2871,Nepal,NPL,2008,2.412
+2872,Nepal,NPL,2009,2.547
+2873,Nepal,NPL,2010,2.571
+2874,Nepal,NPL,2011,2.502
+2875,Nepal,NPL,2012,2.588
+2876,Nepal,NPL,2013,2.546
+2877,Nepal,NPL,2014,2.517
+2878,Nepal,NPL,2015,2.372
+2879,Nepal,NPL,2016,2.473
+2880,Nepal,NPL,2017,2.455
+2881,Nepal,NPL,2018,2.492
+2882,Nepal,NPL,2019,2.457
+2883,Nepal,NPL,2020,2.38
+2884,Nepal,NPL,2021,2.433
+2885,Nepal,NPL,2022,2.468
+2886,Nepal,NPL,2023,2.382
+2887,Nepal,NPL,2024,2.501
+2888,Netherlands,NLD,2006,4.726
+2889,Netherlands,NLD,2007,4.894
+2890,Netherlands,NLD,2008,4.854
+2891,Netherlands,NLD,2009,4.608
+2892,Netherlands,NLD,2010,4.275
+2893,Netherlands,NLD,2011,4.678
+2894,Netherlands,NLD,2012,4.548
+2895,Netherlands,NLD,2013,4.618
+2896,Netherlands,NLD,2014,4.548
+2897,Netherlands,NLD,2015,4.87
+2898,Netherlands,NLD,2016,4.4
+2899,Netherlands,NLD,2017,4.497
+2900,Netherlands,NLD,2018,4.515
+2901,Netherlands,NLD,2019,4.693
+2902,Netherlands,NLD,2020,4.986
+2903,Netherlands,NLD,2021,4.484
+2904,Netherlands,NLD,2022,4.64
+2905,Netherlands,NLD,2023,5.018
+2906,Netherlands,NLD,2024,4.696
+2907,New Caledonia,NCL,2006,5.534
+2908,New Caledonia,NCL,2007,5.208
+2909,New Caledonia,NCL,2008,4.894
+2910,New Caledonia,NCL,2009,5.169
+2911,New Caledonia,NCL,2010,4.968
+2912,New Caledonia,NCL,2011,4.953
+2913,New Caledonia,NCL,2012,5.048
+2914,New Caledonia,NCL,2013,4.991
+2915,New Caledonia,NCL,2014,5.068
+2916,New Caledonia,NCL,2015,5.173
+2917,New Caledonia,NCL,2016,4.55
+2918,New Caledonia,NCL,2017,4.674
+2919,New Caledonia,NCL,2018,4.831
+2920,New Caledonia,NCL,2019,5.462
+2921,New Caledonia,NCL,2020,5.356
+2922,New Caledonia,NCL,2021,4.951
+2923,New Caledonia,NCL,2022,4.818
+2924,New Caledonia,NCL,2023,5.16
+2925,New Caledonia,NCL,2024,5.109
+2926,New Zealand,NZL,2006,4.342
+2927,New Zealand,NZL,2007,4.079
+2928,New Zealand,NZL,2008,4.121
+2929,New Zealand,NZL,2009,4.165
+2930,New Zealand,NZL,2010,4.056
+2931,New Zealand,NZL,2011,4.142
+2932,New Zealand,NZL,2012,4.04
+2933,New Zealand,NZL,2013,3.937
+2934,New Zealand,NZL,2014,4.155
+2935,New Zealand,NZL,2015,4.114
+2936,New Zealand,NZL,2016,4.134
+2937,New Zealand,NZL,2017,3.835
+2938,New Zealand,NZL,2018,3.856
+2939,New Zealand,NZL,2019,4.133
+2940,New Zealand,NZL,2020,4.034
+2941,New Zealand,NZL,2021,3.991
+2942,New Zealand,NZL,2022,3.896
+2943,New Zealand,NZL,2023,4.081
+2944,New Zealand,NZL,2024,3.976
+2945,Nicaragua,NIC,2006,2.612
+2946,Nicaragua,NIC,2007,2.384
+2947,Nicaragua,NIC,2008,2.42
+2948,Nicaragua,NIC,2009,2.543
+2949,Nicaragua,NIC,2010,2.196
+2950,Nicaragua,NIC,2011,2.193
+2951,Nicaragua,NIC,2012,2.354
+2952,Nicaragua,NIC,2013,2.365
+2953,Nicaragua,NIC,2014,2.599
+2954,Nicaragua,NIC,2015,2.763
+2955,Nicaragua,NIC,2016,2.397
+2956,Nicaragua,NIC,2017,2.282
+2957,Nicaragua,NIC,2018,2.608
+2958,Nicaragua,NIC,2019,2.497
+2959,Nicaragua,NIC,2020,2.384
+2960,Nicaragua,NIC,2021,2.407
+2961,Nicaragua,NIC,2022,2.328
+2962,Nicaragua,NIC,2023,2.323
+2963,Nicaragua,NIC,2024,2.212
+2964,Niger,NER,2006,4.123
+2965,Niger,NER,2007,4.27
+2966,Niger,NER,2008,4.294
+2967,Niger,NER,2009,4.174
+2968,Niger,NER,2010,3.976
+2969,Niger,NER,2011,4.206
+2970,Niger,NER,2012,4.178
+2971,Niger,NER,2013,3.886
+2972,Niger,NER,2014,4.02
+2973,Niger,NER,2015,4.373
+2974,Niger,NER,2016,4.192
+2975,Niger,NER,2017,4.314
+2976,Niger,NER,2018,4.036
+2977,Niger,NER,2019,4.145
+2978,Niger,NER,2020,4.093
+2979,Niger,NER,2021,4.152
+2980,Niger,NER,2022,4.308
+2981,Niger,NER,2023,4.114
+2982,Niger,NER,2024,4.138
+2983,Nigeria,NGA,2006,3.528
+2984,Nigeria,NGA,2007,3.544
+2985,Nigeria,NGA,2008,3.454
+2986,Nigeria,NGA,2009,3.437
+2987,Nigeria,NGA,2010,3.405
+2988,Nigeria,NGA,2011,3.512
+2989,Nigeria,NGA,2012,3.457
+2990,Nigeria,NGA,2013,3.42
+2991,Nigeria,NGA,2014,3.421
+2992,Nigeria,NGA,2015,3.693
+2993,Nigeria,NGA,2016,3.503
+2994,Nigeria,NGA,2017,3.451
+2995,Nigeria,NGA,2018,3.447
+2996,Nigeria,NGA,2019,3.34
+2997,Nigeria,NGA,2020,3.543
+2998,Nigeria,NGA,2021,3.387
+2999,Nigeria,NGA,2022,3.478
+3000,Nigeria,NGA,2023,3.419
+3001,Nigeria,NGA,2024,3.537
+3002,Niue,NIU,2006,6.716
+3003,Niue,NIU,2007,6.762
+3004,Niue,NIU,2008,6.469
+3005,Niue,NIU,2009,6.353
+3006,Niue,NIU,2010,6.407
+3007,Niue,NIU,2011,5.913
+3008,Niue,NIU,2012,6.279
+3009,Niue,NIU,2013,6.392
+3010,Niue,NIU,2014,6.519
+3011,Niue,NIU,2015,6.361
+3012,Niue,NIU,2016,6.773
+3013,Niue,NIU,2017,6.331
+3014,Niue,NIU,2018,6.142
+3015,Niue,NIU,2019,6.413
+3016,Niue,NIU,2020,6.428
+3017,Niue,NIU,2021,5.933
+3018,Niue,NIU,2022,6.111
+3019,Niue,NIU,2023,6.419
+3020,Niue,NIU,2024,6.542
+3021,Norfolk Island,NFK,2006,6.531
+3022,Norfolk Island,NFK,2007,6.649
+3023,Norfolk Island,NFK,2008,6.979
+3024,Norfolk Island,NFK,2009,6.745
+3025,Norfolk Island,NFK,2010,6.752
+3026,Norfolk Island,NFK,2011,6.977
+3027,Norfolk Island,NFK,2012,6.894
+3028,Norfolk Island,NFK,2013,6.717
+3029,Norfolk Island,NFK,2014,6.14
+3030,Norfolk Island,NFK,2015,6.365
+3031,Norfolk Island,NFK,2016,6.231
+3032,Norfolk Island,NFK,2017,6.361
+3033,Norfolk Island,NFK,2018,6.488
+3034,Norfolk Island,NFK,2019,6.542
+3035,Norfolk Island,NFK,2020,6.427
+3036,Norfolk Island,NFK,2021,6.755
+3037,Norfolk Island,NFK,2022,6.908
+3038,Norfolk Island,NFK,2023,6.371
+3039,Norfolk Island,NFK,2024,6.323
+3040,North Korea,PRK,2006,3.588
+3041,North Korea,PRK,2007,3.414
+3042,North Korea,PRK,2008,3.467
+3043,North Korea,PRK,2009,3.547
+3044,North Korea,PRK,2010,3.547
+3045,North Korea,PRK,2011,3.481
+3046,North Korea,PRK,2012,3.625
+3047,North Korea,PRK,2013,3.522
+3048,North Korea,PRK,2014,3.358
+3049,North Korea,PRK,2015,3.387
+3050,North Korea,PRK,2016,3.315
+3051,North Korea,PRK,2017,3.533
+3052,North Korea,PRK,2018,3.494
+3053,North Korea,PRK,2019,3.502
+3054,North Korea,PRK,2020,3.613
+3055,North Korea,PRK,2021,3.569
+3056,North Korea,PRK,2022,3.575
+3057,North Korea,PRK,2023,3.349
+3058,North Korea,PRK,2024,3.356
+3059,North Macedonia,MKD,2006,2.494
+3060,North Macedonia,MKD,2007,2.563
+3061,North Macedonia,MKD,2008,2.572
+3062,North Macedonia,MKD,2009,2.493
+3063,North Macedonia,MKD,2010,2.647
+3064,North Macedonia,MKD,2011,2.472
+3065,North Macedonia,MKD,2012,2.693
+3066,North Macedonia,MKD,2013,2.642
+3067,North Macedonia,MKD,2014,2.484
+3068,North Macedonia,MKD,2015,2.545
+3069,North Macedonia,MKD,2016,2.665
+3070,North Macedonia,MKD,2017,2.698
+3071,North Macedonia,MKD,2018,2.502
+3072,North Macedonia,MKD,2019,2.681
+3073,North Macedonia,MKD,2020,2.657
+3074,North Macedonia,MKD,2021,2.73
+3075,North Macedonia,MKD,2022,2.604
+3076,North Macedonia,MKD,2023,2.678
+3077,North Macedonia,MKD,2024,2.556
+3078,Northern Mariana Islands,MNP,2006,6.527
+3079,Northern Mariana Islands,MNP,2007,6.271
+3080,Northern Mariana Islands,MNP,2008,5.963
+3081,Northern Mariana Islands,MNP,2009,6.271
+3082,Northern Mariana Islands,MNP,2010,6.326
+3083,Northern Mariana Islands,MNP,2011,6.5
+3084,Northern Mariana Islands,MNP,2012,6.005
+3085,Northern Mariana Islands,MNP,2013,6.107
+3086,Northern Mariana Islands,MNP,2014,5.473
+3087,Northern Mariana Islands,MNP,2015,6.359
+3088,Northern Mariana Islands,MNP,2016,6.053
+3089,Northern Mariana Islands,MNP,2017,5.688
+3090,Northern Mariana Islands,MNP,2018,6.274
+3091,Northern Mariana Islands,MNP,2019,6.092
+3092,Northern Mariana Islands,MNP,2020,6.123
+3093,Northern Mariana Islands,MNP,2021,5.44
+3094,Northern Mariana Islands,MNP,2022,5.691
+3095,Northern Mariana Islands,MNP,2023,6.223
+3096,Northern Mariana Islands,MNP,2024,6.128
+3097,Norway,NOR,2006,5.139
+3098,Norway,NOR,2007,5.023
+3099,Norway,NOR,2008,4.954
+3100,Norway,NOR,2009,4.949
+3101,Norway,NOR,2010,4.55
+3102,Norway,NOR,2011,5.11
+3103,Norway,NOR,2012,4.874
+3104,Norway,NOR,2013,4.613
+3105,Norway,NOR,2014,4.751
+3106,Norway,NOR,2015,5.119
+3107,Norway,NOR,2016,4.618
+3108,Norway,NOR,2017,4.822
+3109,Norway,NOR,2018,4.774
+3110,Norway,NOR,2019,4.647
+3111,Norway,NOR,2020,5.172
+3112,Norway,NOR,2021,4.904
+3113,Norway,NOR,2022,4.796
+3114,Norway,NOR,2023,4.796
+3115,Norway,NOR,2024,5.097
+3116,Oman,OMN,2006,4.132
+3117,Oman,OMN,2007,4.045
+3118,Oman,OMN,2008,4.047
+3119,Oman,OMN,2009,4.056
+3120,Oman,OMN,2010,3.961
+3121,Oman,OMN,2011,4.179
+3122,Oman,OMN,2012,4.1
+3123,Oman,OMN,2013,3.979
+3124,Oman,OMN,2014,4.102
+3125,Oman,OMN,2015,4.179
+3126,Oman,OMN,2016,4.174
+3127,Oman,OMN,2017,4.201
+3128,Oman,OMN,2018,4.191
+3129,Oman,OMN,2019,4.329
+3130,Oman,OMN,2020,4.117
+3131,Oman,OMN,2021,4.224
+3132,Oman,OMN,2022,4.146
+3133,Oman,OMN,2023,4.126
+3134,Oman,OMN,2024,4.151
+3135,Pakistan,PAK,2006,2.641
+3136,Pakistan,PAK,2007,2.59
+3137,Pakistan,PAK,2008,2.704
+3138,Pakistan,PAK,2009,2.763
+3139,Pakistan,PAK,2010,2.658
+3140,Pakistan,PAK,2011,2.68
+3141,Pakistan,PAK,2012,2.744
+3142,Pakistan,PAK,2013,2.582
+3143,Pakistan,PAK,2014,2.643
+3144,Pakistan,PAK,2015,2.628
+3145,Pakistan,PAK,2016,2.656
+3146,Pakistan,PAK,2017,2.724
+3147,Pakistan,PAK,2018,2.87
+3148,Pakistan,PAK,2019,2.769
+3149,Pakistan,PAK,2020,2.713
+3150,Pakistan,PAK,2021,2.679
+3151,Pakistan,PAK,2022,2.696
+3152,Pakistan,PAK,2023,2.658
+3153,Pakistan,PAK,2024,2.673
+3154,Palau,PLW,2006,5.615
+3155,Palau,PLW,2007,4.979
+3156,Palau,PLW,2008,4.918
+3157,Palau,PLW,2009,5.242
+3158,Palau,PLW,2010,4.789
+3159,Palau,PLW,2011,4.839
+3160,Palau,PLW,2012,5.469
+3161,Palau,PLW,2013,5.215
+3162,Palau,PLW,2014,4.917
+3163,Palau,PLW,2015,5.298
+3164,Palau,PLW,2016,5.002
+3165,Palau,PLW,2017,4.617
+3166,Palau,PLW,2018,5.149
+3167,Palau,PLW,2019,5.325
+3168,Palau,PLW,2020,4.878
+3169,Palau,PLW,2021,4.659
+3170,Palau,PLW,2022,4.572
+3171,Palau,PLW,2023,5.053
+3172,Palau,PLW,2024,5.217
+3173,Palestine,PSE,2006,3.239
+3174,Palestine,PSE,2007,3.253
+3175,Palestine,PSE,2008,3.291
+3176,Palestine,PSE,2009,3.346
+3177,Palestine,PSE,2010,3.314
+3178,Palestine,PSE,2011,3.297
+3179,Palestine,PSE,2012,3.288
+3180,Palestine,PSE,2013,3.491
+3181,Palestine,PSE,2014,3.166
+3182,Palestine,PSE,2015,3.353
+3183,Palestine,PSE,2016,3.414
+3184,Palestine,PSE,2017,3.197
+3185,Palestine,PSE,2018,3.266
+3186,Palestine,PSE,2019,3.375
+3187,Palestine,PSE,2020,3.348
+3188,Palestine,PSE,2021,3.375
+3189,Palestine,PSE,2022,3.195
+3190,Palestine,PSE,2023,3.178
+3191,Palestine,PSE,2024,3.162
+3192,Panama,PAN,2006,1.802
+3193,Panama,PAN,2007,1.818
+3194,Panama,PAN,2008,1.856
+3195,Panama,PAN,2009,1.952
+3196,Panama,PAN,2010,1.822
+3197,Panama,PAN,2011,1.717
+3198,Panama,PAN,2012,1.799
+3199,Panama,PAN,2013,1.768
+3200,Panama,PAN,2014,1.837
+3201,Panama,PAN,2015,1.972
+3202,Panama,PAN,2016,1.762
+3203,Panama,PAN,2017,1.671
+3204,Panama,PAN,2018,1.77
+3205,Panama,PAN,2019,1.859
+3206,Panama,PAN,2020,1.852
+3207,Panama,PAN,2021,1.737
+3208,Panama,PAN,2022,1.722
+3209,Panama,PAN,2023,1.877
+3210,Panama,PAN,2024,1.725
+3211,Papua New Guinea,PNG,2006,0.947
+3212,Papua New Guinea,PNG,2007,0.896
+3213,Papua New Guinea,PNG,2008,0.869
+3214,Papua New Guinea,PNG,2009,0.897
+3215,Papua New Guinea,PNG,2010,0.86
+3216,Papua New Guinea,PNG,2011,0.873
+3217,Papua New Guinea,PNG,2012,0.911
+3218,Papua New Guinea,PNG,2013,0.896
+3219,Papua New Guinea,PNG,2014,0.921
+3220,Papua New Guinea,PNG,2015,0.999
+3221,Papua New Guinea,PNG,2016,0.869
+3222,Papua New Guinea,PNG,2017,0.859
+3223,Papua New Guinea,PNG,2018,0.912
+3224,Papua New Guinea,PNG,2019,0.957
+3225,Papua New Guinea,PNG,2020,0.878
+3226,Papua New Guinea,PNG,2021,0.868
+3227,Papua New Guinea,PNG,2022,0.878
+3228,Papua New Guinea,PNG,2023,0.935
+3229,Papua New Guinea,PNG,2024,0.881
+3230,Paraguay,PRY,2006,3.224
+3231,Paraguay,PRY,2007,3.273
+3232,Paraguay,PRY,2008,3.03
+3233,Paraguay,PRY,2009,3.207
+3234,Paraguay,PRY,2010,3.292
+3235,Paraguay,PRY,2011,3.033
+3236,Paraguay,PRY,2012,3.119
+3237,Paraguay,PRY,2013,3.113
+3238,Paraguay,PRY,2014,3.304
+3239,Paraguay,PRY,2015,3.131
+3240,Paraguay,PRY,2016,3.12
+3241,Paraguay,PRY,2017,3.286
+3242,Paraguay,PRY,2018,3.053
+3243,Paraguay,PRY,2019,3.259
+3244,Paraguay,PRY,2020,3.264
+3245,Paraguay,PRY,2021,3.05
+3246,Paraguay,PRY,2022,3.366
+3247,Paraguay,PRY,2023,3.283
+3248,Paraguay,PRY,2024,3.235
+3249,Peru,PER,2006,1.243
+3250,Peru,PER,2007,1.24
+3251,Peru,PER,2008,1.211
+3252,Peru,PER,2009,1.227
+3253,Peru,PER,2010,1.24
+3254,Peru,PER,2011,1.207
+3255,Peru,PER,2012,1.236
+3256,Peru,PER,2013,1.203
+3257,Peru,PER,2014,1.21
+3258,Peru,PER,2015,1.202
+3259,Peru,PER,2016,1.176
+3260,Peru,PER,2017,1.152
+3261,Peru,PER,2018,1.152
+3262,Peru,PER,2019,1.23
+3263,Peru,PER,2020,1.238
+3264,Peru,PER,2021,1.232
+3265,Peru,PER,2022,1.234
+3266,Peru,PER,2023,1.266
+3267,Peru,PER,2024,1.243
+3268,Philippines,PHL,2006,3.751
+3269,Philippines,PHL,2007,3.649
+3270,Philippines,PHL,2008,3.496
+3271,Philippines,PHL,2009,3.751
+3272,Philippines,PHL,2010,3.301
+3273,Philippines,PHL,2011,3.584
+3274,Philippines,PHL,2012,3.626
+3275,Philippines,PHL,2013,3.543
+3276,Philippines,PHL,2014,3.648
+3277,Philippines,PHL,2015,3.577
+3278,Philippines,PHL,2016,3.45
+3279,Philippines,PHL,2017,3.343
+3280,Philippines,PHL,2018,3.586
+3281,Philippines,PHL,2019,3.536
+3282,Philippines,PHL,2020,3.324
+3283,Philippines,PHL,2021,3.428
+3284,Philippines,PHL,2022,3.309
+3285,Philippines,PHL,2023,3.43
+3286,Philippines,PHL,2024,3.634
+3287,Pitcairn,PCN,2006,6.206
+3288,Pitcairn,PCN,2007,6.457
+3289,Pitcairn,PCN,2008,5.99
+3290,Pitcairn,PCN,2009,6.264
+3291,Pitcairn,PCN,2010,6.642
+3292,Pitcairn,PCN,2011,6.038
+3293,Pitcairn,PCN,2012,5.977
+3294,Pitcairn,PCN,2013,6.278
+3295,Pitcairn,PCN,2014,6.318
+3296,Pitcairn,PCN,2015,5.912
+3297,Pitcairn,PCN,2016,5.864
+3298,Pitcairn,PCN,2017,5.934
+3299,Pitcairn,PCN,2018,5.786
+3300,Pitcairn,PCN,2019,5.938
+3301,Pitcairn,PCN,2020,5.792
+3302,Pitcairn,PCN,2021,5.624
+3303,Pitcairn,PCN,2022,5.711
+3304,Pitcairn,PCN,2023,6.105
+3305,Pitcairn,PCN,2024,5.907
+3306,Poland,POL,2006,3.984
+3307,Poland,POL,2007,4.588
+3308,Poland,POL,2008,4.386
+3309,Poland,POL,2009,4.06
+3310,Poland,POL,2010,4.145
+3311,Poland,POL,2011,4.251
+3312,Poland,POL,2012,4.235
+3313,Poland,POL,2013,4.09
+3314,Poland,POL,2014,4.121
+3315,Poland,POL,2015,4.407
+3316,Poland,POL,2016,4.093
+3317,Poland,POL,2017,4.478
+3318,Poland,POL,2018,4.08
+3319,Poland,POL,2019,4.401
+3320,Poland,POL,2020,4.357
+3321,Poland,POL,2021,4.097
+3322,Poland,POL,2022,4.217
+3323,Poland,POL,2023,4.312
+3324,Poland,POL,2024,4.245
+3325,Portugal,PRT,2006,3.821
+3326,Portugal,PRT,2007,3.732
+3327,Portugal,PRT,2008,3.959
+3328,Portugal,PRT,2009,3.958
+3329,Portugal,PRT,2010,4.019
+3330,Portugal,PRT,2011,3.76
+3331,Portugal,PRT,2012,3.832
+3332,Portugal,PRT,2013,3.941
+3333,Portugal,PRT,2014,4.035
+3334,Portugal,PRT,2015,3.912
+3335,Portugal,PRT,2016,3.974
+3336,Portugal,PRT,2017,3.969
+3337,Portugal,PRT,2018,3.848
+3338,Portugal,PRT,2019,4.043
+3339,Portugal,PRT,2020,3.722
+3340,Portugal,PRT,2021,3.795
+3341,Portugal,PRT,2022,3.898
+3342,Portugal,PRT,2023,3.847
+3343,Portugal,PRT,2024,3.974
+3344,Puerto Rico,PRI,2006,4.523
+3345,Puerto Rico,PRI,2007,4.598
+3346,Puerto Rico,PRI,2008,4.756
+3347,Puerto Rico,PRI,2009,4.677
+3348,Puerto Rico,PRI,2010,4.254
+3349,Puerto Rico,PRI,2011,4.447
+3350,Puerto Rico,PRI,2012,4.478
+3351,Puerto Rico,PRI,2013,4.696
+3352,Puerto Rico,PRI,2014,4.537
+3353,Puerto Rico,PRI,2015,4.694
+3354,Puerto Rico,PRI,2016,4.301
+3355,Puerto Rico,PRI,2017,4.485
+3356,Puerto Rico,PRI,2018,4.907
+3357,Puerto Rico,PRI,2019,4.513
+3358,Puerto Rico,PRI,2020,4.52
+3359,Puerto Rico,PRI,2021,4.765
+3360,Puerto Rico,PRI,2022,4.773
+3361,Puerto Rico,PRI,2023,4.478
+3362,Puerto Rico,PRI,2024,4.072
+3363,Qatar,QAT,2006,4.194
+3364,Qatar,QAT,2007,4.153
+3365,Qatar,QAT,2008,4.347
+3366,Qatar,QAT,2009,4.452
+3367,Qatar,QAT,2010,3.954
+3368,Qatar,QAT,2011,4.582
+3369,Qatar,QAT,2012,4.317
+3370,Qatar,QAT,2013,4.461
+3371,Qatar,QAT,2014,4.369
+3372,Qatar,QAT,2015,4.5
+3373,Qatar,QAT,2016,4.419
+3374,Qatar,QAT,2017,4.256
+3375,Qatar,QAT,2018,4.126
+3376,Qatar,QAT,2019,4.243
+3377,Qatar,QAT,2020,4.283
+3378,Qatar,QAT,2021,4.357
+3379,Qatar,QAT,2022,4.276
+3380,Qatar,QAT,2023,4.246
+3381,Qatar,QAT,2024,4.383
+3382,Reunion,REU,2006,5.608
+3383,Reunion,REU,2007,5.732
+3384,Reunion,REU,2008,5.55
+3385,Reunion,REU,2009,5.405
+3386,Reunion,REU,2010,5.376
+3387,Reunion,REU,2011,4.811
+3388,Reunion,REU,2012,5.469
+3389,Reunion,REU,2013,5.103
+3390,Reunion,REU,2014,5.134
+3391,Reunion,REU,2015,4.88
+3392,Reunion,REU,2016,5.26
+3393,Reunion,REU,2017,4.985
+3394,Reunion,REU,2018,4.857
+3395,Reunion,REU,2019,4.852
+3396,Reunion,REU,2020,5.539
+3397,Reunion,REU,2021,5.301
+3398,Reunion,REU,2022,5.628
+3399,Reunion,REU,2023,4.491
+3400,Reunion,REU,2024,5.513
+3401,Romania,ROU,2006,3.081
+3402,Romania,ROU,2007,3.285
+3403,Romania,ROU,2008,3.164
+3404,Romania,ROU,2009,2.976
+3405,Romania,ROU,2010,3.124
+3406,Romania,ROU,2011,3.045
+3407,Romania,ROU,2012,3.146
+3408,Romania,ROU,2013,3.184
+3409,Romania,ROU,2014,3.098
+3410,Romania,ROU,2015,3.116
+3411,Romania,ROU,2016,3.182
+3412,Romania,ROU,2017,3.294
+3413,Romania,ROU,2018,3.041
+3414,Romania,ROU,2019,3.111
+3415,Romania,ROU,2020,3.117
+3416,Romania,ROU,2021,3.12
+3417,Romania,ROU,2022,3.241
+3418,Romania,ROU,2023,3.364
+3419,Romania,ROU,2024,3.186
+3420,Russia,RUS,2006,2.923
+3421,Russia,RUS,2007,2.937
+3422,Russia,RUS,2008,2.939
+3423,Russia,RUS,2009,2.818
+3424,Russia,RUS,2010,2.908
+3425,Russia,RUS,2011,2.851
+3426,Russia,RUS,2012,2.74
+3427,Russia,RUS,2013,2.97
+3428,Russia,RUS,2014,2.982
+3429,Russia,RUS,2015,3.024
+3430,Russia,RUS,2016,2.786
+3431,Russia,RUS,2017,2.905
+3432,Russia,RUS,2018,2.962
+3433,Russia,RUS,2019,2.931
+3434,Russia,RUS,2020,2.986
+3435,Russia,RUS,2021,2.962
+3436,Russia,RUS,2022,2.844
+3437,Russia,RUS,2023,2.924
+3438,Russia,RUS,2024,2.869
+3439,Rwanda,RWA,2006,2.24
+3440,Rwanda,RWA,2007,2.212
+3441,Rwanda,RWA,2008,2.184
+3442,Rwanda,RWA,2009,2.188
+3443,Rwanda,RWA,2010,2.204
+3444,Rwanda,RWA,2011,2.162
+3445,Rwanda,RWA,2012,2.13
+3446,Rwanda,RWA,2013,2.184
+3447,Rwanda,RWA,2014,2.157
+3448,Rwanda,RWA,2015,2.17
+3449,Rwanda,RWA,2016,2.262
+3450,Rwanda,RWA,2017,2.288
+3451,Rwanda,RWA,2018,2.147
+3452,Rwanda,RWA,2019,2.192
+3453,Rwanda,RWA,2020,2.156
+3454,Rwanda,RWA,2021,2.218
+3455,Rwanda,RWA,2022,2.158
+3456,Rwanda,RWA,2023,2.303
+3457,Rwanda,RWA,2024,2.136
+3458,Saint Barthelemy,BLM,2006,6.426
+3459,Saint Barthelemy,BLM,2007,6.286
+3460,Saint Barthelemy,BLM,2008,6.665
+3461,Saint Barthelemy,BLM,2009,6.695
+3462,Saint Barthelemy,BLM,2010,6.138
+3463,Saint Barthelemy,BLM,2011,6.458
+3464,Saint Barthelemy,BLM,2012,6.465
+3465,Saint Barthelemy,BLM,2013,6.79
+3466,Saint Barthelemy,BLM,2014,6.304
+3467,Saint Barthelemy,BLM,2015,6.411
+3468,Saint Barthelemy,BLM,2016,6.086
+3469,Saint Barthelemy,BLM,2017,6.448
+3470,Saint Barthelemy,BLM,2018,6.999
+3471,Saint Barthelemy,BLM,2019,6.383
+3472,Saint Barthelemy,BLM,2020,6.382
+3473,Saint Barthelemy,BLM,2021,6.829
+3474,Saint Barthelemy,BLM,2022,6.844
+3475,Saint Barthelemy,BLM,2023,6.388
+3476,Saint Barthelemy,BLM,2024,6.031
+3477,Saint Helena,SHN,2006,6.678
+3478,Saint Helena,SHN,2007,6.958
+3479,Saint Helena,SHN,2008,6.796
+3480,Saint Helena,SHN,2009,6.735
+3481,Saint Helena,SHN,2010,6.694
+3482,Saint Helena,SHN,2011,6.704
+3483,Saint Helena,SHN,2012,6.905
+3484,Saint Helena,SHN,2013,6.872
+3485,Saint Helena,SHN,2014,6.687
+3486,Saint Helena,SHN,2015,6.674
+3487,Saint Helena,SHN,2016,6.598
+3488,Saint Helena,SHN,2017,6.712
+3489,Saint Helena,SHN,2018,6.556
+3490,Saint Helena,SHN,2019,6.607
+3491,Saint Helena,SHN,2020,6.614
+3492,Saint Helena,SHN,2021,6.657
+3493,Saint Helena,SHN,2022,6.486
+3494,Saint Helena,SHN,2023,6.636
+3495,Saint Helena,SHN,2024,6.666
+3496,Saint Kitts and Nevis,KNA,2006,6.5
+3497,Saint Kitts and Nevis,KNA,2007,6.414
+3498,Saint Kitts and Nevis,KNA,2008,6.715
+3499,Saint Kitts and Nevis,KNA,2009,6.843
+3500,Saint Kitts and Nevis,KNA,2010,6.189
+3501,Saint Kitts and Nevis,KNA,2011,6.507
+3502,Saint Kitts and Nevis,KNA,2012,6.587
+3503,Saint Kitts and Nevis,KNA,2013,6.872
+3504,Saint Kitts and Nevis,KNA,2014,6.403
+3505,Saint Kitts and Nevis,KNA,2015,6.563
+3506,Saint Kitts and Nevis,KNA,2016,6.194
+3507,Saint Kitts and Nevis,KNA,2017,6.534
+3508,Saint Kitts and Nevis,KNA,2018,7.077
+3509,Saint Kitts and Nevis,KNA,2019,6.433
+3510,Saint Kitts and Nevis,KNA,2020,6.484
+3511,Saint Kitts and Nevis,KNA,2021,6.889
+3512,Saint Kitts and Nevis,KNA,2022,6.897
+3513,Saint Kitts and Nevis,KNA,2023,6.479
+3514,Saint Kitts and Nevis,KNA,2024,6.134
+3515,Saint Lucia,LCA,2006,6.818
+3516,Saint Lucia,LCA,2007,6.886
+3517,Saint Lucia,LCA,2008,6.886
+3518,Saint Lucia,LCA,2009,7.121
+3519,Saint Lucia,LCA,2010,6.311
+3520,Saint Lucia,LCA,2011,6.616
+3521,Saint Lucia,LCA,2012,7.031
+3522,Saint Lucia,LCA,2013,7.118
+3523,Saint Lucia,LCA,2014,7.174
+3524,Saint Lucia,LCA,2015,7.422
+3525,Saint Lucia,LCA,2016,6.845
+3526,Saint Lucia,LCA,2017,7.161
+3527,Saint Lucia,LCA,2018,7.599
+3528,Saint Lucia,LCA,2019,6.832
+3529,Saint Lucia,LCA,2020,6.883
+3530,Saint Lucia,LCA,2021,7.312
+3531,Saint Lucia,LCA,2022,7.087
+3532,Saint Lucia,LCA,2023,6.649
+3533,Saint Lucia,LCA,2024,6.432
+3534,Saint Martin (French part),MAF,2006,6.426
+3535,Saint Martin (French part),MAF,2007,6.286
+3536,Saint Martin (French part),MAF,2008,6.665
+3537,Saint Martin (French part),MAF,2009,6.695
+3538,Saint Martin (French part),MAF,2010,6.138
+3539,Saint Martin (French part),MAF,2011,6.458
+3540,Saint Martin (French part),MAF,2012,6.465
+3541,Saint Martin (French part),MAF,2013,6.79
+3542,Saint Martin (French part),MAF,2014,6.304
+3543,Saint Martin (French part),MAF,2015,6.411
+3544,Saint Martin (French part),MAF,2016,6.086
+3545,Saint Martin (French part),MAF,2017,6.448
+3546,Saint Martin (French part),MAF,2018,6.999
+3547,Saint Martin (French part),MAF,2019,6.383
+3548,Saint Martin (French part),MAF,2020,6.382
+3549,Saint Martin (French part),MAF,2021,6.829
+3550,Saint Martin (French part),MAF,2022,6.844
+3551,Saint Martin (French part),MAF,2023,6.388
+3552,Saint Martin (French part),MAF,2024,6.031
+3553,Saint Pierre and Miquelon,SPM,2006,6.575
+3554,Saint Pierre and Miquelon,SPM,2007,6.988
+3555,Saint Pierre and Miquelon,SPM,2008,6.578
+3556,Saint Pierre and Miquelon,SPM,2009,6.984
+3557,Saint Pierre and Miquelon,SPM,2010,6.579
+3558,Saint Pierre and Miquelon,SPM,2011,6.846
+3559,Saint Pierre and Miquelon,SPM,2012,6.671
+3560,Saint Pierre and Miquelon,SPM,2013,7.036
+3561,Saint Pierre and Miquelon,SPM,2014,6.803
+3562,Saint Pierre and Miquelon,SPM,2015,6.905
+3563,Saint Pierre and Miquelon,SPM,2016,6.742
+3564,Saint Pierre and Miquelon,SPM,2017,6.608
+3565,Saint Pierre and Miquelon,SPM,2018,7.127
+3566,Saint Pierre and Miquelon,SPM,2019,6.778
+3567,Saint Pierre and Miquelon,SPM,2020,6.533
+3568,Saint Pierre and Miquelon,SPM,2021,6.708
+3569,Saint Pierre and Miquelon,SPM,2022,6.673
+3570,Saint Pierre and Miquelon,SPM,2023,6.303
+3571,Saint Pierre and Miquelon,SPM,2024,6.047
+3572,Saint Vincent and the Grenadines,VCT,2006,6.721
+3573,Saint Vincent and the Grenadines,VCT,2007,6.815
+3574,Saint Vincent and the Grenadines,VCT,2008,6.687
+3575,Saint Vincent and the Grenadines,VCT,2009,7.047
+3576,Saint Vincent and the Grenadines,VCT,2010,6.096
+3577,Saint Vincent and the Grenadines,VCT,2011,6.467
+3578,Saint Vincent and the Grenadines,VCT,2012,6.829
+3579,Saint Vincent and the Grenadines,VCT,2013,6.914
+3580,Saint Vincent and the Grenadines,VCT,2014,7.062
+3581,Saint Vincent and the Grenadines,VCT,2015,7.285
+3582,Saint Vincent and the Grenadines,VCT,2016,6.538
+3583,Saint Vincent and the Grenadines,VCT,2017,6.857
+3584,Saint Vincent and the Grenadines,VCT,2018,7.402
+3585,Saint Vincent and the Grenadines,VCT,2019,6.678
+3586,Saint Vincent and the Grenadines,VCT,2020,6.68
+3587,Saint Vincent and the Grenadines,VCT,2021,7.137
+3588,Saint Vincent and the Grenadines,VCT,2022,6.832
+3589,Saint Vincent and the Grenadines,VCT,2023,6.467
+3590,Saint Vincent and the Grenadines,VCT,2024,6.248
+3591,Samoa,WSM,2006,5.388
+3592,Samoa,WSM,2007,5.132
+3593,Samoa,WSM,2008,5.424
+3594,Samoa,WSM,2009,5.313
+3595,Samoa,WSM,2010,5.359
+3596,Samoa,WSM,2011,5.279
+3597,Samoa,WSM,2012,5.082
+3598,Samoa,WSM,2013,5.118
+3599,Samoa,WSM,2014,5.091
+3600,Samoa,WSM,2015,4.909
+3601,Samoa,WSM,2016,4.744
+3602,Samoa,WSM,2017,4.794
+3603,Samoa,WSM,2018,4.772
+3604,Samoa,WSM,2019,4.832
+3605,Samoa,WSM,2020,5.269
+3606,Samoa,WSM,2021,5.21
+3607,Samoa,WSM,2022,5.347
+3608,Samoa,WSM,2023,5.099
+3609,Samoa,WSM,2024,5.582
+3610,San Marino,SMR,2006,3.695
+3611,San Marino,SMR,2007,3.834
+3612,San Marino,SMR,2008,3.788
+3613,San Marino,SMR,2009,3.848
+3614,San Marino,SMR,2010,3.709
+3615,San Marino,SMR,2011,3.592
+3616,San Marino,SMR,2012,3.959
+3617,San Marino,SMR,2013,3.821
+3618,San Marino,SMR,2014,3.591
+3619,San Marino,SMR,2015,3.771
+3620,San Marino,SMR,2016,3.827
+3621,San Marino,SMR,2017,3.84
+3622,San Marino,SMR,2018,3.622
+3623,San Marino,SMR,2019,3.864
+3624,San Marino,SMR,2020,3.791
+3625,San Marino,SMR,2021,4.003
+3626,San Marino,SMR,2022,3.605
+3627,San Marino,SMR,2023,4.037
+3628,San Marino,SMR,2024,3.658
+3629,Sao Tome and Principe,STP,2006,4.545
+3630,Sao Tome and Principe,STP,2007,4.401
+3631,Sao Tome and Principe,STP,2008,4.178
+3632,Sao Tome and Principe,STP,2009,4.35
+3633,Sao Tome and Principe,STP,2010,4.272
+3634,Sao Tome and Principe,STP,2011,4.29
+3635,Sao Tome and Principe,STP,2012,4.471
+3636,Sao Tome and Principe,STP,2013,4.195
+3637,Sao Tome and Principe,STP,2014,4.2
+3638,Sao Tome and Principe,STP,2015,4.181
+3639,Sao Tome and Principe,STP,2016,4.111
+3640,Sao Tome and Principe,STP,2017,4.028
+3641,Sao Tome and Principe,STP,2018,4.113
+3642,Sao Tome and Principe,STP,2019,4.043
+3643,Sao Tome and Principe,STP,2020,4.036
+3644,Sao Tome and Principe,STP,2021,3.975
+3645,Sao Tome and Principe,STP,2022,3.941
+3646,Sao Tome and Principe,STP,2023,3.991
+3647,Sao Tome and Principe,STP,2024,3.917
+3648,Saudi Arabia,SAU,2006,4.035
+3649,Saudi Arabia,SAU,2007,3.978
+3650,Saudi Arabia,SAU,2008,3.935
+3651,Saudi Arabia,SAU,2009,3.933
+3652,Saudi Arabia,SAU,2010,3.844
+3653,Saudi Arabia,SAU,2011,3.991
+3654,Saudi Arabia,SAU,2012,3.889
+3655,Saudi Arabia,SAU,2013,3.996
+3656,Saudi Arabia,SAU,2014,3.944
+3657,Saudi Arabia,SAU,2015,4.012
+3658,Saudi Arabia,SAU,2016,3.86
+3659,Saudi Arabia,SAU,2017,4.005
+3660,Saudi Arabia,SAU,2018,3.987
+3661,Saudi Arabia,SAU,2019,4.026
+3662,Saudi Arabia,SAU,2020,3.971
+3663,Saudi Arabia,SAU,2021,3.955
+3664,Saudi Arabia,SAU,2022,3.965
+3665,Saudi Arabia,SAU,2023,3.887
+3666,Saudi Arabia,SAU,2024,3.955
+3667,Senegal,SEN,2006,4.018
+3668,Senegal,SEN,2007,3.985
+3669,Senegal,SEN,2008,3.654
+3670,Senegal,SEN,2009,3.716
+3671,Senegal,SEN,2010,3.646
+3672,Senegal,SEN,2011,3.997
+3673,Senegal,SEN,2012,3.915
+3674,Senegal,SEN,2013,3.755
+3675,Senegal,SEN,2014,3.86
+3676,Senegal,SEN,2015,3.768
+3677,Senegal,SEN,2016,3.968
+3678,Senegal,SEN,2017,3.802
+3679,Senegal,SEN,2018,3.986
+3680,Senegal,SEN,2019,3.985
+3681,Senegal,SEN,2020,3.992
+3682,Senegal,SEN,2021,3.772
+3683,Senegal,SEN,2022,3.84
+3684,Senegal,SEN,2023,3.815
+3685,Senegal,SEN,2024,3.973
+3686,Serbia,SRB,2006,2.876
+3687,Serbia,SRB,2007,2.977
+3688,Serbia,SRB,2008,3.082
+3689,Serbia,SRB,2009,2.933
+3690,Serbia,SRB,2010,3.216
+3691,Serbia,SRB,2011,2.934
+3692,Serbia,SRB,2012,3.118
+3693,Serbia,SRB,2013,3.062
+3694,Serbia,SRB,2014,3.133
+3695,Serbia,SRB,2015,2.943
+3696,Serbia,SRB,2016,3.026
+3697,Serbia,SRB,2017,3.205
+3698,Serbia,SRB,2018,3.174
+3699,Serbia,SRB,2019,3.043
+3700,Serbia,SRB,2020,3.042
+3701,Serbia,SRB,2021,3.163
+3702,Serbia,SRB,2022,2.887
+3703,Serbia,SRB,2023,3.029
+3704,Serbia,SRB,2024,3.008
+3705,Seychelles,SYC,2006,5.409
+3706,Seychelles,SYC,2007,5.522
+3707,Seychelles,SYC,2008,5.392
+3708,Seychelles,SYC,2009,5.334
+3709,Seychelles,SYC,2010,5.06
+3710,Seychelles,SYC,2011,5.867
+3711,Seychelles,SYC,2012,5.284
+3712,Seychelles,SYC,2013,5.303
+3713,Seychelles,SYC,2014,4.693
+3714,Seychelles,SYC,2015,4.892
+3715,Seychelles,SYC,2016,4.885
+3716,Seychelles,SYC,2017,4.954
+3717,Seychelles,SYC,2018,4.967
+3718,Seychelles,SYC,2019,4.574
+3719,Seychelles,SYC,2020,5.077
+3720,Seychelles,SYC,2021,5.122
+3721,Seychelles,SYC,2022,5.513
+3722,Seychelles,SYC,2023,5.13
+3723,Seychelles,SYC,2024,5.002
+3724,Sierra Leone,SLE,2006,2.661
+3725,Sierra Leone,SLE,2007,2.64
+3726,Sierra Leone,SLE,2008,2.432
+3727,Sierra Leone,SLE,2009,2.54
+3728,Sierra Leone,SLE,2010,2.25
+3729,Sierra Leone,SLE,2011,2.367
+3730,Sierra Leone,SLE,2012,2.547
+3731,Sierra Leone,SLE,2013,2.558
+3732,Sierra Leone,SLE,2014,2.409
+3733,Sierra Leone,SLE,2015,2.596
+3734,Sierra Leone,SLE,2016,2.515
+3735,Sierra Leone,SLE,2017,2.436
+3736,Sierra Leone,SLE,2018,2.458
+3737,Sierra Leone,SLE,2019,2.548
+3738,Sierra Leone,SLE,2020,2.355
+3739,Sierra Leone,SLE,2021,2.315
+3740,Sierra Leone,SLE,2022,2.468
+3741,Sierra Leone,SLE,2023,2.354
+3742,Sierra Leone,SLE,2024,2.565
+3743,Singapore,SGP,2006,2.94
+3744,Singapore,SGP,2007,2.752
+3745,Singapore,SGP,2008,2.847
+3746,Singapore,SGP,2009,2.778
+3747,Singapore,SGP,2010,2.523
+3748,Singapore,SGP,2011,2.838
+3749,Singapore,SGP,2012,2.483
+3750,Singapore,SGP,2013,2.557
+3751,Singapore,SGP,2014,2.802
+3752,Singapore,SGP,2015,2.838
+3753,Singapore,SGP,2016,2.758
+3754,Singapore,SGP,2017,2.698
+3755,Singapore,SGP,2018,2.74
+3756,Singapore,SGP,2019,2.979
+3757,Singapore,SGP,2020,2.941
+3758,Singapore,SGP,2021,2.855
+3759,Singapore,SGP,2022,2.568
+3760,Singapore,SGP,2023,2.856
+3761,Singapore,SGP,2024,2.885
+3762,Sint Maarten (Dutch part),SXM,2006,6.426
+3763,Sint Maarten (Dutch part),SXM,2007,6.286
+3764,Sint Maarten (Dutch part),SXM,2008,6.665
+3765,Sint Maarten (Dutch part),SXM,2009,6.695
+3766,Sint Maarten (Dutch part),SXM,2010,6.138
+3767,Sint Maarten (Dutch part),SXM,2011,6.458
+3768,Sint Maarten (Dutch part),SXM,2012,6.465
+3769,Sint Maarten (Dutch part),SXM,2013,6.79
+3770,Sint Maarten (Dutch part),SXM,2014,6.304
+3771,Sint Maarten (Dutch part),SXM,2015,6.411
+3772,Sint Maarten (Dutch part),SXM,2016,6.086
+3773,Sint Maarten (Dutch part),SXM,2017,6.448
+3774,Sint Maarten (Dutch part),SXM,2018,6.999
+3775,Sint Maarten (Dutch part),SXM,2019,6.383
+3776,Sint Maarten (Dutch part),SXM,2020,6.382
+3777,Sint Maarten (Dutch part),SXM,2021,6.829
+3778,Sint Maarten (Dutch part),SXM,2022,6.844
+3779,Sint Maarten (Dutch part),SXM,2023,6.388
+3780,Sint Maarten (Dutch part),SXM,2024,6.031
+3781,Slovakia,SVK,2006,1.816
+3782,Slovakia,SVK,2007,2.008
+3783,Slovakia,SVK,2008,1.979
+3784,Slovakia,SVK,2009,1.881
+3785,Slovakia,SVK,2010,1.915
+3786,Slovakia,SVK,2011,1.828
+3787,Slovakia,SVK,2012,1.993
+3788,Slovakia,SVK,2013,1.878
+3789,Slovakia,SVK,2014,1.886
+3790,Slovakia,SVK,2015,1.939
+3791,Slovakia,SVK,2016,1.868
+3792,Slovakia,SVK,2017,2.007
+3793,Slovakia,SVK,2018,1.873
+3794,Slovakia,SVK,2019,2.006
+3795,Slovakia,SVK,2020,1.898
+3796,Slovakia,SVK,2021,1.877
+3797,Slovakia,SVK,2022,1.876
+3798,Slovakia,SVK,2023,1.963
+3799,Slovakia,SVK,2024,1.892
+3800,Slovenia,SVN,2006,1.881
+3801,Slovenia,SVN,2007,1.835
+3802,Slovenia,SVN,2008,1.818
+3803,Slovenia,SVN,2009,1.816
+3804,Slovenia,SVN,2010,1.811
+3805,Slovenia,SVN,2011,1.807
+3806,Slovenia,SVN,2012,1.939
+3807,Slovenia,SVN,2013,1.8
+3808,Slovenia,SVN,2014,1.759
+3809,Slovenia,SVN,2015,1.823
+3810,Slovenia,SVN,2016,1.748
+3811,Slovenia,SVN,2017,1.829
+3812,Slovenia,SVN,2018,1.773
+3813,Slovenia,SVN,2019,1.795
+3814,Slovenia,SVN,2020,1.836
+3815,Slovenia,SVN,2021,1.748
+3816,Slovenia,SVN,2022,1.738
+3817,Slovenia,SVN,2023,1.803
+3818,Slovenia,SVN,2024,1.787
+3819,Solomon Islands,SLB,2006,4.727
+3820,Solomon Islands,SLB,2007,4.148
+3821,Solomon Islands,SLB,2008,4.328
+3822,Solomon Islands,SLB,2009,4.43
+3823,Solomon Islands,SLB,2010,4.738
+3824,Solomon Islands,SLB,2011,4.208
+3825,Solomon Islands,SLB,2012,4.387
+3826,Solomon Islands,SLB,2013,4.404
+3827,Solomon Islands,SLB,2014,4.687
+3828,Solomon Islands,SLB,2015,5.223
+3829,Solomon Islands,SLB,2016,4.492
+3830,Solomon Islands,SLB,2017,4.417
+3831,Solomon Islands,SLB,2018,4.342
+3832,Solomon Islands,SLB,2019,4.515
+3833,Solomon Islands,SLB,2020,4.176
+3834,Solomon Islands,SLB,2021,4.468
+3835,Solomon Islands,SLB,2022,3.722
+3836,Solomon Islands,SLB,2023,4.486
+3837,Solomon Islands,SLB,2024,4.669
+3838,Somalia,SOM,2006,6.063
+3839,Somalia,SOM,2007,5.99
+3840,Somalia,SOM,2008,6.114
+3841,Somalia,SOM,2009,5.909
+3842,Somalia,SOM,2010,5.956
+3843,Somalia,SOM,2011,5.981
+3844,Somalia,SOM,2012,5.932
+3845,Somalia,SOM,2013,6.046
+3846,Somalia,SOM,2014,5.942
+3847,Somalia,SOM,2015,5.704
+3848,Somalia,SOM,2016,6.159
+3849,Somalia,SOM,2017,6.145
+3850,Somalia,SOM,2018,6.148
+3851,Somalia,SOM,2019,6.064
+3852,Somalia,SOM,2020,6.009
+3853,Somalia,SOM,2021,5.96
+3854,Somalia,SOM,2022,6.228
+3855,Somalia,SOM,2023,6.037
+3856,Somalia,SOM,2024,6.04
+3857,South Africa,ZAF,2006,3.689
+3858,South Africa,ZAF,2007,3.902
+3859,South Africa,ZAF,2008,3.806
+3860,South Africa,ZAF,2009,3.852
+3861,South Africa,ZAF,2010,3.792
+3862,South Africa,ZAF,2011,3.643
+3863,South Africa,ZAF,2012,3.795
+3864,South Africa,ZAF,2013,3.798
+3865,South Africa,ZAF,2014,3.704
+3866,South Africa,ZAF,2015,3.751
+3867,South Africa,ZAF,2016,3.819
+3868,South Africa,ZAF,2017,3.714
+3869,South Africa,ZAF,2018,3.795
+3870,South Africa,ZAF,2019,3.772
+3871,South Africa,ZAF,2020,3.795
+3872,South Africa,ZAF,2021,3.844
+3873,South Africa,ZAF,2022,3.648
+3874,South Africa,ZAF,2023,3.926
+3875,South Africa,ZAF,2024,3.917
+3876,South Korea,KOR,2006,3.741
+3877,South Korea,KOR,2007,3.832
+3878,South Korea,KOR,2008,3.692
+3879,South Korea,KOR,2009,3.858
+3880,South Korea,KOR,2010,3.796
+3881,South Korea,KOR,2011,3.772
+3882,South Korea,KOR,2012,3.921
+3883,South Korea,KOR,2013,3.832
+3884,South Korea,KOR,2014,3.634
+3885,South Korea,KOR,2015,3.722
+3886,South Korea,KOR,2016,3.669
+3887,South Korea,KOR,2017,3.812
+3888,South Korea,KOR,2018,3.781
+3889,South Korea,KOR,2019,3.598
+3890,South Korea,KOR,2020,3.842
+3891,South Korea,KOR,2021,3.764
+3892,South Korea,KOR,2022,3.891
+3893,South Korea,KOR,2023,3.596
+3894,South Korea,KOR,2024,3.62
+3895,South Sudan,SSD,2006,3.342
+3896,South Sudan,SSD,2007,3.397
+3897,South Sudan,SSD,2008,3.455
+3898,South Sudan,SSD,2009,3.33
+3899,South Sudan,SSD,2010,3.12
+3900,South Sudan,SSD,2011,3.441
+3901,South Sudan,SSD,2012,3.306
+3902,South Sudan,SSD,2013,3.177
+3903,South Sudan,SSD,2014,3.057
+3904,South Sudan,SSD,2015,3.128
+3905,South Sudan,SSD,2016,3.17
+3906,South Sudan,SSD,2017,3.291
+3907,South Sudan,SSD,2018,3.174
+3908,South Sudan,SSD,2019,3.219
+3909,South Sudan,SSD,2020,3.29
+3910,South Sudan,SSD,2021,3.231
+3911,South Sudan,SSD,2022,3.379
+3912,South Sudan,SSD,2023,3.168
+3913,South Sudan,SSD,2024,3.312
+3914,Spain,ESP,2006,3.508
+3915,Spain,ESP,2007,3.472
+3916,Spain,ESP,2008,3.629
+3917,Spain,ESP,2009,3.67
+3918,Spain,ESP,2010,3.629
+3919,Spain,ESP,2011,3.426
+3920,Spain,ESP,2012,3.62
+3921,Spain,ESP,2013,3.861
+3922,Spain,ESP,2014,3.796
+3923,Spain,ESP,2015,3.541
+3924,Spain,ESP,2016,3.691
+3925,Spain,ESP,2017,3.566
+3926,Spain,ESP,2018,3.66
+3927,Spain,ESP,2019,3.893
+3928,Spain,ESP,2020,3.52
+3929,Spain,ESP,2021,3.614
+3930,Spain,ESP,2022,3.506
+3931,Spain,ESP,2023,3.558
+3932,Spain,ESP,2024,3.631
+3933,Sri Lanka,LKA,2006,4.584
+3934,Sri Lanka,LKA,2007,4.568
+3935,Sri Lanka,LKA,2008,4.329
+3936,Sri Lanka,LKA,2009,4.768
+3937,Sri Lanka,LKA,2010,4.392
+3938,Sri Lanka,LKA,2011,4.385
+3939,Sri Lanka,LKA,2012,4.57
+3940,Sri Lanka,LKA,2013,4.612
+3941,Sri Lanka,LKA,2014,4.511
+3942,Sri Lanka,LKA,2015,4.056
+3943,Sri Lanka,LKA,2016,4.493
+3944,Sri Lanka,LKA,2017,4.425
+3945,Sri Lanka,LKA,2018,4.201
+3946,Sri Lanka,LKA,2019,4.33
+3947,Sri Lanka,LKA,2020,4.375
+3948,Sri Lanka,LKA,2021,4.299
+3949,Sri Lanka,LKA,2022,4.328
+3950,Sri Lanka,LKA,2023,4.272
+3951,Sri Lanka,LKA,2024,4.321
+3952,Sudan,SDN,2006,4.618
+3953,Sudan,SDN,2007,4.751
+3954,Sudan,SDN,2008,4.767
+3955,Sudan,SDN,2009,4.764
+3956,Sudan,SDN,2010,4.572
+3957,Sudan,SDN,2011,4.835
+3958,Sudan,SDN,2012,4.74
+3959,Sudan,SDN,2013,4.705
+3960,Sudan,SDN,2014,4.515
+3961,Sudan,SDN,2015,4.717
+3962,Sudan,SDN,2016,4.473
+3963,Sudan,SDN,2017,4.605
+3964,Sudan,SDN,2018,4.462
+3965,Sudan,SDN,2019,4.429
+3966,Sudan,SDN,2020,4.412
+3967,Sudan,SDN,2021,4.559
+3968,Sudan,SDN,2022,4.567
+3969,Sudan,SDN,2023,4.414
+3970,Sudan,SDN,2024,4.378
+3971,Suriname,SUR,2006,0.905
+3972,Suriname,SUR,2007,0.916
+3973,Suriname,SUR,2008,0.822
+3974,Suriname,SUR,2009,0.919
+3975,Suriname,SUR,2010,0.856
+3976,Suriname,SUR,2011,0.832
+3977,Suriname,SUR,2012,0.875
+3978,Suriname,SUR,2013,0.875
+3979,Suriname,SUR,2014,0.912
+3980,Suriname,SUR,2015,0.918
+3981,Suriname,SUR,2016,0.888
+3982,Suriname,SUR,2017,0.85
+3983,Suriname,SUR,2018,0.906
+3984,Suriname,SUR,2019,0.925
+3985,Suriname,SUR,2020,0.906
+3986,Suriname,SUR,2021,0.818
+3987,Suriname,SUR,2022,0.801
+3988,Suriname,SUR,2023,0.851
+3989,Suriname,SUR,2024,0.888
+3990,Sweden,SWE,2006,2.911
+3991,Sweden,SWE,2007,3.184
+3992,Sweden,SWE,2008,3.122
+3993,Sweden,SWE,2009,2.946
+3994,Sweden,SWE,2010,2.921
+3995,Sweden,SWE,2011,3.207
+3996,Sweden,SWE,2012,3.072
+3997,Sweden,SWE,2013,3.008
+3998,Sweden,SWE,2014,3.054
+3999,Sweden,SWE,2015,3.349
+4000,Sweden,SWE,2016,3.032
+4001,Sweden,SWE,2017,3.197
+4002,Sweden,SWE,2018,2.946
+4003,Sweden,SWE,2019,3.104
+4004,Sweden,SWE,2020,3.279
+4005,Sweden,SWE,2021,2.956
+4006,Sweden,SWE,2022,3.047
+4007,Sweden,SWE,2023,3.093
+4008,Sweden,SWE,2024,3.075
+4009,Switzerland,CHE,2006,2.562
+4010,Switzerland,CHE,2007,2.731
+4011,Switzerland,CHE,2008,2.58
+4012,Switzerland,CHE,2009,2.527
+4013,Switzerland,CHE,2010,2.594
+4014,Switzerland,CHE,2011,2.408
+4015,Switzerland,CHE,2012,2.623
+4016,Switzerland,CHE,2013,2.469
+4017,Switzerland,CHE,2014,2.422
+4018,Switzerland,CHE,2015,2.554
+4019,Switzerland,CHE,2016,2.52
+4020,Switzerland,CHE,2017,2.585
+4021,Switzerland,CHE,2018,2.585
+4022,Switzerland,CHE,2019,2.69
+4023,Switzerland,CHE,2020,2.679
+4024,Switzerland,CHE,2021,2.557
+4025,Switzerland,CHE,2022,2.532
+4026,Switzerland,CHE,2023,2.754
+4027,Switzerland,CHE,2024,2.552
+4028,Syria,SYR,2006,4.26
+4029,Syria,SYR,2007,4.282
+4030,Syria,SYR,2008,4.361
+4031,Syria,SYR,2009,4.351
+4032,Syria,SYR,2010,4.312
+4033,Syria,SYR,2011,4.289
+4034,Syria,SYR,2012,4.311
+4035,Syria,SYR,2013,4.624
+4036,Syria,SYR,2014,4.342
+4037,Syria,SYR,2015,4.293
+4038,Syria,SYR,2016,4.352
+4039,Syria,SYR,2017,4.042
+4040,Syria,SYR,2018,4.263
+4041,Syria,SYR,2019,4.255
+4042,Syria,SYR,2020,4.287
+4043,Syria,SYR,2021,4.289
+4044,Syria,SYR,2022,4.129
+4045,Syria,SYR,2023,4.139
+4046,Syria,SYR,2024,4.359
+4047,Taiwan,TWN,2006,2.298
+4048,Taiwan,TWN,2007,2.468
+4049,Taiwan,TWN,2008,2.443
+4050,Taiwan,TWN,2009,2.379
+4051,Taiwan,TWN,2010,2.356
+4052,Taiwan,TWN,2011,2.251
+4053,Taiwan,TWN,2012,2.367
+4054,Taiwan,TWN,2013,2.313
+4055,Taiwan,TWN,2014,2.34
+4056,Taiwan,TWN,2015,2.476
+4057,Taiwan,TWN,2016,2.385
+4058,Taiwan,TWN,2017,2.203
+4059,Taiwan,TWN,2018,2.312
+4060,Taiwan,TWN,2019,2.309
+4061,Taiwan,TWN,2020,2.273
+4062,Taiwan,TWN,2021,2.406
+4063,Taiwan,TWN,2022,2.325
+4064,Taiwan,TWN,2023,2.423
+4065,Taiwan,TWN,2024,2.455
+4066,Tajikistan,TJK,2006,2.254
+4067,Tajikistan,TJK,2007,2.204
+4068,Tajikistan,TJK,2008,2.154
+4069,Tajikistan,TJK,2009,2.381
+4070,Tajikistan,TJK,2010,2.33
+4071,Tajikistan,TJK,2011,2.49
+4072,Tajikistan,TJK,2012,2.195
+4073,Tajikistan,TJK,2013,2.363
+4074,Tajikistan,TJK,2014,2.249
+4075,Tajikistan,TJK,2015,2.157
+4076,Tajikistan,TJK,2016,2.229
+4077,Tajikistan,TJK,2017,2.132
+4078,Tajikistan,TJK,2018,2.189
+4079,Tajikistan,TJK,2019,2.052
+4080,Tajikistan,TJK,2020,2.002
+4081,Tajikistan,TJK,2021,2.038
+4082,Tajikistan,TJK,2022,1.985
+4083,Tajikistan,TJK,2023,2.136
+4084,Tajikistan,TJK,2024,2.275
+4085,Tanzania,TZA,2006,4.052
+4086,Tanzania,TZA,2007,3.881
+4087,Tanzania,TZA,2008,3.945
+4088,Tanzania,TZA,2009,4.093
+4089,Tanzania,TZA,2010,4.115
+4090,Tanzania,TZA,2011,3.905
+4091,Tanzania,TZA,2012,3.86
+4092,Tanzania,TZA,2013,3.97
+4093,Tanzania,TZA,2014,3.894
+4094,Tanzania,TZA,2015,3.851
+4095,Tanzania,TZA,2016,3.911
+4096,Tanzania,TZA,2017,3.935
+4097,Tanzania,TZA,2018,3.699
+4098,Tanzania,TZA,2019,3.694
+4099,Tanzania,TZA,2020,3.601
+4100,Tanzania,TZA,2021,3.774
+4101,Tanzania,TZA,2022,3.713
+4102,Tanzania,TZA,2023,3.76
+4103,Tanzania,TZA,2024,3.643
+4104,Thailand,THA,2006,1.91
+4105,Thailand,THA,2007,1.939
+4106,Thailand,THA,2008,1.968
+4107,Thailand,THA,2009,1.945
+4108,Thailand,THA,2010,1.922
+4109,Thailand,THA,2011,1.942
+4110,Thailand,THA,2012,1.916
+4111,Thailand,THA,2013,1.987
+4112,Thailand,THA,2014,1.926
+4113,Thailand,THA,2015,1.996
+4114,Thailand,THA,2016,2.069
+4115,Thailand,THA,2017,1.947
+4116,Thailand,THA,2018,1.908
+4117,Thailand,THA,2019,1.995
+4118,Thailand,THA,2020,1.953
+4119,Thailand,THA,2021,1.895
+4120,Thailand,THA,2022,1.852
+4121,Thailand,THA,2023,2.074
+4122,Thailand,THA,2024,2.035
+4123,Togo,TGO,2006,2.442
+4124,Togo,TGO,2007,2.478
+4125,Togo,TGO,2008,2.556
+4126,Togo,TGO,2009,2.314
+4127,Togo,TGO,2010,2.398
+4128,Togo,TGO,2011,2.363
+4129,Togo,TGO,2012,2.423
+4130,Togo,TGO,2013,2.413
+4131,Togo,TGO,2014,2.441
+4132,Togo,TGO,2015,2.612
+4133,Togo,TGO,2016,2.507
+4134,Togo,TGO,2017,2.392
+4135,Togo,TGO,2018,2.495
+4136,Togo,TGO,2019,2.38
+4137,Togo,TGO,2020,2.581
+4138,Togo,TGO,2021,2.406
+4139,Togo,TGO,2022,2.529
+4140,Togo,TGO,2023,2.408
+4141,Togo,TGO,2024,2.622
+4142,Tokelau,TKL,2006,5.215
+4143,Tokelau,TKL,2007,5.457
+4144,Tokelau,TKL,2008,6.051
+4145,Tokelau,TKL,2009,5.386
+4146,Tokelau,TKL,2010,5.845
+4147,Tokelau,TKL,2011,6.189
+4148,Tokelau,TKL,2012,5.457
+4149,Tokelau,TKL,2013,5.337
+4150,Tokelau,TKL,2014,4.884
+4151,Tokelau,TKL,2015,5.169
+4152,Tokelau,TKL,2016,4.818
+4153,Tokelau,TKL,2017,5.427
+4154,Tokelau,TKL,2018,5.299
+4155,Tokelau,TKL,2019,5.103
+4156,Tokelau,TKL,2020,5.413
+4157,Tokelau,TKL,2021,5.734
+4158,Tokelau,TKL,2022,6.163
+4159,Tokelau,TKL,2023,5.218
+4160,Tokelau,TKL,2024,5.462
+4161,Tonga,TON,2006,6.596
+4162,Tonga,TON,2007,6.724
+4163,Tonga,TON,2008,6.284
+4164,Tonga,TON,2009,6.274
+4165,Tonga,TON,2010,6.412
+4166,Tonga,TON,2011,6.123
+4167,Tonga,TON,2012,6.398
+4168,Tonga,TON,2013,6.28
+4169,Tonga,TON,2014,6.506
+4170,Tonga,TON,2015,6.385
+4171,Tonga,TON,2016,6.357
+4172,Tonga,TON,2017,6.067
+4173,Tonga,TON,2018,6.182
+4174,Tonga,TON,2019,6.633
+4175,Tonga,TON,2020,6.602
+4176,Tonga,TON,2021,6.043
+4177,Tonga,TON,2022,5.946
+4178,Tonga,TON,2023,6.423
+4179,Tonga,TON,2024,6.567
+4180,Trinidad and Tobago,TTO,2006,6.028
+4181,Trinidad and Tobago,TTO,2007,6.218
+4182,Trinidad and Tobago,TTO,2008,5.893
+4183,Trinidad and Tobago,TTO,2009,6.479
+4184,Trinidad and Tobago,TTO,2010,5.595
+4185,Trinidad and Tobago,TTO,2011,5.621
+4186,Trinidad and Tobago,TTO,2012,5.967
+4187,Trinidad and Tobago,TTO,2013,6.278
+4188,Trinidad and Tobago,TTO,2014,6.563
+4189,Trinidad and Tobago,TTO,2015,6.595
+4190,Trinidad and Tobago,TTO,2016,5.688
+4191,Trinidad and Tobago,TTO,2017,5.622
+4192,Trinidad and Tobago,TTO,2018,6.238
+4193,Trinidad and Tobago,TTO,2019,5.892
+4194,Trinidad and Tobago,TTO,2020,5.698
+4195,Trinidad and Tobago,TTO,2021,5.816
+4196,Trinidad and Tobago,TTO,2022,5.615
+4197,Trinidad and Tobago,TTO,2023,5.642
+4198,Trinidad and Tobago,TTO,2024,5.658
+4199,Tunisia,TUN,2006,3.902
+4200,Tunisia,TUN,2007,4.283
+4201,Tunisia,TUN,2008,4.142
+4202,Tunisia,TUN,2009,4.121
+4203,Tunisia,TUN,2010,4.142
+4204,Tunisia,TUN,2011,4.041
+4205,Tunisia,TUN,2012,3.978
+4206,Tunisia,TUN,2013,4.518
+4207,Tunisia,TUN,2014,4.172
+4208,Tunisia,TUN,2015,4.017
+4209,Tunisia,TUN,2016,4.142
+4210,Tunisia,TUN,2017,4.184
+4211,Tunisia,TUN,2018,4.083
+4212,Tunisia,TUN,2019,4.201
+4213,Tunisia,TUN,2020,4.059
+4214,Tunisia,TUN,2021,4.289
+4215,Tunisia,TUN,2022,4.079
+4216,Tunisia,TUN,2023,3.998
+4217,Tunisia,TUN,2024,4.118
+4218,Turkey,TUR,2006,3.862
+4219,Turkey,TUR,2007,3.838
+4220,Turkey,TUR,2008,3.939
+4221,Turkey,TUR,2009,3.849
+4222,Turkey,TUR,2010,3.838
+4223,Turkey,TUR,2011,3.679
+4224,Turkey,TUR,2012,3.771
+4225,Turkey,TUR,2013,4.013
+4226,Turkey,TUR,2014,3.876
+4227,Turkey,TUR,2015,3.813
+4228,Turkey,TUR,2016,3.935
+4229,Turkey,TUR,2017,3.728
+4230,Turkey,TUR,2018,3.766
+4231,Turkey,TUR,2019,3.715
+4232,Turkey,TUR,2020,3.778
+4233,Turkey,TUR,2021,3.904
+4234,Turkey,TUR,2022,3.868
+4235,Turkey,TUR,2023,3.737
+4236,Turkey,TUR,2024,3.73
+4237,Turkmenistan,TKM,2006,4.429
+4238,Turkmenistan,TKM,2007,4.347
+4239,Turkmenistan,TKM,2008,4.301
+4240,Turkmenistan,TKM,2009,4.354
+4241,Turkmenistan,TKM,2010,4.215
+4242,Turkmenistan,TKM,2011,4.273
+4243,Turkmenistan,TKM,2012,4.364
+4244,Turkmenistan,TKM,2013,4.486
+4245,Turkmenistan,TKM,2014,4.429
+4246,Turkmenistan,TKM,2015,4.364
+4247,Turkmenistan,TKM,2016,4.326
+4248,Turkmenistan,TKM,2017,4.42
+4249,Turkmenistan,TKM,2018,4.282
+4250,Turkmenistan,TKM,2019,4.176
+4251,Turkmenistan,TKM,2020,4.136
+4252,Turkmenistan,TKM,2021,4.194
+4253,Turkmenistan,TKM,2022,4.123
+4254,Turkmenistan,TKM,2023,4.189
+4255,Turkmenistan,TKM,2024,4.129
+4256,Turks and Caicos Islands,TCA,2006,6.333
+4257,Turks and Caicos Islands,TCA,2007,6.461
+4258,Turks and Caicos Islands,TCA,2008,6.816
+4259,Turks and Caicos Islands,TCA,2009,6.751
+4260,Turks and Caicos Islands,TCA,2010,6.225
+4261,Turks and Caicos Islands,TCA,2011,6.357
+4262,Turks and Caicos Islands,TCA,2012,6.576
+4263,Turks and Caicos Islands,TCA,2013,6.758
+4264,Turks and Caicos Islands,TCA,2014,6.494
+4265,Turks and Caicos Islands,TCA,2015,6.636
+4266,Turks and Caicos Islands,TCA,2016,6.424
+4267,Turks and Caicos Islands,TCA,2017,6.587
+4268,Turks and Caicos Islands,TCA,2018,6.852
+4269,Turks and Caicos Islands,TCA,2019,6.174
+4270,Turks and Caicos Islands,TCA,2020,6.646
+4271,Turks and Caicos Islands,TCA,2021,6.521
+4272,Turks and Caicos Islands,TCA,2022,6.471
+4273,Turks and Caicos Islands,TCA,2023,6.003
+4274,Turks and Caicos Islands,TCA,2024,6.36
+4275,Tuvalu,TUV,2006,4.997
+4276,Tuvalu,TUV,2007,4.999
+4277,Tuvalu,TUV,2008,5.677
+4278,Tuvalu,TUV,2009,5.406
+4279,Tuvalu,TUV,2010,5.609
+4280,Tuvalu,TUV,2011,5.876
+4281,Tuvalu,TUV,2012,5.363
+4282,Tuvalu,TUV,2013,5.074
+4283,Tuvalu,TUV,2014,4.908
+4284,Tuvalu,TUV,2015,4.894
+4285,Tuvalu,TUV,2016,4.708
+4286,Tuvalu,TUV,2017,5.068
+4287,Tuvalu,TUV,2018,4.814
+4288,Tuvalu,TUV,2019,4.941
+4289,Tuvalu,TUV,2020,5.042
+4290,Tuvalu,TUV,2021,5.333
+4291,Tuvalu,TUV,2022,5.616
+4292,Tuvalu,TUV,2023,4.826
+4293,Tuvalu,TUV,2024,5.066
+4294,Uganda,UGA,2006,2.798
+4295,Uganda,UGA,2007,2.844
+4296,Uganda,UGA,2008,2.817
+4297,Uganda,UGA,2009,2.756
+4298,Uganda,UGA,2010,2.63
+4299,Uganda,UGA,2011,2.657
+4300,Uganda,UGA,2012,2.687
+4301,Uganda,UGA,2013,2.596
+4302,Uganda,UGA,2014,2.495
+4303,Uganda,UGA,2015,2.609
+4304,Uganda,UGA,2016,2.767
+4305,Uganda,UGA,2017,2.873
+4306,Uganda,UGA,2018,2.812
+4307,Uganda,UGA,2019,2.642
+4308,Uganda,UGA,2020,2.759
+4309,Uganda,UGA,2021,2.874
+4310,Uganda,UGA,2022,2.777
+4311,Uganda,UGA,2023,2.689
+4312,Uganda,UGA,2024,2.649
+4313,Ukraine,UKR,2006,4.118
+4314,Ukraine,UKR,2007,4.423
+4315,Ukraine,UKR,2008,4.41
+4316,Ukraine,UKR,2009,4.076
+4317,Ukraine,UKR,2010,4.124
+4318,Ukraine,UKR,2011,4.157
+4319,Ukraine,UKR,2012,4.202
+4320,Ukraine,UKR,2013,4.298
+4321,Ukraine,UKR,2014,4.18
+4322,Ukraine,UKR,2015,4.326
+4323,Ukraine,UKR,2016,4.305
+4324,Ukraine,UKR,2017,4.524
+4325,Ukraine,UKR,2018,4.052
+4326,Ukraine,UKR,2019,4.193
+4327,Ukraine,UKR,2020,4.202
+4328,Ukraine,UKR,2021,4.135
+4329,Ukraine,UKR,2022,4.461
+4330,Ukraine,UKR,2023,4.457
+4331,Ukraine,UKR,2024,4.356
+4332,United Arab Emirates,ARE,2006,3.514
+4333,United Arab Emirates,ARE,2007,3.447
+4334,United Arab Emirates,ARE,2008,3.437
+4335,United Arab Emirates,ARE,2009,3.457
+4336,United Arab Emirates,ARE,2010,3.365
+4337,United Arab Emirates,ARE,2011,3.63
+4338,United Arab Emirates,ARE,2012,3.532
+4339,United Arab Emirates,ARE,2013,3.507
+4340,United Arab Emirates,ARE,2014,3.507
+4341,United Arab Emirates,ARE,2015,3.618
+4342,United Arab Emirates,ARE,2016,3.423
+4343,United Arab Emirates,ARE,2017,3.449
+4344,United Arab Emirates,ARE,2018,3.531
+4345,United Arab Emirates,ARE,2019,3.677
+4346,United Arab Emirates,ARE,2020,3.581
+4347,United Arab Emirates,ARE,2021,3.391
+4348,United Arab Emirates,ARE,2022,3.539
+4349,United Arab Emirates,ARE,2023,3.423
+4350,United Arab Emirates,ARE,2024,3.415
+4351,United Kingdom,GBR,2006,5.264
+4352,United Kingdom,GBR,2007,5.462
+4353,United Kingdom,GBR,2008,5.616
+4354,United Kingdom,GBR,2009,5.244
+4355,United Kingdom,GBR,2010,4.728
+4356,United Kingdom,GBR,2011,5.461
+4357,United Kingdom,GBR,2012,5.213
+4358,United Kingdom,GBR,2013,5.378
+4359,United Kingdom,GBR,2014,5.286
+4360,United Kingdom,GBR,2015,5.71
+4361,United Kingdom,GBR,2016,5.087
+4362,United Kingdom,GBR,2017,5.427
+4363,United Kingdom,GBR,2018,5.215
+4364,United Kingdom,GBR,2019,5.203
+4365,United Kingdom,GBR,2020,5.663
+4366,United Kingdom,GBR,2021,4.92
+4367,United Kingdom,GBR,2022,5.324
+4368,United Kingdom,GBR,2023,5.194
+4369,United Kingdom,GBR,2024,5.384
+4370,United States,USA,2006,3.374
+4371,United States,USA,2007,3.307
+4372,United States,USA,2008,3.452
+4373,United States,USA,2009,3.415
+4374,United States,USA,2010,3.387
+4375,United States,USA,2011,3.423
+4376,United States,USA,2012,3.358
+4377,United States,USA,2013,3.417
+4378,United States,USA,2014,3.443
+4379,United States,USA,2015,3.279
+4380,United States,USA,2016,3.385
+4381,United States,USA,2017,3.408
+4382,United States,USA,2018,3.416
+4383,United States,USA,2019,3.331
+4384,United States,USA,2020,3.412
+4385,United States,USA,2021,3.357
+4386,United States,USA,2022,3.424
+4387,United States,USA,2023,3.194
+4388,United States,USA,2024,3.324
+4389,United States Virgin Islands,VIR,2006,6.276
+4390,United States Virgin Islands,VIR,2007,6.147
+4391,United States Virgin Islands,VIR,2008,6.474
+4392,United States Virgin Islands,VIR,2009,6.399
+4393,United States Virgin Islands,VIR,2010,5.881
+4394,United States Virgin Islands,VIR,2011,6.215
+4395,United States Virgin Islands,VIR,2012,6.136
+4396,United States Virgin Islands,VIR,2013,6.456
+4397,United States Virgin Islands,VIR,2014,6.033
+4398,United States Virgin Islands,VIR,2015,6.203
+4399,United States Virgin Islands,VIR,2016,5.685
+4400,United States Virgin Islands,VIR,2017,6.119
+4401,United States Virgin Islands,VIR,2018,6.718
+4402,United States Virgin Islands,VIR,2019,6.049
+4403,United States Virgin Islands,VIR,2020,6.118
+4404,United States Virgin Islands,VIR,2021,6.546
+4405,United States Virgin Islands,VIR,2022,6.493
+4406,United States Virgin Islands,VIR,2023,6.08
+4407,United States Virgin Islands,VIR,2024,5.712
+4408,Uruguay,URY,2006,2.993
+4409,Uruguay,URY,2007,3.063
+4410,Uruguay,URY,2008,3.096
+4411,Uruguay,URY,2009,3.158
+4412,Uruguay,URY,2010,3.106
+4413,Uruguay,URY,2011,3.183
+4414,Uruguay,URY,2012,3.019
+4415,Uruguay,URY,2013,3.044
+4416,Uruguay,URY,2014,3.076
+4417,Uruguay,URY,2015,3.028
+4418,Uruguay,URY,2016,3.079
+4419,Uruguay,URY,2017,3.142
+4420,Uruguay,URY,2018,3.078
+4421,Uruguay,URY,2019,3.0
+4422,Uruguay,URY,2020,3.117
+4423,Uruguay,URY,2021,3.049
+4424,Uruguay,URY,2022,3.028
+4425,Uruguay,URY,2023,3.202
+4426,Uruguay,URY,2024,3.197
+4427,Uzbekistan,UZB,2006,3.2
+4428,Uzbekistan,UZB,2007,3.183
+4429,Uzbekistan,UZB,2008,3.106
+4430,Uzbekistan,UZB,2009,3.12
+4431,Uzbekistan,UZB,2010,3.05
+4432,Uzbekistan,UZB,2011,3.087
+4433,Uzbekistan,UZB,2012,3.173
+4434,Uzbekistan,UZB,2013,3.231
+4435,Uzbekistan,UZB,2014,3.304
+4436,Uzbekistan,UZB,2015,3.237
+4437,Uzbekistan,UZB,2016,3.198
+4438,Uzbekistan,UZB,2017,3.172
+4439,Uzbekistan,UZB,2018,3.29
+4440,Uzbekistan,UZB,2019,3.138
+4441,Uzbekistan,UZB,2020,3.125
+4442,Uzbekistan,UZB,2021,3.262
+4443,Uzbekistan,UZB,2022,3.117
+4444,Uzbekistan,UZB,2023,3.234
+4445,Uzbekistan,UZB,2024,3.146
+4446,Vanuatu,VUT,2006,7.281
+4447,Vanuatu,VUT,2007,6.677
+4448,Vanuatu,VUT,2008,6.193
+4449,Vanuatu,VUT,2009,6.72
+4450,Vanuatu,VUT,2010,6.703
+4451,Vanuatu,VUT,2011,6.282
+4452,Vanuatu,VUT,2012,6.465
+4453,Vanuatu,VUT,2013,6.17
+4454,Vanuatu,VUT,2014,6.354
+4455,Vanuatu,VUT,2015,6.83
+4456,Vanuatu,VUT,2016,6.058
+4457,Vanuatu,VUT,2017,6.343
+4458,Vanuatu,VUT,2018,6.223
+4459,Vanuatu,VUT,2019,6.819
+4460,Vanuatu,VUT,2020,6.758
+4461,Vanuatu,VUT,2021,5.879
+4462,Vanuatu,VUT,2022,5.66
+4463,Vanuatu,VUT,2023,6.692
+4464,Vanuatu,VUT,2024,6.528
+4465,Vatican,VAT,2006,3.182
+4466,Vatican,VAT,2007,3.252
+4467,Vatican,VAT,2008,3.386
+4468,Vatican,VAT,2009,3.341
+4469,Vatican,VAT,2010,3.476
+4470,Vatican,VAT,2011,3.127
+4471,Vatican,VAT,2012,3.381
+4472,Vatican,VAT,2013,3.302
+4473,Vatican,VAT,2014,3.32
+4474,Vatican,VAT,2015,3.162
+4475,Vatican,VAT,2016,3.344
+4476,Vatican,VAT,2017,3.466
+4477,Vatican,VAT,2018,3.315
+4478,Vatican,VAT,2019,3.427
+4479,Vatican,VAT,2020,3.189
+4480,Vatican,VAT,2021,3.335
+4481,Vatican,VAT,2022,3.248
+4482,Vatican,VAT,2023,3.226
+4483,Vatican,VAT,2024,3.278
+4484,Venezuela,VEN,2006,1.653
+4485,Venezuela,VEN,2007,1.641
+4486,Venezuela,VEN,2008,1.588
+4487,Venezuela,VEN,2009,1.636
+4488,Venezuela,VEN,2010,1.428
+4489,Venezuela,VEN,2011,1.47
+4490,Venezuela,VEN,2012,1.554
+4491,Venezuela,VEN,2013,1.621
+4492,Venezuela,VEN,2014,1.737
+4493,Venezuela,VEN,2015,1.909
+4494,Venezuela,VEN,2016,1.707
+4495,Venezuela,VEN,2017,1.64
+4496,Venezuela,VEN,2018,1.77
+4497,Venezuela,VEN,2019,1.723
+4498,Venezuela,VEN,2020,1.706
+4499,Venezuela,VEN,2021,1.784
+4500,Venezuela,VEN,2022,1.676
+4501,Venezuela,VEN,2023,1.707
+4502,Venezuela,VEN,2024,1.63
+4503,Vietnam,VNM,2006,3.117
+4504,Vietnam,VNM,2007,3.135
+4505,Vietnam,VNM,2008,2.991
+4506,Vietnam,VNM,2009,3.037
+4507,Vietnam,VNM,2010,3.019
+4508,Vietnam,VNM,2011,3.138
+4509,Vietnam,VNM,2012,3.033
+4510,Vietnam,VNM,2013,3.061
+4511,Vietnam,VNM,2014,2.934
+4512,Vietnam,VNM,2015,3.031
+4513,Vietnam,VNM,2016,3.069
+4514,Vietnam,VNM,2017,2.908
+4515,Vietnam,VNM,2018,2.949
+4516,Vietnam,VNM,2019,2.949
+4517,Vietnam,VNM,2020,3.092
+4518,Vietnam,VNM,2021,3.002
+4519,Vietnam,VNM,2022,2.875
+4520,Vietnam,VNM,2023,2.905
+4521,Vietnam,VNM,2024,3.043
+4522,Wallis and Futuna,WLF,2006,6.341
+4523,Wallis and Futuna,WLF,2007,5.891
+4524,Wallis and Futuna,WLF,2008,5.977
+4525,Wallis and Futuna,WLF,2009,6.469
+4526,Wallis and Futuna,WLF,2010,6.191
+4527,Wallis and Futuna,WLF,2011,5.697
+4528,Wallis and Futuna,WLF,2012,6.367
+4529,Wallis and Futuna,WLF,2013,6.148
+4530,Wallis and Futuna,WLF,2014,6.438
+4531,Wallis and Futuna,WLF,2015,6.591
+4532,Wallis and Futuna,WLF,2016,5.866
+4533,Wallis and Futuna,WLF,2017,5.909
+4534,Wallis and Futuna,WLF,2018,6.046
+4535,Wallis and Futuna,WLF,2019,5.961
+4536,Wallis and Futuna,WLF,2020,6.005
+4537,Wallis and Futuna,WLF,2021,5.898
+4538,Wallis and Futuna,WLF,2022,5.703
+4539,Wallis and Futuna,WLF,2023,6.053
+4540,Wallis and Futuna,WLF,2024,6.094
+4541,Western Sahara,ESH,2006,4.747
+4542,Western Sahara,ESH,2007,5.047
+4543,Western Sahara,ESH,2008,5.057
+4544,Western Sahara,ESH,2009,4.828
+4545,Western Sahara,ESH,2010,4.622
+4546,Western Sahara,ESH,2011,4.982
+4547,Western Sahara,ESH,2012,5.025
+4548,Western Sahara,ESH,2013,4.888
+4549,Western Sahara,ESH,2014,4.927
+4550,Western Sahara,ESH,2015,5.029
+4551,Western Sahara,ESH,2016,4.96
+4552,Western Sahara,ESH,2017,5.042
+4553,Western Sahara,ESH,2018,5.133
+4554,Western Sahara,ESH,2019,5.039
+4555,Western Sahara,ESH,2020,4.939
+4556,Western Sahara,ESH,2021,5.04
+4557,Western Sahara,ESH,2022,5.095
+4558,Western Sahara,ESH,2023,4.9
+4559,Western Sahara,ESH,2024,4.988
+4560,Yemen,YEM,2006,3.699
+4561,Yemen,YEM,2007,3.794
+4562,Yemen,YEM,2008,3.73
+4563,Yemen,YEM,2009,3.722
+4564,Yemen,YEM,2010,3.684
+4565,Yemen,YEM,2011,3.694
+4566,Yemen,YEM,2012,3.788
+4567,Yemen,YEM,2013,3.713
+4568,Yemen,YEM,2014,3.641
+4569,Yemen,YEM,2015,3.743
+4570,Yemen,YEM,2016,3.679
+4571,Yemen,YEM,2017,3.781
+4572,Yemen,YEM,2018,3.756
+4573,Yemen,YEM,2019,3.82
+4574,Yemen,YEM,2020,3.658
+4575,Yemen,YEM,2021,3.718
+4576,Yemen,YEM,2022,3.843
+4577,Yemen,YEM,2023,3.694
+4578,Yemen,YEM,2024,3.669
+4579,Zambia,ZMB,2006,3.768
+4580,Zambia,ZMB,2007,3.843
+4581,Zambia,ZMB,2008,3.779
+4582,Zambia,ZMB,2009,3.688
+4583,Zambia,ZMB,2010,3.854
+4584,Zambia,ZMB,2011,3.625
+4585,Zambia,ZMB,2012,3.568
+4586,Zambia,ZMB,2013,3.71
+4587,Zambia,ZMB,2014,3.659
+4588,Zambia,ZMB,2015,3.68
+4589,Zambia,ZMB,2016,3.649
+4590,Zambia,ZMB,2017,3.652
+4591,Zambia,ZMB,2018,3.625
+4592,Zambia,ZMB,2019,3.606
+4593,Zambia,ZMB,2020,3.633
+4594,Zambia,ZMB,2021,3.738
+4595,Zambia,ZMB,2022,3.621
+4596,Zambia,ZMB,2023,3.52
+4597,Zambia,ZMB,2024,3.896
+4598,Zimbabwe,ZWE,2006,3.686
+4599,Zimbabwe,ZWE,2007,4.01
+4600,Zimbabwe,ZWE,2008,3.92
+4601,Zimbabwe,ZWE,2009,3.774
+4602,Zimbabwe,ZWE,2010,3.911
+4603,Zimbabwe,ZWE,2011,3.663
+4604,Zimbabwe,ZWE,2012,3.774
+4605,Zimbabwe,ZWE,2013,3.843
+4606,Zimbabwe,ZWE,2014,3.771
+4607,Zimbabwe,ZWE,2015,3.804
+4608,Zimbabwe,ZWE,2016,3.881
+4609,Zimbabwe,ZWE,2017,3.808
+4610,Zimbabwe,ZWE,2018,4.018
+4611,Zimbabwe,ZWE,2019,4.018
+4612,Zimbabwe,ZWE,2020,4.125
+4613,Zimbabwe,ZWE,2021,3.925
+4614,Zimbabwe,ZWE,2022,3.946
+4615,Zimbabwe,ZWE,2023,3.882
+4616,Zimbabwe,ZWE,2024,4.15
