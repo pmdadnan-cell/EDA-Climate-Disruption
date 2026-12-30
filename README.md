@@ -92,6 +92,35 @@ As a sanity check, I compared the scores with World Bank GDP per person. "High" 
 
 ---
 
+## Prediction model
+
+After the analysis, I trained a model that reads a country's climate and predicts a one-sentence summary (`climate_summary`) covering farming, health and economic potential. For example:
+
+> Farming is difficult, health conditions are fair, and economic potential is average.
+
+- **Type of machine learning:** supervised learning (the model learns from examples that already have the correct answer).
+- **Type of problem:** multi-class classification, with 18 possible summary sentences.
+- **Classifier:** `RandomForestClassifier` from scikit-learn, with default settings. It trains many decision trees and combines their votes.
+- **Inputs (16 features):** temperature, rainfall, wind speed and PM2.5, plus the 0/1 best, medium and worst column for each.
+- **Data split:** 196 countries for training and 47 for testing, with no country in both.
+- **Result:** about 94% accuracy (44 of 47 correct) in the saved notebook run. The score changes between runs (roughly 89–98% over 20 seeds) because no `random_state` is set.
+
+**What this accuracy means:** the summary sentences come from the same climate variables the model takes as input. The model is mostly relearning my grading rules, so the score does not show that it can predict real-world farming, health or economic outcomes.
+
+---
+
+## What I learned
+
+- Cleaning data from different sources and bringing it to the same level (one row per country per year).
+- Merging datasets on ISO3 codes instead of country names.
+- Turning raw values into grade columns and building scoring rules on top of them.
+- Visualizing results, including on a world map with Plotly.
+- The difference between supervised learning and plain analysis: here the model learns from labelled examples.
+- Splitting data into training and test sets, and measuring accuracy on countries the model has not seen.
+- That a high accuracy needs to be questioned: what the labels are made from matters as much as the score.
+
+---
+
 ## Files
 
 | File | What it is |
@@ -102,6 +131,8 @@ As a sanity check, I compared the scores with World Bank GDP per person. "High" 
 | living_lifestyle.csv | country, iso3, ranking (S–D) |
 | agriculture.csv | country, iso3, agriculture class (S1–N) |
 | economic_growth.csv | country, iso3, score and potential |
+| Building a prediction Model/Building a model.ipynb | Random Forest training and testing |
+| final_data(Train).csv, final_data(Test).csv | the training and test sets, with climate_summary |
 | *.ipynb | notebooks for each step |
 
 ---
@@ -111,10 +142,10 @@ As a sanity check, I compared the scores with World Bank GDP per person. "High" 
 You'll need Python 3 and a few libraries:
 
 bash
-pip install pandas numpy matplotlib seaborn plotly nbformat
+pip install pandas numpy matplotlib seaborn plotly nbformat scikit-learn
 
 
-Then open the notebooks in order: cleaning → transformation → final structure → analyses.
+Then open the notebooks in order: cleaning → transformation → final structure → analyses → prediction model.
 
 If the Plotly world map shows up blank in Jupyter, add this before plotting:
 
